@@ -1,0 +1,6336 @@
+{
+ "frames": [
+  {
+   "events": [],
+   "participantFrames": {
+    "1": {
+     "currentGold": 1400,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 1,
+     "minionsKilled": 0,
+     "participantId": 1,
+     "position": {
+      "x": 1142,
+      "y": 1172
+     },
+     "teamScore": 0,
+     "totalGold": 1400,
+     "xp": 660
+    },
+    "10": {
+     "currentGold": 1400,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 1,
+     "minionsKilled": 0,
+     "participantId": 10,
+     "position": {
+      "x": 11837,
+      "y": 11280
+     },
+     "teamScore": 0,
+     "totalGold": 1400,
+     "xp": 660
+    },
+    "2": {
+     "currentGold": 1400,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 1,
+     "minionsKilled": 0,
+     "participantId": 2,
+     "position": {
+      "x": 1182,
+      "y": 1055
+     },
+     "teamScore": 0,
+     "totalGold": 1400,
+     "xp": 660
+    },
+    "3": {
+     "currentGold": 1400,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 1,
+     "minionsKilled": 0,
+     "participantId": 3,
+     "position": {
+      "x": 1146,
+      "y": 936
+     },
+     "teamScore": 0,
+     "totalGold": 1400,
+     "xp": 660
+    },
+    "4": {
+     "currentGold": 1400,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 1,
+     "minionsKilled": 0,
+     "participantId": 4,
+     "position": {
+      "x": 1047,
+      "y": 862
+     },
+     "teamScore": 0,
+     "totalGold": 1400,
+     "xp": 660
+    },
+    "5": {
+     "currentGold": 1400,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 1,
+     "minionsKilled": 0,
+     "participantId": 5,
+     "position": {
+      "x": 923,
+      "y": 860
+     },
+     "teamScore": 0,
+     "totalGold": 1400,
+     "xp": 660
+    },
+    "6": {
+     "currentGold": 1400,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 1,
+     "minionsKilled": 0,
+     "participantId": 6,
+     "position": {
+      "x": 12056,
+      "y": 11591
+     },
+     "teamScore": 0,
+     "totalGold": 1400,
+     "xp": 660
+    },
+    "7": {
+     "currentGold": 1400,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 1,
+     "minionsKilled": 0,
+     "participantId": 7,
+     "position": {
+      "x": 12096,
+      "y": 11474
+     },
+     "teamScore": 0,
+     "totalGold": 1400,
+     "xp": 660
+    },
+    "8": {
+     "currentGold": 1400,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 1,
+     "minionsKilled": 0,
+     "participantId": 8,
+     "position": {
+      "x": 12059,
+      "y": 11356
+     },
+     "teamScore": 0,
+     "totalGold": 1400,
+     "xp": 660
+    },
+    "9": {
+     "currentGold": 1400,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 1,
+     "minionsKilled": 0,
+     "participantId": 9,
+     "position": {
+      "x": 11960,
+      "y": 11281
+     },
+     "teamScore": 0,
+     "totalGold": 1400,
+     "xp": 660
+    }
+   },
+   "timestamp": 0
+  },
+  {
+   "events": [],
+   "participantFrames": {
+    "1": {
+     "currentGold": 54,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 3,
+     "minionsKilled": 0,
+     "participantId": 1,
+     "position": {
+      "x": 6318,
+      "y": 5938
+     },
+     "teamScore": 0,
+     "totalGold": 1404,
+     "xp": 960
+    },
+    "10": {
+     "currentGold": 104,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 3,
+     "minionsKilled": 0,
+     "participantId": 10,
+     "position": {
+      "x": 7314,
+      "y": 6361
+     },
+     "teamScore": 0,
+     "totalGold": 1404,
+     "xp": 960
+    },
+    "2": {
+     "currentGold": 4,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 3,
+     "minionsKilled": 0,
+     "participantId": 2,
+     "position": {
+      "x": 6220,
+      "y": 6150
+     },
+     "teamScore": 0,
+     "totalGold": 1404,
+     "xp": 960
+    },
+    "3": {
+     "currentGold": 4,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 3,
+     "minionsKilled": 0,
+     "participantId": 3,
+     "position": {
+      "x": 6242,
+      "y": 5983
+     },
+     "teamScore": 0,
+     "totalGold": 1404,
+     "xp": 960
+    },
+    "4": {
+     "currentGold": 1404,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 3,
+     "minionsKilled": 0,
+     "participantId": 4,
+     "position": {
+      "x": 1047,
+      "y": 862
+     },
+     "teamScore": 0,
+     "totalGold": 1404,
+     "xp": 960
+    },
+    "5": {
+     "currentGold": 4,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 3,
+     "minionsKilled": 0,
+     "participantId": 5,
+     "position": {
+      "x": 923,
+      "y": 860
+     },
+     "teamScore": 0,
+     "totalGold": 1404,
+     "xp": 960
+    },
+    "6": {
+     "currentGold": 54,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 3,
+     "minionsKilled": 0,
+     "participantId": 6,
+     "position": {
+      "x": 7540,
+      "y": 7362
+     },
+     "teamScore": 0,
+     "totalGold": 1404,
+     "xp": 960
+    },
+    "7": {
+     "currentGold": 204,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 3,
+     "minionsKilled": 0,
+     "participantId": 7,
+     "position": {
+      "x": 6918,
+      "y": 7027
+     },
+     "teamScore": 0,
+     "totalGold": 1404,
+     "xp": 960
+    },
+    "8": {
+     "currentGold": 54,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 3,
+     "minionsKilled": 0,
+     "participantId": 8,
+     "position": {
+      "x": 7200,
+      "y": 6554
+     },
+     "teamScore": 0,
+     "totalGold": 1404,
+     "xp": 960
+    },
+    "9": {
+     "currentGold": 54,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 3,
+     "minionsKilled": 0,
+     "participantId": 9,
+     "position": {
+      "x": 8826,
+      "y": 9080
+     },
+     "teamScore": 0,
+     "totalGold": 1404,
+     "xp": 960
+    }
+   },
+   "timestamp": 60013
+  },
+  {
+   "events": [
+    {
+     "assistingParticipantIds": [
+      7,
+      8,
+      10
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 9,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 5945,
+      "y": 6140
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 77542,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 1
+    },
+    {
+     "assistingParticipantIds": [
+      3,
+      4
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 2,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6501,
+      "y": 5529
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 95388,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 10
+    }
+   ],
+   "participantFrames": {
+    "1": {
+     "currentGold": 623,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 4,
+     "minionsKilled": 1,
+     "participantId": 1,
+     "position": {
+      "x": 6347,
+      "y": 7158
+     },
+     "teamScore": 0,
+     "totalGold": 1973,
+     "xp": 1363
+    },
+    "10": {
+     "currentGold": 91,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 4,
+     "minionsKilled": 1,
+     "participantId": 10,
+     "position": {
+      "x": 7415,
+      "y": 6871
+     },
+     "teamScore": 0,
+     "totalGold": 1991,
+     "xp": 1360
+    },
+    "2": {
+     "currentGold": 774,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 4,
+     "minionsKilled": 0,
+     "participantId": 2,
+     "position": {
+      "x": 6361,
+      "y": 6151
+     },
+     "teamScore": 0,
+     "totalGold": 2174,
+     "xp": 1455
+    },
+    "3": {
+     "currentGold": 647,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 4,
+     "minionsKilled": 4,
+     "participantId": 3,
+     "position": {
+      "x": 6496,
+      "y": 5869
+     },
+     "teamScore": 0,
+     "totalGold": 2047,
+     "xp": 1455
+    },
+    "4": {
+     "currentGold": 728,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 4,
+     "minionsKilled": 2,
+     "participantId": 4,
+     "position": {
+      "x": 6671,
+      "y": 6345
+     },
+     "teamScore": 0,
+     "totalGold": 2028,
+     "xp": 1455
+    },
+    "5": {
+     "currentGold": 556,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 4,
+     "minionsKilled": 0,
+     "participantId": 5,
+     "position": {
+      "x": 6317,
+      "y": 5732
+     },
+     "teamScore": 0,
+     "totalGold": 1956,
+     "xp": 1386
+    },
+    "6": {
+     "currentGold": 672,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 4,
+     "minionsKilled": 3,
+     "participantId": 6,
+     "position": {
+      "x": 6583,
+      "y": 7322
+     },
+     "teamScore": 0,
+     "totalGold": 2022,
+     "xp": 1443
+    },
+    "7": {
+     "currentGold": 824,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 4,
+     "minionsKilled": 1,
+     "participantId": 7,
+     "position": {
+      "x": 6729,
+      "y": 6505
+     },
+     "teamScore": 0,
+     "totalGold": 2024,
+     "xp": 1443
+    },
+    "8": {
+     "currentGold": 671,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 4,
+     "minionsKilled": 1,
+     "participantId": 8,
+     "position": {
+      "x": 7115,
+      "y": 6751
+     },
+     "teamScore": 0,
+     "totalGold": 2021,
+     "xp": 1443
+    },
+    "9": {
+     "currentGold": 922,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 4,
+     "minionsKilled": 0,
+     "participantId": 9,
+     "position": {
+      "x": 7426,
+      "y": 6805
+     },
+     "teamScore": 0,
+     "totalGold": 2272,
+     "xp": 1443
+    }
+   },
+   "timestamp": 120030
+  },
+  {
+   "events": [
+    {
+     "assistingParticipantIds": [
+      8,
+      9,
+      10
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 7,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6286,
+      "y": 6116
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 121461,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 4
+    },
+    {
+     "assistingParticipantIds": [
+      1,
+      3,
+      4
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 5,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6887,
+      "y": 6558
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 133227,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 8
+    },
+    {
+     "assistingParticipantIds": [
+      1,
+      2,
+      3,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 4,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6583,
+      "y": 6303
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 146623,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 7
+    },
+    {
+     "assistingParticipantIds": [
+      3,
+      4
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 5,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 7441,
+      "y": 6771
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 157046,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 10
+    },
+    {
+     "assistingParticipantIds": [
+      4
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 3,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 7703,
+      "y": 8038
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 164863,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 9
+    },
+    {
+     "assistingParticipantIds": [
+      8
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 7,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6767,
+      "y": 6225
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 177869,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 2
+    }
+   ],
+   "participantFrames": {
+    "1": {
+     "currentGold": 1350,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 5,
+     "minionsKilled": 8,
+     "participantId": 1,
+     "position": {
+      "x": 5541,
+      "y": 5293
+     },
+     "teamScore": 0,
+     "totalGold": 2700,
+     "xp": 2122
+    },
+    "10": {
+     "currentGold": 39,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 5,
+     "minionsKilled": 3,
+     "participantId": 10,
+     "position": {
+      "x": 8503,
+      "y": 8175
+     },
+     "teamScore": 0,
+     "totalGold": 2589,
+     "xp": 1797
+    },
+    "2": {
+     "currentGold": 1386,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 5,
+     "minionsKilled": 0,
+     "participantId": 2,
+     "position": {
+      "x": 6767,
+      "y": 6225
+     },
+     "teamScore": 0,
+     "totalGold": 2786,
+     "xp": 2170
+    },
+    "3": {
+     "currentGold": 1590,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 5,
+     "minionsKilled": 5,
+     "participantId": 3,
+     "position": {
+      "x": 5712,
+      "y": 5425
+     },
+     "teamScore": 0,
+     "totalGold": 2990,
+     "xp": 2190
+    },
+    "4": {
+     "currentGold": 1125,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 5,
+     "minionsKilled": 6,
+     "participantId": 4,
+     "position": {
+      "x": 5536,
+      "y": 5747
+     },
+     "teamScore": 0,
+     "totalGold": 3025,
+     "xp": 2125
+    },
+    "5": {
+     "currentGold": 1580,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 5,
+     "minionsKilled": 1,
+     "participantId": 5,
+     "position": {
+      "x": 5663,
+      "y": 5460
+     },
+     "teamScore": 0,
+     "totalGold": 2980,
+     "xp": 2032
+    },
+    "6": {
+     "currentGold": 1266,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 5,
+     "minionsKilled": 3,
+     "participantId": 6,
+     "position": {
+      "x": 6118,
+      "y": 6993
+     },
+     "teamScore": 0,
+     "totalGold": 2616,
+     "xp": 2145
+    },
+    "7": {
+     "currentGold": 434,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 5,
+     "minionsKilled": 2,
+     "participantId": 7,
+     "position": {
+      "x": 6225,
+      "y": 5672
+     },
+     "teamScore": 0,
+     "totalGold": 3034,
+     "xp": 2063
+    },
+    "8": {
+     "currentGold": 478,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 5,
+     "minionsKilled": 2,
+     "participantId": 8,
+     "position": {
+      "x": 6310,
+      "y": 6037
+     },
+     "teamScore": 0,
+     "totalGold": 2728,
+     "xp": 2122
+    },
+    "9": {
+     "currentGold": 1511,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 5,
+     "minionsKilled": 0,
+     "participantId": 9,
+     "position": {
+      "x": 11896,
+      "y": 11471
+     },
+     "teamScore": 0,
+     "totalGold": 2861,
+     "xp": 1939
+    }
+   },
+   "timestamp": 180040
+  },
+  {
+   "events": [
+    {
+     "assistingParticipantIds": [
+      6,
+      8
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 7,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 4828,
+      "y": 5408
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 192344,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 4
+    },
+    {
+     "assistingParticipantIds": [
+      2,
+      4,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 3,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 5395,
+      "y": 5913
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 195150,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 7
+    },
+    {
+     "assistingParticipantIds": [],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 9,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 5229,
+      "y": 5567
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 202064,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 3
+    },
+    {
+     "assistingParticipantIds": [
+      7,
+      8,
+      9,
+      10
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 6,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 5600,
+      "y": 5012
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 206942,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 1
+    },
+    {
+     "assistingParticipantIds": [
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 4,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6040,
+      "y": 5803
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 218134,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 8
+    },
+    {
+     "assistingParticipantIds": [
+      8,
+      9,
+      10
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 7,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6690,
+      "y": 6106
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 224417,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 4
+    },
+    {
+     "assistingParticipantIds": [
+      8,
+      9,
+      10
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 7,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 5269,
+      "y": 5533
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 228659,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 2
+    },
+    {
+     "assistingParticipantIds": [
+      4,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 3,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6362,
+      "y": 5450
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 232801,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 10
+    }
+   ],
+   "participantFrames": {
+    "1": {
+     "currentGold": 301,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 6,
+     "minionsKilled": 9,
+     "participantId": 1,
+     "position": {
+      "x": 5373,
+      "y": 5668
+     },
+     "teamScore": 0,
+     "totalGold": 3251,
+     "xp": 2664
+    },
+    "10": {
+     "currentGold": 226,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 6,
+     "minionsKilled": 4,
+     "participantId": 10,
+     "position": {
+      "x": 6362,
+      "y": 5450
+     },
+     "teamScore": 0,
+     "totalGold": 3276,
+     "xp": 2716
+    },
+    "2": {
+     "currentGold": 45,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 6,
+     "minionsKilled": 1,
+     "participantId": 2,
+     "position": {
+      "x": 5269,
+      "y": 5533
+     },
+     "teamScore": 0,
+     "totalGold": 3395,
+     "xp": 2963
+    },
+    "3": {
+     "currentGold": 599,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 6,
+     "minionsKilled": 7,
+     "participantId": 3,
+     "position": {
+      "x": 5573,
+      "y": 5333
+     },
+     "teamScore": 0,
+     "totalGold": 3999,
+     "xp": 2732
+    },
+    "4": {
+     "currentGold": 546,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 6,
+     "minionsKilled": 6,
+     "participantId": 4,
+     "position": {
+      "x": 6690,
+      "y": 6106
+     },
+     "teamScore": 0,
+     "totalGold": 3846,
+     "xp": 2812
+    },
+    "5": {
+     "currentGold": 2343,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 6,
+     "minionsKilled": 1,
+     "participantId": 5,
+     "position": {
+      "x": 5338,
+      "y": 5543
+     },
+     "teamScore": 0,
+     "totalGold": 3743,
+     "xp": 2945
+    },
+    "6": {
+     "currentGold": 2155,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 6,
+     "minionsKilled": 8,
+     "participantId": 6,
+     "position": {
+      "x": 6346,
+      "y": 6555
+     },
+     "teamScore": 0,
+     "totalGold": 3505,
+     "xp": 3083
+    },
+    "7": {
+     "currentGold": 925,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 6,
+     "minionsKilled": 2,
+     "participantId": 7,
+     "position": {
+      "x": 6355,
+      "y": 5410
+     },
+     "teamScore": 0,
+     "totalGold": 4225,
+     "xp": 2894
+    },
+    "8": {
+     "currentGold": 1198,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 6,
+     "minionsKilled": 3,
+     "participantId": 8,
+     "position": {
+      "x": 11896,
+      "y": 11471
+     },
+     "teamScore": 0,
+     "totalGold": 3448,
+     "xp": 2964
+    },
+    "9": {
+     "currentGold": 1056,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 6,
+     "minionsKilled": 2,
+     "participantId": 9,
+     "position": {
+      "x": 6725,
+      "y": 6409
+     },
+     "teamScore": 0,
+     "totalGold": 3906,
+     "xp": 2775
+    }
+   },
+   "timestamp": 240056
+  },
+  {
+   "events": [
+    {
+     "assistingParticipantIds": [
+      2,
+      4,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 3,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 5877,
+      "y": 5423
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 272484,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 7
+    },
+    {
+     "assistingParticipantIds": [
+      1,
+      3,
+      4,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 2,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6103,
+      "y": 5921
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 276092,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 9
+    },
+    {
+     "assistingParticipantIds": [
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 2,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6919,
+      "y": 6010
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 278230,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 10
+    }
+   ],
+   "participantFrames": {
+    "1": {
+     "currentGold": 1038,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 7,
+     "minionsKilled": 14,
+     "participantId": 1,
+     "position": {
+      "x": 6820,
+      "y": 6971
+     },
+     "teamScore": 0,
+     "totalGold": 3988,
+     "xp": 3513
+    },
+    "10": {
+     "currentGold": 284,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 7,
+     "minionsKilled": 4,
+     "participantId": 10,
+     "position": {
+      "x": 11783,
+      "y": 11509
+     },
+     "teamScore": 0,
+     "totalGold": 3834,
+     "xp": 3225
+    },
+    "2": {
+     "currentGold": 1060,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 7,
+     "minionsKilled": 3,
+     "participantId": 2,
+     "position": {
+      "x": 7141,
+      "y": 6888
+     },
+     "teamScore": 0,
+     "totalGold": 4410,
+     "xp": 3891
+    },
+    "3": {
+     "currentGold": 1587,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 7,
+     "minionsKilled": 11,
+     "participantId": 3,
+     "position": {
+      "x": 7022,
+      "y": 6975
+     },
+     "teamScore": 0,
+     "totalGold": 4987,
+     "xp": 3581
+    },
+    "4": {
+     "currentGold": 1293,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 7,
+     "minionsKilled": 11,
+     "participantId": 4,
+     "position": {
+      "x": 6794,
+      "y": 6471
+     },
+     "teamScore": 0,
+     "totalGold": 4593,
+     "xp": 3627
+    },
+    "5": {
+     "currentGold": 3093,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 7,
+     "minionsKilled": 2,
+     "participantId": 5,
+     "position": {
+      "x": 6877,
+      "y": 6599
+     },
+     "teamScore": 0,
+     "totalGold": 4493,
+     "xp": 3962
+    },
+    "6": {
+     "currentGold": 2742,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 7,
+     "minionsKilled": 9,
+     "participantId": 6,
+     "position": {
+      "x": 8336,
+      "y": 7904
+     },
+     "teamScore": 0,
+     "totalGold": 4092,
+     "xp": 3827
+    },
+    "7": {
+     "currentGold": 59,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 7,
+     "minionsKilled": 2,
+     "participantId": 7,
+     "position": {
+      "x": 10873,
+      "y": 10578
+     },
+     "teamScore": 0,
+     "totalGold": 4759,
+     "xp": 3338
+    },
+    "8": {
+     "currentGold": 1136,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 7,
+     "minionsKilled": 6,
+     "participantId": 8,
+     "position": {
+      "x": 8191,
+      "y": 7864
+     },
+     "teamScore": 0,
+     "totalGold": 4086,
+     "xp": 3723
+    },
+    "9": {
+     "currentGold": 375,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 7,
+     "minionsKilled": 3,
+     "participantId": 9,
+     "position": {
+      "x": 9229,
+      "y": 8914
+     },
+     "teamScore": 0,
+     "totalGold": 4725,
+     "xp": 3284
+    }
+   },
+   "timestamp": 300166
+  },
+  {
+   "events": [
+    {
+     "assistingParticipantIds": [
+      8
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 9,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6069,
+      "y": 6405
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 321984,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 1
+    },
+    {
+     "assistingParticipantIds": [
+      7,
+      8
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 10,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 5718,
+      "y": 4919
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 327496,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 5
+    },
+    {
+     "assistingParticipantIds": [
+      7,
+      10
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 8,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 5573,
+      "y": 4823
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 331474,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 4
+    },
+    {
+     "assistingParticipantIds": [
+      7,
+      8,
+      9
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 10,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 5674,
+      "y": 4865
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 335783,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 2
+    },
+    {
+     "assistingParticipantIds": [
+      7,
+      8,
+      9,
+      10
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 6,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 4916,
+      "y": 4188
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 339260,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 3
+    },
+    {
+     "assistingParticipantIds": [],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 0,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 5072,
+      "y": 4542
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 340430,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 6
+    }
+   ],
+   "participantFrames": {
+    "1": {
+     "currentGold": 314,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 8,
+     "minionsKilled": 17,
+     "participantId": 1,
+     "position": {
+      "x": 4560,
+      "y": 4914
+     },
+     "teamScore": 0,
+     "totalGold": 4564,
+     "xp": 4138
+    },
+    "10": {
+     "currentGold": 1294,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 8,
+     "minionsKilled": 7,
+     "participantId": 10,
+     "position": {
+      "x": 6073,
+      "y": 5129
+     },
+     "teamScore": 0,
+     "totalGold": 5194,
+     "xp": 4280
+    },
+    "2": {
+     "currentGold": 76,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 8,
+     "minionsKilled": 3,
+     "participantId": 2,
+     "position": {
+      "x": 982,
+      "y": 1052
+     },
+     "teamScore": 0,
+     "totalGold": 4926,
+     "xp": 4492
+    },
+    "3": {
+     "currentGold": 59,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 8,
+     "minionsKilled": 11,
+     "participantId": 3,
+     "position": {
+      "x": 976,
+      "y": 961
+     },
+     "teamScore": 0,
+     "totalGold": 5509,
+     "xp": 4274
+    },
+    "4": {
+     "currentGold": 153,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 8,
+     "minionsKilled": 11,
+     "participantId": 4,
+     "position": {
+      "x": 2437,
+      "y": 2498
+     },
+     "teamScore": 0,
+     "totalGold": 5103,
+     "xp": 4169
+    },
+    "5": {
+     "currentGold": 577,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 8,
+     "minionsKilled": 2,
+     "participantId": 5,
+     "position": {
+      "x": 4802,
+      "y": 5286
+     },
+     "teamScore": 0,
+     "totalGold": 5027,
+     "xp": 4586
+    },
+    "6": {
+     "currentGold": 3695,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 8,
+     "minionsKilled": 16,
+     "participantId": 6,
+     "position": {
+      "x": 5072,
+      "y": 4542
+     },
+     "teamScore": 0,
+     "totalGold": 5045,
+     "xp": 4866
+    },
+    "7": {
+     "currentGold": 851,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 8,
+     "minionsKilled": 4,
+     "participantId": 7,
+     "position": {
+      "x": 5760,
+      "y": 6179
+     },
+     "teamScore": 0,
+     "totalGold": 5551,
+     "xp": 4473
+    },
+    "8": {
+     "currentGold": 2120,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 8,
+     "minionsKilled": 6,
+     "participantId": 8,
+     "position": {
+      "x": 5875,
+      "y": 5604
+     },
+     "teamScore": 0,
+     "totalGold": 5070,
+     "xp": 4917
+    },
+    "9": {
+     "currentGold": 1175,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 8,
+     "minionsKilled": 4,
+     "participantId": 9,
+     "position": {
+      "x": 5850,
+      "y": 5695
+     },
+     "teamScore": 0,
+     "totalGold": 5525,
+     "xp": 4477
+    }
+   },
+   "timestamp": 360179
+  },
+  {
+   "events": [
+    {
+     "assistingParticipantIds": [],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 4,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6868,
+      "y": 6031
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 367294,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 10
+    },
+    {
+     "assistingParticipantIds": [
+      2,
+      3,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 4,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6356,
+      "y": 5617
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 373976,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 7
+    },
+    {
+     "assistingParticipantIds": [
+      2,
+      4
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 5,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6732,
+      "y": 6142
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 376281,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 8
+    },
+    {
+     "assistingParticipantIds": [
+      1
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 5,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6019,
+      "y": 5342
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 415671,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 10
+    },
+    {
+     "assistingParticipantIds": [
+      1,
+      3,
+      4,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 2,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 4994,
+      "y": 4394
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 416206,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 7
+    }
+   ],
+   "participantFrames": {
+    "1": {
+     "currentGold": 1063,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 9,
+     "minionsKilled": 19,
+     "participantId": 1,
+     "position": {
+      "x": 6755,
+      "y": 5959
+     },
+     "teamScore": 0,
+     "totalGold": 5313,
+     "xp": 5221
+    },
+    "10": {
+     "currentGold": 910,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 8,
+     "minionsKilled": 8,
+     "participantId": 10,
+     "position": {
+      "x": 6019,
+      "y": 5342
+     },
+     "teamScore": 0,
+     "totalGold": 5760,
+     "xp": 4917
+    },
+    "2": {
+     "currentGold": 958,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 9,
+     "minionsKilled": 5,
+     "participantId": 2,
+     "position": {
+      "x": 5634,
+      "y": 5223
+     },
+     "teamScore": 0,
+     "totalGold": 5808,
+     "xp": 5364
+    },
+    "3": {
+     "currentGold": 726,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 9,
+     "minionsKilled": 13,
+     "participantId": 3,
+     "position": {
+      "x": 5427,
+      "y": 5426
+     },
+     "teamScore": 0,
+     "totalGold": 6176,
+     "xp": 5259
+    },
+    "4": {
+     "currentGold": 1266,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 9,
+     "minionsKilled": 16,
+     "participantId": 4,
+     "position": {
+      "x": 5792,
+      "y": 5732
+     },
+     "teamScore": 0,
+     "totalGold": 6216,
+     "xp": 5382
+    },
+    "5": {
+     "currentGold": 1678,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 9,
+     "minionsKilled": 6,
+     "participantId": 5,
+     "position": {
+      "x": 5519,
+      "y": 5549
+     },
+     "teamScore": 0,
+     "totalGold": 6128,
+     "xp": 5897
+    },
+    "6": {
+     "currentGold": 205,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 9,
+     "minionsKilled": 16,
+     "participantId": 6,
+     "position": {
+      "x": 6937,
+      "y": 6407
+     },
+     "teamScore": 0,
+     "totalGold": 5555,
+     "xp": 5256
+    },
+    "7": {
+     "currentGold": 385,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 8,
+     "minionsKilled": 4,
+     "participantId": 7,
+     "position": {
+      "x": 4994,
+      "y": 4394
+     },
+     "teamScore": 0,
+     "totalGold": 6085,
+     "xp": 4977
+    },
+    "8": {
+     "currentGold": 467,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 9,
+     "minionsKilled": 8,
+     "participantId": 8,
+     "position": {
+      "x": 6812,
+      "y": 6460
+     },
+     "teamScore": 0,
+     "totalGold": 5617,
+     "xp": 5403
+    },
+    "9": {
+     "currentGold": 1795,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 9,
+     "minionsKilled": 8,
+     "participantId": 9,
+     "position": {
+      "x": 7156,
+      "y": 6260
+     },
+     "teamScore": 0,
+     "totalGold": 6145,
+     "xp": 5342
+    }
+   },
+   "timestamp": 420204
+  },
+  {
+   "events": [
+    {
+     "assistingParticipantIds": [
+      6,
+      8
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 9,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6598,
+      "y": 5982
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 422341,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 1
+    },
+    {
+     "assistingParticipantIds": [
+      7,
+      8
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 6,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 4861,
+      "y": 5438
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 428489,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 4
+    },
+    {
+     "assistingParticipantIds": [
+      1,
+      3,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 2,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 5639,
+      "y": 6158
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 428656,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 9
+    },
+    {
+     "assistingParticipantIds": [
+      1,
+      3,
+      4,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 2,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6435,
+      "y": 6647
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 433401,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 6
+    },
+    {
+     "assistingParticipantIds": [
+      1,
+      2,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 3,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6104,
+      "y": 6548
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 435606,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 8
+    },
+    {
+     "assistingParticipantIds": [
+      3,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 4,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6852,
+      "y": 6632
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 460963,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 10
+    },
+    {
+     "assistingParticipantIds": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 5,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6554,
+      "y": 6189
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 464272,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 7
+    }
+   ],
+   "participantFrames": {
+    "1": {
+     "currentGold": 842,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 10,
+     "minionsKilled": 21,
+     "participantId": 1,
+     "position": {
+      "x": 7250,
+      "y": 6864
+     },
+     "teamScore": 0,
+     "totalGold": 5992,
+     "xp": 6262
+    },
+    "10": {
+     "currentGold": 102,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 9,
+     "minionsKilled": 9,
+     "participantId": 10,
+     "position": {
+      "x": 6852,
+      "y": 6632
+     },
+     "teamScore": 0,
+     "totalGold": 6302,
+     "xp": 5613
+    },
+    "2": {
+     "currentGold": 2365,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 10,
+     "minionsKilled": 13,
+     "participantId": 2,
+     "position": {
+      "x": 6647,
+      "y": 6735
+     },
+     "teamScore": 0,
+     "totalGold": 7215,
+     "xp": 6784
+    },
+    "3": {
+     "currentGold": 1710,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 10,
+     "minionsKilled": 15,
+     "participantId": 3,
+     "position": {
+      "x": 7379,
+      "y": 6482
+     },
+     "teamScore": 0,
+     "totalGold": 7160,
+     "xp": 6793
+    },
+    "4": {
+     "currentGold": 1207,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 10,
+     "minionsKilled": 19,
+     "participantId": 4,
+     "position": {
+      "x": 7586,
+      "y": 6941
+     },
+     "teamScore": 0,
+     "totalGold": 7007,
+     "xp": 6360
+    },
+    "5": {
+     "currentGold": 2551,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 10,
+     "minionsKilled": 6,
+     "participantId": 5,
+     "position": {
+      "x": 7562,
+      "y": 6602
+     },
+     "teamScore": 0,
+     "totalGold": 7001,
+     "xp": 7276
+    },
+    "6": {
+     "currentGold": 689,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 10,
+     "minionsKilled": 18,
+     "participantId": 6,
+     "position": {
+      "x": 8197,
+      "y": 7805
+     },
+     "teamScore": 0,
+     "totalGold": 6389,
+     "xp": 6310
+    },
+    "7": {
+     "currentGold": 571,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 9,
+     "minionsKilled": 4,
+     "participantId": 7,
+     "position": {
+      "x": 6554,
+      "y": 6189
+     },
+     "teamScore": 0,
+     "totalGold": 6671,
+     "xp": 5664
+    },
+    "8": {
+     "currentGold": 335,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 10,
+     "minionsKilled": 13,
+     "participantId": 8,
+     "position": {
+      "x": 7945,
+      "y": 7393
+     },
+     "teamScore": 0,
+     "totalGold": 6335,
+     "xp": 6432
+    },
+    "9": {
+     "currentGold": 500,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 10,
+     "minionsKilled": 8,
+     "participantId": 9,
+     "position": {
+      "x": 7803,
+      "y": 8110
+     },
+     "teamScore": 0,
+     "totalGold": 6850,
+     "xp": 6350
+    }
+   },
+   "timestamp": 480208
+  },
+  {
+   "events": [
+    {
+     "assistingParticipantIds": [
+      3,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 4,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 7996,
+      "y": 7453
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 480476,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 8
+    },
+    {
+     "assistingParticipantIds": [
+      8,
+      10
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 9,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 7077,
+      "y": 6431
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 493446,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 4
+    },
+    {
+     "assistingParticipantIds": [
+      8
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 9,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6609,
+      "y": 6737
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 493880,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 2
+    },
+    {
+     "assistingParticipantIds": [
+      8,
+      9
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 10,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 7000,
+      "y": 6510
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 495350,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 5
+    },
+    {
+     "assistingParticipantIds": [
+      8
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 6,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6706,
+      "y": 7131
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 498891,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 1
+    },
+    {
+     "assistingParticipantIds": [
+      6
+     ],
+     "buildingType": "TOWER_BUILDING",
+     "itemId": 0,
+     "killerId": 10,
+     "laneType": "MID_LANE",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 4929,
+      "y": 4944
+     },
+     "skillSlot": 0,
+     "teamId": 100,
+     "timestamp": 516565,
+     "towerType": "OUTER_TURRET",
+     "type": "BUILDING_KILL",
+     "victimId": 0
+    },
+    {
+     "assistingParticipantIds": [
+      7
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 10,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 3434,
+      "y": 3092
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 522882,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 3
+    },
+    {
+     "assistingParticipantIds": [
+      2
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 4,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 4489,
+      "y": 3599
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 525621,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 10
+    },
+    {
+     "assistingParticipantIds": [
+      3,
+      4
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 2,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 4170,
+      "y": 3341
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 526323,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 7
+    },
+    {
+     "assistingParticipantIds": [
+      4,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 2,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 5014,
+      "y": 4603
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 530264,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 8
+    },
+    {
+     "assistingParticipantIds": [
+      2,
+      4,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 1,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 4588,
+      "y": 4457
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 531333,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 9
+    }
+   ],
+   "participantFrames": {
+    "1": {
+     "currentGold": 932,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 11,
+     "minionsKilled": 24,
+     "participantId": 1,
+     "position": {
+      "x": 5450,
+      "y": 5475
+     },
+     "teamScore": 0,
+     "totalGold": 6882,
+     "xp": 7515
+    },
+    "10": {
+     "currentGold": 247,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 10,
+     "minionsKilled": 10,
+     "participantId": 10,
+     "position": {
+      "x": 4489,
+      "y": 3599
+     },
+     "teamScore": 0,
+     "totalGold": 7747,
+     "xp": 7099
+    },
+    "2": {
+     "currentGold": 938,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 11,
+     "minionsKilled": 14,
+     "participantId": 2,
+     "position": {
+      "x": 5385,
+      "y": 5294
+     },
+     "teamScore": 0,
+     "totalGold": 8223,
+     "xp": 8137
+    },
+    "3": {
+     "currentGold": 68,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 11,
+     "minionsKilled": 16,
+     "participantId": 3,
+     "position": {
+      "x": 3434,
+      "y": 3092
+     },
+     "teamScore": 0,
+     "totalGold": 7768,
+     "xp": 7662
+    },
+    "4": {
+     "currentGold": 1320,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 11,
+     "minionsKilled": 23,
+     "participantId": 4,
+     "position": {
+      "x": 6159,
+      "y": 6161
+     },
+     "teamScore": 0,
+     "totalGold": 8070,
+     "xp": 7713
+    },
+    "5": {
+     "currentGold": 458,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 12,
+     "minionsKilled": 8,
+     "participantId": 5,
+     "position": {
+      "x": 5777,
+      "y": 5668
+     },
+     "teamScore": 0,
+     "totalGold": 7708,
+     "xp": 8676
+    },
+    "6": {
+     "currentGold": 1630,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 11,
+     "minionsKilled": 22,
+     "participantId": 6,
+     "position": {
+      "x": 7724,
+      "y": 7164
+     },
+     "teamScore": 0,
+     "totalGold": 7330,
+     "xp": 7916
+    },
+    "7": {
+     "currentGold": 111,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 10,
+     "minionsKilled": 4,
+     "participantId": 7,
+     "position": {
+      "x": 4170,
+      "y": 3341
+     },
+     "teamScore": 0,
+     "totalGold": 7461,
+     "xp": 6928
+    },
+    "8": {
+     "currentGold": 839,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 11,
+     "minionsKilled": 13,
+     "participantId": 8,
+     "position": {
+      "x": 5014,
+      "y": 4603
+     },
+     "teamScore": 0,
+     "totalGold": 7289,
+     "xp": 7567
+    },
+    "9": {
+     "currentGold": 1913,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 11,
+     "minionsKilled": 13,
+     "participantId": 9,
+     "position": {
+      "x": 4588,
+      "y": 4457
+     },
+     "teamScore": 0,
+     "totalGold": 8263,
+     "xp": 7957
+    }
+   },
+   "timestamp": 540228
+  },
+  {
+   "events": [
+    {
+     "assistingParticipantIds": [
+      2,
+      5
+     ],
+     "buildingType": "TOWER_BUILDING",
+     "itemId": 0,
+     "killerId": 4,
+     "laneType": "MID_LANE",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 7940,
+      "y": 7710
+     },
+     "skillSlot": 0,
+     "teamId": 200,
+     "timestamp": 552262,
+     "towerType": "OUTER_TURRET",
+     "type": "BUILDING_KILL",
+     "victimId": 0
+    },
+    {
+     "assistingParticipantIds": [
+      1,
+      4,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 2,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 8610,
+      "y": 8059
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 564033,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 10
+    },
+    {
+     "assistingParticipantIds": [
+      1,
+      3,
+      4,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 2,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 7828,
+      "y": 8074
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 570079,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 6
+    },
+    {
+     "assistingParticipantIds": [
+      6,
+      8
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 9,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 8108,
+      "y": 7426
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 584284,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 4
+    }
+   ],
+   "participantFrames": {
+    "1": {
+     "currentGold": 1836,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 12,
+     "minionsKilled": 30,
+     "participantId": 1,
+     "position": {
+      "x": 7612,
+      "y": 8015
+     },
+     "teamScore": 0,
+     "totalGold": 7786,
+     "xp": 8831
+    },
+    "10": {
+     "currentGold": 777,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 11,
+     "minionsKilled": 10,
+     "participantId": 10,
+     "position": {
+      "x": 8833,
+      "y": 7884
+     },
+     "teamScore": 0,
+     "totalGold": 8277,
+     "xp": 7626
+    },
+    "2": {
+     "currentGold": 2158,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 12,
+     "minionsKilled": 19,
+     "participantId": 2,
+     "position": {
+      "x": 7442,
+      "y": 7780
+     },
+     "teamScore": 0,
+     "totalGold": 9443,
+     "xp": 9293
+    },
+    "3": {
+     "currentGold": 842,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 11,
+     "minionsKilled": 17,
+     "participantId": 3,
+     "position": {
+      "x": 7571,
+      "y": 7580
+     },
+     "teamScore": 0,
+     "totalGold": 8542,
+     "xp": 8543
+    },
+    "4": {
+     "currentGold": 2188,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 12,
+     "minionsKilled": 29,
+     "participantId": 4,
+     "position": {
+      "x": 8108,
+      "y": 7426
+     },
+     "teamScore": 0,
+     "totalGold": 8938,
+     "xp": 8784
+    },
+    "5": {
+     "currentGold": 1261,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 12,
+     "minionsKilled": 8,
+     "participantId": 5,
+     "position": {
+      "x": 7988,
+      "y": 7010
+     },
+     "teamScore": 0,
+     "totalGold": 8511,
+     "xp": 9697
+    },
+    "6": {
+     "currentGold": 156,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 12,
+     "minionsKilled": 24,
+     "participantId": 6,
+     "position": {
+      "x": 11896,
+      "y": 11471
+     },
+     "teamScore": 0,
+     "totalGold": 7956,
+     "xp": 8782
+    },
+    "7": {
+     "currentGold": 699,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 11,
+     "minionsKilled": 4,
+     "participantId": 7,
+     "position": {
+      "x": 8642,
+      "y": 9154
+     },
+     "teamScore": 0,
+     "totalGold": 8049,
+     "xp": 7791
+    },
+    "8": {
+     "currentGold": 597,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 11,
+     "minionsKilled": 13,
+     "participantId": 8,
+     "position": {
+      "x": 9368,
+      "y": 8420
+     },
+     "teamScore": 0,
+     "totalGold": 7897,
+     "xp": 8464
+    },
+    "9": {
+     "currentGold": 711,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 12,
+     "minionsKilled": 13,
+     "participantId": 9,
+     "position": {
+      "x": 9208,
+      "y": 8360
+     },
+     "teamScore": 0,
+     "totalGold": 9051,
+     "xp": 9050
+    }
+   },
+   "timestamp": 600259
+  },
+  {
+   "events": [
+    {
+     "assistingParticipantIds": [
+      8,
+      9
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 10,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 7527,
+      "y": 6923
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 612520,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 1
+    },
+    {
+     "assistingParticipantIds": [
+      8
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 7,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6469,
+      "y": 5674
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 613289,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 2
+    },
+    {
+     "assistingParticipantIds": [
+      7,
+      8,
+      10
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 9,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 5845,
+      "y": 4808
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 619301,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 3
+    },
+    {
+     "assistingParticipantIds": [
+      1,
+      3,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 4,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 5979,
+      "y": 4945
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 620571,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 8
+    },
+    {
+     "assistingParticipantIds": [
+      3,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 4,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6019,
+      "y": 4995
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 622641,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 10
+    },
+    {
+     "assistingParticipantIds": [
+      3,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 4,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6266,
+      "y": 5671
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 624415,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 9
+    },
+    {
+     "assistingParticipantIds": [
+      6,
+      7,
+      8
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 9,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 5763,
+      "y": 5267
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 625818,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 5
+    },
+    {
+     "assistingParticipantIds": [
+      7,
+      8,
+      9,
+      10
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 6,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 4965,
+      "y": 4394
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 628323,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 4
+    }
+   ],
+   "participantFrames": {
+    "1": {
+     "currentGold": 416,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 12,
+     "minionsKilled": 33,
+     "participantId": 1,
+     "position": {
+      "x": 4530,
+      "y": 4220
+     },
+     "teamScore": 0,
+     "totalGold": 8416,
+     "xp": 9736
+    },
+    "10": {
+     "currentGold": 129,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 12,
+     "minionsKilled": 11,
+     "participantId": 10,
+     "position": {
+      "x": 8254,
+      "y": 7785
+     },
+     "teamScore": 0,
+     "totalGold": 9079,
+     "xp": 8740
+    },
+    "2": {
+     "currentGold": 447,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 13,
+     "minionsKilled": 23,
+     "participantId": 2,
+     "position": {
+      "x": 4503,
+      "y": 4737
+     },
+     "teamScore": 0,
+     "totalGold": 10057,
+     "xp": 10398
+    },
+    "3": {
+     "currentGold": 473,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 12,
+     "minionsKilled": 17,
+     "participantId": 3,
+     "position": {
+      "x": 4521,
+      "y": 4507
+     },
+     "teamScore": 0,
+     "totalGold": 9223,
+     "xp": 9754
+    },
+    "4": {
+     "currentGold": 543,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 12,
+     "minionsKilled": 29,
+     "participantId": 4,
+     "position": {
+      "x": 4175,
+      "y": 3999
+     },
+     "teamScore": 0,
+     "totalGold": 10068,
+     "xp": 9702
+    },
+    "5": {
+     "currentGold": 320,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 13,
+     "minionsKilled": 8,
+     "participantId": 5,
+     "position": {
+      "x": 3862,
+      "y": 3750
+     },
+     "teamScore": 0,
+     "totalGold": 9150,
+     "xp": 10603
+    },
+    "6": {
+     "currentGold": 1173,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 13,
+     "minionsKilled": 30,
+     "participantId": 6,
+     "position": {
+      "x": 6329,
+      "y": 6009
+     },
+     "teamScore": 0,
+     "totalGold": 8973,
+     "xp": 10651
+    },
+    "7": {
+     "currentGold": 1971,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 12,
+     "minionsKilled": 10,
+     "participantId": 7,
+     "position": {
+      "x": 5914,
+      "y": 6245
+     },
+     "teamScore": 0,
+     "totalGold": 9321,
+     "xp": 9919
+    },
+    "8": {
+     "currentGold": 280,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 12,
+     "minionsKilled": 13,
+     "participantId": 8,
+     "position": {
+      "x": 7552,
+      "y": 7571
+     },
+     "teamScore": 0,
+     "totalGold": 8680,
+     "xp": 9771
+    },
+    "9": {
+     "currentGold": 298,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 13,
+     "minionsKilled": 14,
+     "participantId": 9,
+     "position": {
+      "x": 8125,
+      "y": 8131
+     },
+     "teamScore": 0,
+     "totalGold": 10088,
+     "xp": 10411
+    }
+   },
+   "timestamp": 660265
+  },
+  {
+   "events": [
+    {
+     "assistingParticipantIds": [
+      7,
+      9,
+      10
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 8,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6348,
+      "y": 6231
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 676901,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 2
+    },
+    {
+     "assistingParticipantIds": [
+      2,
+      3,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 4,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6949,
+      "y": 6509
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 677635,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 8
+    },
+    {
+     "assistingParticipantIds": [
+      1,
+      2,
+      4,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 3,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6292,
+      "y": 5775
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 679808,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 7
+    },
+    {
+     "assistingParticipantIds": [
+      7,
+      8,
+      9,
+      10
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 6,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 5667,
+      "y": 6437
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 683148,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 1
+    },
+    {
+     "assistingParticipantIds": [
+      1,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 3,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6133,
+      "y": 5302
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 683349,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 10
+    },
+    {
+     "assistingParticipantIds": [
+      1,
+      2,
+      4,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 3,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 5147,
+      "y": 5472
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 685092,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 9
+    }
+   ],
+   "participantFrames": {
+    "1": {
+     "currentGold": 190,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 13,
+     "minionsKilled": 33,
+     "participantId": 1,
+     "position": {
+      "x": 4423,
+      "y": 4153
+     },
+     "teamScore": 0,
+     "totalGold": 9040,
+     "xp": 10826
+    },
+    "10": {
+     "currentGold": 754,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 12,
+     "minionsKilled": 14,
+     "participantId": 10,
+     "position": {
+      "x": 9183,
+      "y": 8278
+     },
+     "teamScore": 0,
+     "totalGold": 9704,
+     "xp": 9581
+    },
+    "2": {
+     "currentGold": 218,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 14,
+     "minionsKilled": 25,
+     "participantId": 2,
+     "position": {
+      "x": 6473,
+      "y": 6311
+     },
+     "teamScore": 0,
+     "totalGold": 10703,
+     "xp": 11464
+    },
+    "3": {
+     "currentGold": 1799,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 14,
+     "minionsKilled": 22,
+     "participantId": 3,
+     "position": {
+      "x": 7548,
+      "y": 7667
+     },
+     "teamScore": 0,
+     "totalGold": 10549,
+     "xp": 11494
+    },
+    "4": {
+     "currentGold": 1509,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 14,
+     "minionsKilled": 38,
+     "participantId": 4,
+     "position": {
+      "x": 7540,
+      "y": 8124
+     },
+     "teamScore": 0,
+     "totalGold": 11034,
+     "xp": 11442
+    },
+    "5": {
+     "currentGold": 1043,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 14,
+     "minionsKilled": 8,
+     "participantId": 5,
+     "position": {
+      "x": 7716,
+      "y": 7265
+     },
+     "teamScore": 0,
+     "totalGold": 9873,
+     "xp": 12215
+    },
+    "6": {
+     "currentGold": 1917,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 14,
+     "minionsKilled": 32,
+     "participantId": 6,
+     "position": {
+      "x": 8828,
+      "y": 8896
+     },
+     "teamScore": 0,
+     "totalGold": 9717,
+     "xp": 12192
+    },
+    "7": {
+     "currentGold": 18,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 13,
+     "minionsKilled": 10,
+     "participantId": 7,
+     "position": {
+      "x": 10673,
+      "y": 10429
+     },
+     "teamScore": 0,
+     "totalGold": 9918,
+     "xp": 10755
+    },
+    "8": {
+     "currentGold": 62,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 13,
+     "minionsKilled": 14,
+     "participantId": 8,
+     "position": {
+      "x": 8899,
+      "y": 8546
+     },
+     "teamScore": 0,
+     "totalGold": 9452,
+     "xp": 10583
+    },
+    "9": {
+     "currentGold": 924,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 13,
+     "minionsKilled": 16,
+     "participantId": 9,
+     "position": {
+      "x": 11792,
+      "y": 11140
+     },
+     "teamScore": 0,
+     "totalGold": 10714,
+     "xp": 11247
+    }
+   },
+   "timestamp": 720276
+  },
+  {
+   "events": [
+    {
+     "assistingParticipantIds": [
+      8,
+      9
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 7,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6113,
+      "y": 6153
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 756684,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 1
+    },
+    {
+     "assistingParticipantIds": [
+      1,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 2,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 5779,
+      "y": 6745
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 762931,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 6
+    },
+    {
+     "assistingParticipantIds": [
+      8,
+      9,
+      10
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 7,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 5328,
+      "y": 5511
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 764000,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 4
+    }
+   ],
+   "participantFrames": {
+    "1": {
+     "currentGold": 41,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 14,
+     "minionsKilled": 36,
+     "participantId": 1,
+     "position": {
+      "x": 6113,
+      "y": 6153
+     },
+     "teamScore": 0,
+     "totalGold": 9691,
+     "xp": 11568
+    },
+    "10": {
+     "currentGold": 1471,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 13,
+     "minionsKilled": 18,
+     "participantId": 10,
+     "position": {
+      "x": 5400,
+      "y": 4710
+     },
+     "teamScore": 0,
+     "totalGold": 10421,
+     "xp": 10820
+    },
+    "2": {
+     "currentGold": 1020,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 14,
+     "minionsKilled": 28,
+     "participantId": 2,
+     "position": {
+      "x": 4324,
+      "y": 4753
+     },
+     "teamScore": 0,
+     "totalGold": 11505,
+     "xp": 12205
+    },
+    "3": {
+     "currentGold": 2345,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 14,
+     "minionsKilled": 22,
+     "participantId": 3,
+     "position": {
+      "x": 4324,
+      "y": 4603
+     },
+     "teamScore": 0,
+     "totalGold": 11095,
+     "xp": 12202
+    },
+    "4": {
+     "currentGold": 2061,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 14,
+     "minionsKilled": 38,
+     "participantId": 4,
+     "position": {
+      "x": 5328,
+      "y": 5511
+     },
+     "teamScore": 0,
+     "totalGold": 11586,
+     "xp": 12183
+    },
+    "5": {
+     "currentGold": 1644,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 14,
+     "minionsKilled": 9,
+     "participantId": 5,
+     "position": {
+      "x": 4370,
+      "y": 3905
+     },
+     "teamScore": 0,
+     "totalGold": 10474,
+     "xp": 12895
+    },
+    "6": {
+     "currentGold": 2555,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 15,
+     "minionsKilled": 36,
+     "participantId": 6,
+     "position": {
+      "x": 5779,
+      "y": 6745
+     },
+     "teamScore": 0,
+     "totalGold": 10355,
+     "xp": 13186
+    },
+    "7": {
+     "currentGold": 985,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 14,
+     "minionsKilled": 12,
+     "participantId": 7,
+     "position": {
+      "x": 5485,
+      "y": 5360
+     },
+     "teamScore": 0,
+     "totalGold": 10885,
+     "xp": 11965
+    },
+    "8": {
+     "currentGold": 792,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 14,
+     "minionsKilled": 16,
+     "participantId": 8,
+     "position": {
+      "x": 5346,
+      "y": 5156
+     },
+     "teamScore": 0,
+     "totalGold": 10182,
+     "xp": 11793
+    },
+    "9": {
+     "currentGold": 1624,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 14,
+     "minionsKilled": 20,
+     "participantId": 9,
+     "position": {
+      "x": 5306,
+      "y": 5289
+     },
+     "teamScore": 0,
+     "totalGold": 11414,
+     "xp": 12457
+    }
+   },
+   "timestamp": 780288
+  },
+  {
+   "events": [
+    {
+     "assistingParticipantIds": [
+      3,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 2,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 5439,
+      "y": 5169
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 781927,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 8
+    },
+    {
+     "assistingParticipantIds": [
+      8,
+      9,
+      10
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 7,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 5232,
+      "y": 4986
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 784302,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 2
+    },
+    {
+     "assistingParticipantIds": [
+      2,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 3,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 5237,
+      "y": 4817
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 785304,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 10
+    },
+    {
+     "assistingParticipantIds": [
+      2,
+      3
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 5,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6318,
+      "y": 5593
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 786908,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 9
+    },
+    {
+     "assistingParticipantIds": [
+      8,
+      10
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 7,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 4858,
+      "y": 4151
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 789313,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 5
+    },
+    {
+     "assistingParticipantIds": [
+      7
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 9,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 7594,
+      "y": 7163
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 830869,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 1
+    },
+    {
+     "assistingParticipantIds": [
+      1,
+      4
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 3,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 7619,
+      "y": 7119
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 831539,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 7
+    }
+   ],
+   "participantFrames": {
+    "1": {
+     "currentGold": 1107,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 15,
+     "minionsKilled": 45,
+     "participantId": 1,
+     "position": {
+      "x": 7594,
+      "y": 7163
+     },
+     "teamScore": 0,
+     "totalGold": 10757,
+     "xp": 13113
+    },
+    "10": {
+     "currentGold": 1227,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 14,
+     "minionsKilled": 25,
+     "participantId": 10,
+     "position": {
+      "x": 8293,
+      "y": 7551
+     },
+     "teamScore": 0,
+     "totalGold": 11477,
+     "xp": 12633
+    },
+    "2": {
+     "currentGold": 613,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 15,
+     "minionsKilled": 28,
+     "participantId": 2,
+     "position": {
+      "x": 6744,
+      "y": 6919
+     },
+     "teamScore": 0,
+     "totalGold": 12523,
+     "xp": 13523
+    },
+    "3": {
+     "currentGold": 3884,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 15,
+     "minionsKilled": 27,
+     "participantId": 3,
+     "position": {
+      "x": 7109,
+      "y": 6686
+     },
+     "teamScore": 0,
+     "totalGold": 12634,
+     "xp": 14652
+    },
+    "4": {
+     "currentGold": 908,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 14,
+     "minionsKilled": 38,
+     "participantId": 4,
+     "position": {
+      "x": 6959,
+      "y": 6949
+     },
+     "teamScore": 0,
+     "totalGold": 12458,
+     "xp": 12884
+    },
+    "5": {
+     "currentGold": 317,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 15,
+     "minionsKilled": 10,
+     "participantId": 5,
+     "position": {
+      "x": 7284,
+      "y": 6505
+     },
+     "teamScore": 0,
+     "totalGold": 11567,
+     "xp": 14046
+    },
+    "6": {
+     "currentGold": 1190,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 15,
+     "minionsKilled": 36,
+     "participantId": 6,
+     "position": {
+      "x": 11896,
+      "y": 11471
+     },
+     "teamScore": 0,
+     "totalGold": 11165,
+     "xp": 13486
+    },
+    "7": {
+     "currentGold": 2308,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 15,
+     "minionsKilled": 12,
+     "participantId": 7,
+     "position": {
+      "x": 7619,
+      "y": 7119
+     },
+     "teamScore": 0,
+     "totalGold": 12208,
+     "xp": 13577
+    },
+    "8": {
+     "currentGold": 409,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 14,
+     "minionsKilled": 16,
+     "participantId": 8,
+     "position": {
+      "x": 8452,
+      "y": 8377
+     },
+     "teamScore": 0,
+     "totalGold": 11099,
+     "xp": 12818
+    },
+    "9": {
+     "currentGold": 1440,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 15,
+     "minionsKilled": 20,
+     "participantId": 9,
+     "position": {
+      "x": 8169,
+      "y": 7709
+     },
+     "teamScore": 0,
+     "totalGold": 12430,
+     "xp": 13913
+    }
+   },
+   "timestamp": 840305
+  },
+  {
+   "events": [
+    {
+     "assistingParticipantIds": [
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 3,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 9033,
+      "y": 8150
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 871651,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 10
+    },
+    {
+     "assistingParticipantIds": [
+      3,
+      4,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 2,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 8120,
+      "y": 8224
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 879672,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 8
+    },
+    {
+     "assistingParticipantIds": [
+      6,
+      8,
+      9,
+      10
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 7,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 7053,
+      "y": 7466
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 881610,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 4
+    },
+    {
+     "assistingParticipantIds": [
+      7,
+      8,
+      9,
+      10
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 6,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 7697,
+      "y": 8114
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 882847,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 2
+    }
+   ],
+   "participantFrames": {
+    "1": {
+     "currentGold": 747,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 15,
+     "minionsKilled": 45,
+     "participantId": 1,
+     "position": {
+      "x": 6314,
+      "y": 6674
+     },
+     "teamScore": 0,
+     "totalGold": 11597,
+     "xp": 13662
+    },
+    "10": {
+     "currentGold": 574,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 15,
+     "minionsKilled": 27,
+     "participantId": 10,
+     "position": {
+      "x": 9033,
+      "y": 8150
+     },
+     "teamScore": 0,
+     "totalGold": 12424,
+     "xp": 13887
+    },
+    "2": {
+     "currentGold": 386,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 15,
+     "minionsKilled": 31,
+     "participantId": 2,
+     "position": {
+      "x": 7697,
+      "y": 8114
+     },
+     "teamScore": 0,
+     "totalGold": 13596,
+     "xp": 14538
+    },
+    "3": {
+     "currentGold": 4968,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 16,
+     "minionsKilled": 28,
+     "participantId": 3,
+     "position": {
+      "x": 6217,
+      "y": 6715
+     },
+     "teamScore": 0,
+     "totalGold": 13718,
+     "xp": 16076
+    },
+    "4": {
+     "currentGold": 1959,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 15,
+     "minionsKilled": 48,
+     "participantId": 4,
+     "position": {
+      "x": 7053,
+      "y": 7466
+     },
+     "teamScore": 0,
+     "totalGold": 13509,
+     "xp": 14180
+    },
+    "5": {
+     "currentGold": 1312,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 16,
+     "minionsKilled": 10,
+     "participantId": 5,
+     "position": {
+      "x": 6403,
+      "y": 6524
+     },
+     "teamScore": 0,
+     "totalGold": 12562,
+     "xp": 15590
+    },
+    "6": {
+     "currentGold": 2353,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 15,
+     "minionsKilled": 40,
+     "participantId": 6,
+     "position": {
+      "x": 6802,
+      "y": 7541
+     },
+     "teamScore": 0,
+     "totalGold": 12328,
+     "xp": 14610
+    },
+    "7": {
+     "currentGold": 921,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 15,
+     "minionsKilled": 12,
+     "participantId": 7,
+     "position": {
+      "x": 7458,
+      "y": 6666
+     },
+     "teamScore": 0,
+     "totalGold": 13271,
+     "xp": 14393
+    },
+    "8": {
+     "currentGold": 458,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 15,
+     "minionsKilled": 17,
+     "participantId": 8,
+     "position": {
+      "x": 8120,
+      "y": 8224
+     },
+     "teamScore": 0,
+     "totalGold": 12048,
+     "xp": 14178
+    },
+    "9": {
+     "currentGold": 2447,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 16,
+     "minionsKilled": 26,
+     "participantId": 9,
+     "position": {
+      "x": 7419,
+      "y": 7683
+     },
+     "teamScore": 0,
+     "totalGold": 13437,
+     "xp": 15074
+    }
+   },
+   "timestamp": 900311
+  },
+  {
+   "events": [
+    {
+     "assistingParticipantIds": [
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 3,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 9109,
+      "y": 8079
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 924962,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 10
+    },
+    {
+     "assistingParticipantIds": [
+      8
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 7,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 7213,
+      "y": 7048
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 943752,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 4
+    },
+    {
+     "assistingParticipantIds": [
+      7,
+      8
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 6,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6996,
+      "y": 7332
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 947260,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 1
+    }
+   ],
+   "participantFrames": {
+    "1": {
+     "currentGold": 269,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 16,
+     "minionsKilled": 57,
+     "participantId": 1,
+     "position": {
+      "x": 6996,
+      "y": 7332
+     },
+     "teamScore": 0,
+     "totalGold": 12669,
+     "xp": 15031
+    },
+    "10": {
+     "currentGold": 246,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 16,
+     "minionsKilled": 27,
+     "participantId": 10,
+     "position": {
+      "x": 11549,
+      "y": 11193
+     },
+     "teamScore": 0,
+     "totalGold": 13246,
+     "xp": 14872
+    },
+    "2": {
+     "currentGold": 1208,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 16,
+     "minionsKilled": 31,
+     "participantId": 2,
+     "position": {
+      "x": 5410,
+      "y": 5677
+     },
+     "teamScore": 0,
+     "totalGold": 14418,
+     "xp": 14920
+    },
+    "3": {
+     "currentGold": 6055,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 17,
+     "minionsKilled": 31,
+     "participantId": 3,
+     "position": {
+      "x": 5299,
+      "y": 5475
+     },
+     "teamScore": 0,
+     "totalGold": 14805,
+     "xp": 17391
+    },
+    "4": {
+     "currentGold": 669,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 16,
+     "minionsKilled": 48,
+     "participantId": 4,
+     "position": {
+      "x": 7213,
+      "y": 7048
+     },
+     "teamScore": 0,
+     "totalGold": 14319,
+     "xp": 14705
+    },
+    "5": {
+     "currentGold": 2262,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 17,
+     "minionsKilled": 10,
+     "participantId": 5,
+     "position": {
+      "x": 5542,
+      "y": 5044
+     },
+     "teamScore": 0,
+     "totalGold": 13512,
+     "xp": 16901
+    },
+    "6": {
+     "currentGold": 3594,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 16,
+     "minionsKilled": 52,
+     "participantId": 6,
+     "position": {
+      "x": 6146,
+      "y": 6176
+     },
+     "teamScore": 0,
+     "totalGold": 13569,
+     "xp": 16394
+    },
+    "7": {
+     "currentGold": 2028,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 16,
+     "minionsKilled": 14,
+     "participantId": 7,
+     "position": {
+      "x": 6198,
+      "y": 5957
+     },
+     "teamScore": 0,
+     "totalGold": 14378,
+     "xp": 15787
+    },
+    "8": {
+     "currentGold": 854,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 16,
+     "minionsKilled": 18,
+     "participantId": 8,
+     "position": {
+      "x": 6141,
+      "y": 5897
+     },
+     "teamScore": 0,
+     "totalGold": 13044,
+     "xp": 15829
+    },
+    "9": {
+     "currentGold": 3387,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 17,
+     "minionsKilled": 28,
+     "participantId": 9,
+     "position": {
+      "x": 6631,
+      "y": 5999
+     },
+     "teamScore": 0,
+     "totalGold": 14377,
+     "xp": 16594
+    }
+   },
+   "timestamp": 960343
+  },
+  {
+   "events": [
+    {
+     "assistingParticipantIds": [
+      3,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 2,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6244,
+      "y": 5883
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 962594,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 8
+    },
+    {
+     "assistingParticipantIds": [
+      3,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 2,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6491,
+      "y": 5596
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 963496,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 9
+    },
+    {
+     "assistingParticipantIds": [
+      6,
+      8,
+      9
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 7,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 4995,
+      "y": 5800
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 967173,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 2
+    },
+    {
+     "assistingParticipantIds": [
+      7,
+      8
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 6,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 5526,
+      "y": 4587
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 975345,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 3
+    },
+    {
+     "assistingParticipantIds": [
+      1,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 4,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 8093,
+      "y": 7045
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 1012630,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 10
+    },
+    {
+     "assistingParticipantIds": [
+      6,
+      7,
+      10
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 9,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6829,
+      "y": 6395
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 1015038,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 1
+    },
+    {
+     "assistingParticipantIds": [
+      1,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 4,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 7099,
+      "y": 6639
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 1015873,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 6
+    }
+   ],
+   "participantFrames": {
+    "1": {
+     "currentGold": 1218,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 16,
+     "minionsKilled": 59,
+     "participantId": 1,
+     "position": {
+      "x": 6829,
+      "y": 6395
+     },
+     "teamScore": 0,
+     "totalGold": 13618,
+     "xp": 16341
+    },
+    "10": {
+     "currentGold": 1230,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 17,
+     "minionsKilled": 33,
+     "participantId": 10,
+     "position": {
+      "x": 8093,
+      "y": 7045
+     },
+     "teamScore": 0,
+     "totalGold": 14230,
+     "xp": 16819
+    },
+    "2": {
+     "currentGold": 1212,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 16,
+     "minionsKilled": 31,
+     "participantId": 2,
+     "position": {
+      "x": 5500,
+      "y": 5674
+     },
+     "teamScore": 0,
+     "totalGold": 15622,
+     "xp": 15903
+    },
+    "3": {
+     "currentGold": 1511,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 31,
+     "participantId": 3,
+     "position": {
+      "x": 4631,
+      "y": 4364
+     },
+     "teamScore": 0,
+     "totalGold": 15711,
+     "xp": 18422
+    },
+    "4": {
+     "currentGold": 1219,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 16,
+     "minionsKilled": 53,
+     "participantId": 4,
+     "position": {
+      "x": 6170,
+      "y": 5546
+     },
+     "teamScore": 0,
+     "totalGold": 15719,
+     "xp": 16363
+    },
+    "5": {
+     "currentGold": 3402,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 16,
+     "participantId": 5,
+     "position": {
+      "x": 5657,
+      "y": 5841
+     },
+     "teamScore": 0,
+     "totalGold": 14652,
+     "xp": 19823
+    },
+    "6": {
+     "currentGold": 5135,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 17,
+     "minionsKilled": 53,
+     "participantId": 6,
+     "position": {
+      "x": 7099,
+      "y": 6639
+     },
+     "teamScore": 0,
+     "totalGold": 15110,
+     "xp": 17806
+    },
+    "7": {
+     "currentGold": 3166,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 17,
+     "minionsKilled": 14,
+     "participantId": 7,
+     "position": {
+      "x": 6313,
+      "y": 5703
+     },
+     "teamScore": 0,
+     "totalGold": 15516,
+     "xp": 17700
+    },
+    "8": {
+     "currentGold": 97,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 17,
+     "minionsKilled": 18,
+     "participantId": 8,
+     "position": {
+      "x": 8533,
+      "y": 8354
+     },
+     "teamScore": 0,
+     "totalGold": 13937,
+     "xp": 16721
+    },
+    "9": {
+     "currentGold": 942,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 17,
+     "minionsKilled": 28,
+     "participantId": 9,
+     "position": {
+      "x": 6676,
+      "y": 6009
+     },
+     "teamScore": 0,
+     "totalGold": 15332,
+     "xp": 17339
+    }
+   },
+   "timestamp": 1020353
+  },
+  {
+   "events": [
+    {
+     "assistingParticipantIds": [
+      9,
+      10
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 7,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 5790,
+      "y": 5392
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 1021689,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 4
+    },
+    {
+     "assistingParticipantIds": [
+      8
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 7,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6078,
+      "y": 5699
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 1050064,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 5
+    },
+    {
+     "assistingParticipantIds": [
+      8,
+      9
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 7,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 5564,
+      "y": 5744
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 1054760,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 2
+    },
+    {
+     "assistingParticipantIds": [
+      8,
+      9
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 7,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 5769,
+      "y": 6111
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 1078948,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 4
+    }
+   ],
+   "participantFrames": {
+    "1": {
+     "currentGold": 564,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 17,
+     "minionsKilled": 59,
+     "participantId": 1,
+     "position": {
+      "x": 6214,
+      "y": 5608
+     },
+     "teamScore": 0,
+     "totalGold": 14464,
+     "xp": 17177
+    },
+    "10": {
+     "currentGold": 1483,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 17,
+     "minionsKilled": 39,
+     "participantId": 10,
+     "position": {
+      "x": 7023,
+      "y": 6145
+     },
+     "teamScore": 0,
+     "totalGold": 15233,
+     "xp": 18202
+    },
+    "2": {
+     "currentGold": 627,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 17,
+     "minionsKilled": 33,
+     "participantId": 2,
+     "position": {
+      "x": 5564,
+      "y": 5744
+     },
+     "teamScore": 0,
+     "totalGold": 16487,
+     "xp": 16686
+    },
+    "3": {
+     "currentGold": 2383,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 32,
+     "participantId": 3,
+     "position": {
+      "x": 5725,
+      "y": 5622
+     },
+     "teamScore": 0,
+     "totalGold": 16583,
+     "xp": 19239
+    },
+    "4": {
+     "currentGold": 1040,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 17,
+     "minionsKilled": 59,
+     "participantId": 4,
+     "position": {
+      "x": 5769,
+      "y": 6111
+     },
+     "teamScore": 0,
+     "totalGold": 16640,
+     "xp": 17174
+    },
+    "5": {
+     "currentGold": 1984,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 19,
+     "participantId": 5,
+     "position": {
+      "x": 6078,
+      "y": 5699
+     },
+     "teamScore": 0,
+     "totalGold": 15534,
+     "xp": 20552
+    },
+    "6": {
+     "currentGold": 612,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 53,
+     "participantId": 6,
+     "position": {
+      "x": 6542,
+      "y": 7285
+     },
+     "teamScore": 0,
+     "totalGold": 15962,
+     "xp": 18483
+    },
+    "7": {
+     "currentGold": 4736,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 15,
+     "participantId": 7,
+     "position": {
+      "x": 5865,
+      "y": 5862
+     },
+     "teamScore": 0,
+     "totalGold": 17086,
+     "xp": 19832
+    },
+    "8": {
+     "currentGold": 1160,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 21,
+     "participantId": 8,
+     "position": {
+      "x": 7874,
+      "y": 7351
+     },
+     "teamScore": 0,
+     "totalGold": 15000,
+     "xp": 18580
+    },
+    "9": {
+     "currentGold": 2011,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 32,
+     "participantId": 9,
+     "position": {
+      "x": 6968,
+      "y": 6367
+     },
+     "teamScore": 0,
+     "totalGold": 16401,
+     "xp": 19513
+    }
+   },
+   "timestamp": 1080385
+  },
+  {
+   "events": [
+    {
+     "assistingParticipantIds": [
+      8
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 7,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 5224,
+      "y": 5048
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 1084175,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 3
+    },
+    {
+     "assistingParticipantIds": [
+      7,
+      8,
+      10
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 9,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 5693,
+      "y": 5043
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 1084944,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 1
+    },
+    {
+     "assistingParticipantIds": [
+      8,
+      9,
+      10
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 7,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 4116,
+      "y": 3440
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 1105027,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 5
+    },
+    {
+     "assistingParticipantIds": [
+      6,
+      7,
+      8,
+      9
+     ],
+     "buildingType": "TOWER_BUILDING",
+     "itemId": 0,
+     "killerId": 10,
+     "laneType": "MID_LANE",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 3856,
+      "y": 3811
+     },
+     "skillSlot": 0,
+     "teamId": 100,
+     "timestamp": 1110038,
+     "towerType": "INNER_TURRET",
+     "type": "BUILDING_KILL",
+     "victimId": 0
+    },
+    {
+     "assistingParticipantIds": [
+      7,
+      8,
+      10
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 9,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 2447,
+      "y": 3407
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 1112309,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 2
+    },
+    {
+     "assistingParticipantIds": [
+      6,
+      8,
+      9,
+      10
+     ],
+     "buildingType": "INHIBITOR_BUILDING",
+     "itemId": 0,
+     "killerId": 7,
+     "laneType": "MID_LANE",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 3106,
+      "y": 3194
+     },
+     "skillSlot": 0,
+     "teamId": 100,
+     "timestamp": 1115850,
+     "towerType": "",
+     "type": "BUILDING_KILL",
+     "victimId": 0
+    },
+    {
+     "assistingParticipantIds": [
+      8,
+      10
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 7,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 2476,
+      "y": 2783
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 1131817,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 1
+    },
+    {
+     "assistingParticipantIds": [
+      6,
+      8,
+      9,
+      10
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 7,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 2513,
+      "y": 2737
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 1135525,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 4
+    },
+    {
+     "assistingParticipantIds": [
+      8,
+      9
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 7,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 3141,
+      "y": 2005
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 1139804,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 3
+    }
+   ],
+   "participantFrames": {
+    "1": {
+     "currentGold": 1410,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 17,
+     "minionsKilled": 59,
+     "participantId": 1,
+     "position": {
+      "x": 2476,
+      "y": 2783
+     },
+     "teamScore": 0,
+     "totalGold": 15310,
+     "xp": 17852
+    },
+    "10": {
+     "currentGold": 2808,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 47,
+     "participantId": 10,
+     "position": {
+      "x": 4167,
+      "y": 2828
+     },
+     "teamScore": 0,
+     "totalGold": 16558,
+     "xp": 20585
+    },
+    "2": {
+     "currentGold": 1477,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 17,
+     "minionsKilled": 35,
+     "participantId": 2,
+     "position": {
+      "x": 2447,
+      "y": 3407
+     },
+     "teamScore": 0,
+     "totalGold": 17337,
+     "xp": 17219
+    },
+    "3": {
+     "currentGold": 543,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 33,
+     "participantId": 3,
+     "position": {
+      "x": 3141,
+      "y": 2005
+     },
+     "teamScore": 0,
+     "totalGold": 17443,
+     "xp": 19913
+    },
+    "4": {
+     "currentGold": 1979,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 17,
+     "minionsKilled": 65,
+     "participantId": 4,
+     "position": {
+      "x": 2513,
+      "y": 2737
+     },
+     "teamScore": 0,
+     "totalGold": 17579,
+     "xp": 18239
+    },
+    "5": {
+     "currentGold": 1146,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 19,
+     "participantId": 5,
+     "position": {
+      "x": 4116,
+      "y": 3440
+     },
+     "teamScore": 0,
+     "totalGold": 16356,
+     "xp": 21085
+    },
+    "6": {
+     "currentGold": 1747,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 56,
+     "participantId": 6,
+     "position": {
+      "x": 2629,
+      "y": 3056
+     },
+     "teamScore": 0,
+     "totalGold": 17097,
+     "xp": 20866
+    },
+    "7": {
+     "currentGold": 6660,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 15,
+     "participantId": 7,
+     "position": {
+      "x": 3227,
+      "y": 2113
+     },
+     "teamScore": 0,
+     "totalGold": 19010,
+     "xp": 22215
+    },
+    "8": {
+     "currentGold": 2520,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 23,
+     "participantId": 8,
+     "position": {
+      "x": 3714,
+      "y": 2940
+     },
+     "teamScore": 0,
+     "totalGold": 16360,
+     "xp": 20863
+    },
+    "9": {
+     "currentGold": 3476,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 39,
+     "participantId": 9,
+     "position": {
+      "x": 3617,
+      "y": 2074
+     },
+     "teamScore": 0,
+     "totalGold": 17866,
+     "xp": 21896
+    }
+   },
+   "timestamp": 1140398
+  },
+  {
+   "events": [
+    {
+     "assistingParticipantIds": [],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 6,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 1302,
+      "y": 2239
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 1168160,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 2
+    },
+    {
+     "assistingParticipantIds": [
+      6,
+      8
+     ],
+     "buildingType": "TOWER_BUILDING",
+     "itemId": 0,
+     "killerId": 10,
+     "laneType": "MID_LANE",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 2061,
+      "y": 2575
+     },
+     "skillSlot": 0,
+     "teamId": 100,
+     "timestamp": 1171500,
+     "towerType": "NEXUS_TURRET",
+     "type": "BUILDING_KILL",
+     "victimId": 0
+    },
+    {
+     "assistingParticipantIds": [
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 4,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 3764,
+      "y": 2075
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 1180213,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 10
+    },
+    {
+     "assistingParticipantIds": [
+      2,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 4,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 4068,
+      "y": 3129
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 1181950,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 6
+    },
+    {
+     "assistingParticipantIds": [
+      1,
+      4,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 3,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 3619,
+      "y": 2758
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 1187851,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 8
+    },
+    {
+     "assistingParticipantIds": [
+      1,
+      5
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 3,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 3264,
+      "y": 3766
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 1189455,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 9
+    },
+    {
+     "assistingParticipantIds": [
+      8,
+      9
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 7,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 4126,
+      "y": 3451
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 1192995,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 3
+    }
+   ],
+   "participantFrames": {
+    "1": {
+     "currentGold": 978,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 66,
+     "participantId": 1,
+     "position": {
+      "x": 2802,
+      "y": 2737
+     },
+     "teamScore": 0,
+     "totalGold": 16378,
+     "xp": 19533
+    },
+    "10": {
+     "currentGold": 2732,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 49,
+     "participantId": 10,
+     "position": {
+      "x": 3764,
+      "y": 2075
+     },
+     "teamScore": 0,
+     "totalGold": 17582,
+     "xp": 21284
+    },
+    "2": {
+     "currentGold": 573,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 17,
+     "minionsKilled": 37,
+     "participantId": 2,
+     "position": {
+      "x": 1302,
+      "y": 2239
+     },
+     "teamScore": 0,
+     "totalGold": 18283,
+     "xp": 18267
+    },
+    "3": {
+     "currentGold": 303,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 33,
+     "participantId": 3,
+     "position": {
+      "x": 4126,
+      "y": 3451
+     },
+     "teamScore": 0,
+     "totalGold": 18703,
+     "xp": 20791
+    },
+    "4": {
+     "currentGold": 3198,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 66,
+     "participantId": 4,
+     "position": {
+      "x": 6102,
+      "y": 5327
+     },
+     "teamScore": 0,
+     "totalGold": 18798,
+     "xp": 19820
+    },
+    "5": {
+     "currentGold": 2227,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 19,
+     "participantId": 5,
+     "position": {
+      "x": 5226,
+      "y": 4330
+     },
+     "teamScore": 0,
+     "totalGold": 17437,
+     "xp": 23727
+    },
+    "6": {
+     "currentGold": 1349,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 56,
+     "participantId": 6,
+     "position": {
+      "x": 4068,
+      "y": 3129
+     },
+     "teamScore": 0,
+     "totalGold": 18199,
+     "xp": 22568
+    },
+    "7": {
+     "currentGold": 7832,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 15,
+     "participantId": 7,
+     "position": {
+      "x": 6670,
+      "y": 5979
+     },
+     "teamScore": 0,
+     "totalGold": 20182,
+     "xp": 23068
+    },
+    "8": {
+     "currentGold": 3566,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 23,
+     "participantId": 8,
+     "position": {
+      "x": 3619,
+      "y": 2758
+     },
+     "teamScore": 0,
+     "totalGold": 17406,
+     "xp": 21908
+    },
+    "9": {
+     "currentGold": 2861,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 42,
+     "participantId": 9,
+     "position": {
+      "x": 3264,
+      "y": 3766
+     },
+     "teamScore": 0,
+     "totalGold": 18951,
+     "xp": 22988
+    }
+   },
+   "timestamp": 1200414
+  },
+  {
+   "events": [
+    {
+     "assistingParticipantIds": [],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 7,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 8227,
+      "y": 7343
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 1212240,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 4
+    },
+    {
+     "assistingParticipantIds": [
+      7,
+      8
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 6,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 6645,
+      "y": 7144
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 1242799,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 1
+    },
+    {
+     "assistingParticipantIds": [
+      6,
+      7,
+      8
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 9,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 3993,
+      "y": 4101
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 1258839,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 3
+    }
+   ],
+   "participantFrames": {
+    "1": {
+     "currentGold": 2039,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 74,
+     "participantId": 1,
+     "position": {
+      "x": 6645,
+      "y": 7144
+     },
+     "teamScore": 0,
+     "totalGold": 17439,
+     "xp": 21106
+    },
+    "10": {
+     "currentGold": 2526,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 50,
+     "participantId": 10,
+     "position": {
+      "x": 5051,
+      "y": 4640
+     },
+     "teamScore": 0,
+     "totalGold": 18526,
+     "xp": 22759
+    },
+    "2": {
+     "currentGold": 1576,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 42,
+     "participantId": 2,
+     "position": {
+      "x": 4058,
+      "y": 3710
+     },
+     "teamScore": 0,
+     "totalGold": 19286,
+     "xp": 19670
+    },
+    "3": {
+     "currentGold": 1188,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 36,
+     "participantId": 3,
+     "position": {
+      "x": 3993,
+      "y": 4101
+     },
+     "teamScore": 0,
+     "totalGold": 19588,
+     "xp": 21448
+    },
+    "4": {
+     "currentGold": 88,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 66,
+     "participantId": 4,
+     "position": {
+      "x": 4132,
+      "y": 3691
+     },
+     "teamScore": 0,
+     "totalGold": 19608,
+     "xp": 20120
+    },
+    "5": {
+     "currentGold": 3135,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 20,
+     "participantId": 5,
+     "position": {
+      "x": 4059,
+      "y": 3135
+     },
+     "teamScore": 0,
+     "totalGold": 18345,
+     "xp": 24987
+    },
+    "6": {
+     "currentGold": 1142,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 71,
+     "participantId": 6,
+     "position": {
+      "x": 4869,
+      "y": 5234
+     },
+     "teamScore": 0,
+     "totalGold": 19492,
+     "xp": 24043
+    },
+    "7": {
+     "currentGold": 9007,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 15,
+     "participantId": 7,
+     "position": {
+      "x": 4767,
+      "y": 5206
+     },
+     "teamScore": 0,
+     "totalGold": 21357,
+     "xp": 25533
+    },
+    "8": {
+     "currentGold": 4525,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 24,
+     "participantId": 8,
+     "position": {
+      "x": 5062,
+      "y": 5371
+     },
+     "teamScore": 0,
+     "totalGold": 18365,
+     "xp": 23036
+    },
+    "9": {
+     "currentGold": 879,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 43,
+     "participantId": 9,
+     "position": {
+      "x": 4221,
+      "y": 3897
+     },
+     "teamScore": 0,
+     "totalGold": 19969,
+     "xp": 24044
+    }
+   },
+   "timestamp": 1260416
+  },
+  {
+   "events": [
+    {
+     "assistingParticipantIds": [
+      8,
+      10
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 9,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 4058,
+      "y": 3710
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 1261285,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 2
+    },
+    {
+     "assistingParticipantIds": [
+      7,
+      8,
+      9
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 10,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 3983,
+      "y": 3332
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 1263690,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 4
+    },
+    {
+     "assistingParticipantIds": [
+      8,
+      9,
+      10
+     ],
+     "buildingType": "",
+     "itemId": 0,
+     "killerId": 7,
+     "laneType": "",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 1514,
+      "y": 1160
+     },
+     "skillSlot": 0,
+     "teamId": 0,
+     "timestamp": 1273176,
+     "towerType": "",
+     "type": "CHAMPION_KILL",
+     "victimId": 5
+    },
+    {
+     "assistingParticipantIds": [
+      6,
+      8,
+      9,
+      10
+     ],
+     "buildingType": "TOWER_BUILDING",
+     "itemId": 0,
+     "killerId": 7,
+     "laneType": "MID_LANE",
+     "monsterSubType": "",
+     "monsterType": "",
+     "participantId": 0,
+     "position": {
+      "x": 2506,
+      "y": 2110
+     },
+     "skillSlot": 0,
+     "teamId": 100,
+     "timestamp": 1280425,
+     "towerType": "NEXUS_TURRET",
+     "type": "BUILDING_KILL",
+     "victimId": 0
+    }
+   ],
+   "participantFrames": {
+    "1": {
+     "currentGold": 2410,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 74,
+     "participantId": 1,
+     "position": {
+      "x": 1009,
+      "y": 1079
+     },
+     "teamScore": 0,
+     "totalGold": 17810,
+     "xp": 21243
+    },
+    "10": {
+     "currentGold": 3382,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 55,
+     "participantId": 10,
+     "position": {
+      "x": 2579,
+      "y": 2483
+     },
+     "teamScore": 0,
+     "totalGold": 19382,
+     "xp": 23939
+    },
+    "2": {
+     "currentGold": 1947,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 42,
+     "participantId": 2,
+     "position": {
+      "x": 4058,
+      "y": 3710
+     },
+     "teamScore": 0,
+     "totalGold": 19657,
+     "xp": 19807
+    },
+    "3": {
+     "currentGold": 1560,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 36,
+     "participantId": 3,
+     "position": {
+      "x": 3993,
+      "y": 4101
+     },
+     "teamScore": 0,
+     "totalGold": 19960,
+     "xp": 21586
+    },
+    "4": {
+     "currentGold": 460,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 66,
+     "participantId": 4,
+     "position": {
+      "x": 3983,
+      "y": 3332
+     },
+     "teamScore": 0,
+     "totalGold": 19980,
+     "xp": 20257
+    },
+    "5": {
+     "currentGold": 3507,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 20,
+     "participantId": 5,
+     "position": {
+      "x": 1514,
+      "y": 1160
+     },
+     "teamScore": 0,
+     "totalGold": 18717,
+     "xp": 25125
+    },
+    "6": {
+     "currentGold": 1742,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 72,
+     "participantId": 6,
+     "position": {
+      "x": 2409,
+      "y": 2674
+     },
+     "teamScore": 0,
+     "totalGold": 20092,
+     "xp": 24995
+    },
+    "7": {
+     "currentGold": 9788,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 15,
+     "participantId": 7,
+     "position": {
+      "x": 2122,
+      "y": 1545
+     },
+     "teamScore": 0,
+     "totalGold": 22138,
+     "xp": 26626
+    },
+    "8": {
+     "currentGold": 5174,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 24,
+     "participantId": 8,
+     "position": {
+      "x": 2591,
+      "y": 2424
+     },
+     "teamScore": 0,
+     "totalGold": 19014,
+     "xp": 24216
+    },
+    "9": {
+     "currentGold": 1607,
+     "dominionScore": 0,
+     "jungleMinionsKilled": 0,
+     "level": 18,
+     "minionsKilled": 43,
+     "participantId": 9,
+     "position": {
+      "x": 2127,
+      "y": 1760
+     },
+     "teamScore": 0,
+     "totalGold": 20697,
+     "xp": 25186
+    }
+   },
+   "timestamp": 1287841
+  }
+ ]
+}

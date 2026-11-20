@@ -1,0 +1,4154 @@
+[
+ {
+  "active": false,
+  "alias": "Annie",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/1.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Annie/Skins/Base/AnnieLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Annie/Skins/Base/Images/annie_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/1.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 1,
+  "isVisibleInClient": true,
+  "name": "アニー",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1792243979000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1792243979000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/1.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/1.ogg",
+  "title": "闇の申し子"
+ },
+ {
+  "active": false,
+  "alias": "TwistedFate",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/4.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/TwistedFate/skins/base/TwistedFateLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/TwistedFate/skins/base/Images/twistedfate_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/4.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 4,
+  "isVisibleInClient": true,
+  "name": "ツイステッド・フェイト",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1794803367000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1794803367000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "mage",
+   "marksman"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/4.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/4.ogg",
+  "title": "不敗のイカサマ師"
+ },
+ {
+  "active": false,
+  "alias": "XinZhao",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/5.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/XinZhao/Skins/Base/XinZhaoReworkLoadScreen_0.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/XinZhao/Skins/Base/Images/XinZhaoRework_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/5.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 5,
+  "isVisibleInClient": true,
+  "name": "シン・ジャオ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1794226486000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1794226486000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/5.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/5.ogg",
+  "title": "デマーシアの家令長"
+ },
+ {
+  "active": false,
+  "alias": "Leblanc",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/7.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Leblanc/Skins/Base/LeblancLoadScreen_0.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Leblanc/Skins/Base/Images/Leblanc_splash_centered_0.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/7.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 7,
+  "isVisibleInClient": true,
+  "name": "ルブラン",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1792147724000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1792147724000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "assassin",
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/7.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/7.ogg",
+  "title": "幻惑の奇術師"
+ },
+ {
+  "active": false,
+  "alias": "MasterYi",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/11.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/MasterYi/Skins/Base/MasterYiLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/MasterYi/Skins/Base/Images/masteryi_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/11.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 11,
+  "isVisibleInClient": true,
+  "name": "マスター・イー",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791808153000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791808153000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/11.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/11.ogg",
+  "title": "ウージューの剣客"
+ },
+ {
+  "active": false,
+  "alias": "Alistar",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/12.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Alistar/Skins/Base/AlistarLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Alistar/Skins/Base/Images/alistar_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/12.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 12,
+  "isVisibleInClient": true,
+  "name": "アリスター",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1792206733000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1792206733000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/12.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/12.ogg",
+  "title": "ミノタウロスの戦士"
+ },
+ {
+  "active": false,
+  "alias": "Sion",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/14.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Sion/Skins/Base/SionLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Sion/Skins/Base/Images/sion_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/14.ogg",
+  "disabledQueues": [],
+  "freeToPlay": true,
+  "id": 14,
+  "isVisibleInClient": true,
+  "name": "サイオン",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": false,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 0,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 0,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "tank",
+   "fighter"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/14.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/14.ogg",
+  "title": "不死身の重戦車"
+ },
+ {
+  "active": false,
+  "alias": "Sivir",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/15.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Sivir/Skins/Base/SivirLoadscreen_0.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Sivir/Skins/Base/Images/sivir_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/15.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 15,
+  "isVisibleInClient": true,
+  "name": "シヴィア",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1792243998000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1792243998000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "marksman"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/15.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/15.ogg",
+  "title": "戦場の女王"
+ },
+ {
+  "active": false,
+  "alias": "Soraka",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/16.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Soraka/Skins/Base/SorakaLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Soraka/Skins/Base/Images/soraka_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/16.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 16,
+  "isVisibleInClient": true,
+  "name": "ソラカ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1792243995000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1792243995000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/16.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/16.ogg",
+  "title": "星の子"
+ },
+ {
+  "active": false,
+  "alias": "Teemo",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/17.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Teemo/Skins/Base/TeemoLoadScreen_0.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Teemo/Skins/Base/Images/teemo_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/17.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 17,
+  "isVisibleInClient": true,
+  "name": "ティーモ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791808010000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791808010000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "marksman",
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/17.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/17.ogg",
+  "title": "俊足の斥候"
+ },
+ {
+  "active": false,
+  "alias": "Warwick",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/19.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Warwick/Skins/Base/WarwickLoadscreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Warwick/Skins/Base/Images/warwick_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/19.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 19,
+  "isVisibleInClient": true,
+  "name": "ワーウィック",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1792074826000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1792074826000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/19.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/19.ogg",
+  "title": "解き放たれたゾウンの激憤"
+ },
+ {
+  "active": false,
+  "alias": "Nunu",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/20.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Nunu/Skins/Base/NunuLoadscreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Nunu/Skins/Base/Images/nunu_splash_centered_0.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/20.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 20,
+  "isVisibleInClient": true,
+  "name": "ヌヌ＆ウィルンプ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791808175000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791808175000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "tank",
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/20.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/20.ogg",
+  "title": "少年とイエティ"
+ },
+ {
+  "active": false,
+  "alias": "MissFortune",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/21.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/MissFortune/Skins/Base/MissFortuneLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/MissFortune/Skins/Base/Images/missfortune_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/21.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 21,
+  "isVisibleInClient": true,
+  "name": "ミス・フォーチュン",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791713163000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791713163000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "marksman",
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/21.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/21.ogg",
+  "title": "美貌の賞金稼ぎ"
+ },
+ {
+  "active": false,
+  "alias": "Ashe",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/22.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Ashe/Skins/Base/AsheLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Ashe/Skins/Base/Images/ashe_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/22.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 22,
+  "isVisibleInClient": true,
+  "name": "アッシュ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1792243963000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1792243963000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "marksman",
+   "support"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/22.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/22.ogg",
+  "title": "氷の射手"
+ },
+ {
+  "active": false,
+  "alias": "Tryndamere",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/23.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Tryndamere/Skins/Base/TryndamereLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Tryndamere/Skins/Base/Images/tryndamere_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/23.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 23,
+  "isVisibleInClient": true,
+  "name": "トリンダメア",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1794827947000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1794827947000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/23.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/23.ogg",
+  "title": "孤高の蛮王"
+ },
+ {
+  "active": false,
+  "alias": "Morgana",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/25.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Morgana/Skins/Base/MorganaLoadscreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Morgana/Skins/Base/Images/morgana_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/25.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 25,
+  "isVisibleInClient": true,
+  "name": "モルガナ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791893913000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791893913000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/25.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/25.ogg",
+  "title": "堕天の高潔"
+ },
+ {
+  "active": false,
+  "alias": "Zilean",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/26.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Zilean/Skins/Base/ZileanLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Zilean/Skins/Base/Images/zilean_splash_centered_0.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/26.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 26,
+  "isVisibleInClient": true,
+  "name": "ジリアン",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791808059000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791808059000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/26.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/26.ogg",
+  "title": "時の番人"
+ },
+ {
+  "active": false,
+  "alias": "Singed",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/27.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Singed/Skins/Base/SingedLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Singed/Skins/Base/Images/singed_splash_centered_0.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/27.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 27,
+  "isVisibleInClient": true,
+  "name": "シンジド",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791717926000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791717926000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "tank",
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/27.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/27.ogg",
+  "title": "マッドケミスト"
+ },
+ {
+  "active": false,
+  "alias": "Twitch",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/29.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Twitch/Skins/Base/TwitchLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Twitch/Skins/Base/Images/twitch_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/29.ogg",
+  "disabledQueues": [],
+  "freeToPlay": true,
+  "id": 29,
+  "isVisibleInClient": true,
+  "name": "トゥイッチ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": false,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 0,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 0,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "marksman",
+   "assassin"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/29.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/29.ogg",
+  "title": "黒死のドブネズミ"
+ },
+ {
+  "active": false,
+  "alias": "Karthus",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/30.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Karthus/Skins/Base/KarthusLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Karthus/Skins/Base/Images/karthus_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/30.ogg",
+  "disabledQueues": [],
+  "freeToPlay": true,
+  "id": 30,
+  "isVisibleInClient": true,
+  "name": "カーサス",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1794572457000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1794572457000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/30.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/30.ogg",
+  "title": "死を歌う者"
+ },
+ {
+  "active": false,
+  "alias": "Chogath",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/31.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Chogath/skins/base/ChogathLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Chogath/skins/base/Images/chogath_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/31.ogg",
+  "disabledQueues": [],
+  "freeToPlay": true,
+  "id": 31,
+  "isVisibleInClient": true,
+  "name": "チョ＝ガス",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1793439182000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1793439182000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "tank",
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/31.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/31.ogg",
+  "title": "未知なる恐怖"
+ },
+ {
+  "active": false,
+  "alias": "Amumu",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/32.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Amumu/Skins/Base/AmumuLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Amumu/Skins/Base/Images/amumu_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/32.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 32,
+  "isVisibleInClient": true,
+  "name": "アムム",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791895335000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791895335000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/32.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/32.ogg",
+  "title": "めそめそミイラ"
+ },
+ {
+  "active": false,
+  "alias": "Rammus",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/33.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Rammus/skins/base/RammusLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Rammus/skins/base/Images/rammus_splash_centered_0.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/33.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 33,
+  "isVisibleInClient": true,
+  "name": "ラムス",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791980109000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791980109000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "tank"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/33.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/33.ogg",
+  "title": "アーマージロ"
+ },
+ {
+  "active": false,
+  "alias": "Anivia",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/34.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Anivia/Skins/Base/AniviaLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Anivia/Skins/Base/Images/anivia_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/34.ogg",
+  "disabledQueues": [],
+  "freeToPlay": true,
+  "id": 34,
+  "isVisibleInClient": true,
+  "name": "アニビア",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791733426000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791733426000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/34.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/34.ogg",
+  "title": "氷の不死鳥"
+ },
+ {
+  "active": false,
+  "alias": "Shaco",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/35.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Shaco/Skins/Base/ShacoLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Shaco/Skins/Base/Images/shaco_splash_centered_0.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/35.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 35,
+  "isVisibleInClient": true,
+  "name": "シャコ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791807964000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791807964000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "assassin"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/35.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/35.ogg",
+  "title": "悪魔の道化師"
+ },
+ {
+  "active": false,
+  "alias": "DrMundo",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/36.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/DrMundo/Skins/Base/DrMundoLoadscreen_0.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/DrMundo/Skins/Base/Images/drmundo_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/36.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 36,
+  "isVisibleInClient": true,
+  "name": "ドクター・ムンド",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1792244010000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1792244010000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "tank",
+   "fighter"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/36.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/36.ogg",
+  "title": "ゾウンの狂人"
+ },
+ {
+  "active": false,
+  "alias": "Sona",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/37.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Sona/Skins/Base/SonaLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Sona/Skins/Base/Images/sona_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/37.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 37,
+  "isVisibleInClient": true,
+  "name": "ソナ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791981092000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791981092000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/37.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/37.ogg",
+  "title": "沈黙の弦奏師"
+ },
+ {
+  "active": false,
+  "alias": "Karma",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/43.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Karma/Skins/Base/KarmaLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Karma/Skins/Base/Images/karma_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/43.ogg",
+  "disabledQueues": [],
+  "freeToPlay": true,
+  "id": 43,
+  "isVisibleInClient": true,
+  "name": "カルマ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": false,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 0,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 0,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/43.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/43.ogg",
+  "title": "目覚めし者"
+ },
+ {
+  "active": false,
+  "alias": "Veigar",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/45.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Veigar/Skins/Base/VeigarLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Veigar/Skins/Base/Images/veigar_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/45.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 45,
+  "isVisibleInClient": true,
+  "name": "ベイガー",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791732567000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791732567000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/45.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/45.ogg",
+  "title": "小さき大魔王"
+ },
+ {
+  "active": false,
+  "alias": "Trundle",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/48.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Trundle/Skins/Base/TrundleLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Trundle/Skins/Base/Images/trundle_splash_centered_0.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/48.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 48,
+  "isVisibleInClient": true,
+  "name": "トランドル",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1792074843000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1792074843000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/48.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/48.ogg",
+  "title": "トロールキング"
+ },
+ {
+  "active": false,
+  "alias": "Swain",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/50.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Swain/Skins/Base/SwainLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Swain/Skins/Base/Images/swain_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/50.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 50,
+  "isVisibleInClient": true,
+  "name": "スウェイン",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791732514000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791732514000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/50.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/50.ogg",
+  "title": "ノクサス帝国元帥"
+ },
+ {
+  "active": false,
+  "alias": "Caitlyn",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/51.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Caitlyn/Skins/Base/CaitlynLoadscreen_0.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Caitlyn/Skins/Base/Images/caitlyn_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/51.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 51,
+  "isVisibleInClient": true,
+  "name": "ケイトリン",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791719313000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791719313000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "marksman"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/51.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/51.ogg",
+  "title": "ピルトーヴァーの保安官"
+ },
+ {
+  "active": false,
+  "alias": "Blitzcrank",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/53.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Blitzcrank/Skins/Base/BlitzcrankLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Blitzcrank/Skins/Base/Images/blitzcrank_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/53.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 53,
+  "isVisibleInClient": true,
+  "name": "ブリッツクランク",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791808132000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791808132000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/53.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/53.ogg",
+  "title": "偉大なるスチームゴーレム"
+ },
+ {
+  "active": false,
+  "alias": "Malphite",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/54.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Malphite/Skins/Base/MalphiteLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Malphite/Skins/Base/Images/malphite_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/54.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 54,
+  "isVisibleInClient": true,
+  "name": "マルファイト",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791980149000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791980149000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "tank",
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/54.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/54.ogg",
+  "title": "モノリスの欠片"
+ },
+ {
+  "active": false,
+  "alias": "JarvanIV",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/59.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/JarvanIV/Skins/Base/JarvanIVLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/JarvanIV/Skins/Base/Images/jarvaniv_splash_centered_0.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/59.ogg",
+  "disabledQueues": [],
+  "freeToPlay": true,
+  "id": 59,
+  "isVisibleInClient": true,
+  "name": "ジャーヴァンⅣ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": false,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 0,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 0,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/59.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/59.ogg",
+  "title": "デマーシアの儀範"
+ },
+ {
+  "active": false,
+  "alias": "Orianna",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/61.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Orianna/Skins/Base/OriannaLoadscreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Orianna/Skins/Base/Images/orianna_splash_centered_0.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/61.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 61,
+  "isVisibleInClient": true,
+  "name": "オリアナ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791731222000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791731222000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/61.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/61.ogg",
+  "title": "時計仕掛けの舞姫"
+ },
+ {
+  "active": false,
+  "alias": "MonkeyKing",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/62.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/MonkeyKing/Skins/Base/MonkeyKingLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/MonkeyKing/Skins/Base/Images/monkeyking_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/62.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 62,
+  "isVisibleInClient": true,
+  "name": "ウーコン",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791980120000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791980120000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/62.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/62.ogg",
+  "title": "美猴王"
+ },
+ {
+  "active": false,
+  "alias": "Brand",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/63.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Brand/Skins/Base/BrandLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Brand/Skins/Base/Images/brand_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/63.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 63,
+  "isVisibleInClient": true,
+  "name": "ブランド",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791731038000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791731038000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/63.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/63.ogg",
+  "title": "復讐の炎"
+ },
+ {
+  "active": false,
+  "alias": "Udyr",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/77.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Udyr/Skins/Base/UdyrLoadscreen_0.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Udyr/Skins/Base/Images/udyr_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/77.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 77,
+  "isVisibleInClient": true,
+  "name": "ウディア",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1794572472000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1794572472000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/77.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/77.ogg",
+  "title": "精霊と歩む者"
+ },
+ {
+  "active": false,
+  "alias": "Poppy",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/78.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Poppy/Skins/Base/PoppyLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Poppy/Skins/Base/Images/poppy_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/78.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 78,
+  "isVisibleInClient": true,
+  "name": "ポッピー",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1792244017000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1792244017000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "tank",
+   "fighter"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/78.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/78.ogg",
+  "title": "大鎚の守護者"
+ },
+ {
+  "active": false,
+  "alias": "Pantheon",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/80.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Pantheon/Skins/Base/PantheonLoadscreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Pantheon/Skins/Base/Images/pantheon_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/80.ogg",
+  "disabledQueues": [],
+  "freeToPlay": true,
+  "id": 80,
+  "isVisibleInClient": true,
+  "name": "パンテオン",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": false,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 0,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 0,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/80.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/80.ogg",
+  "title": "砕けぬ槍"
+ },
+ {
+  "active": false,
+  "alias": "Mordekaiser",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/82.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Mordekaiser/Skins/Base/MordekaiserLoadscreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Mordekaiser/Skins/Base/Images/mordekaiser_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/82.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 82,
+  "isVisibleInClient": true,
+  "name": "モルデカイザー",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791732437000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791732437000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "fighter",
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/82.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/82.ogg",
+  "title": "鋼の魂奪者"
+ },
+ {
+  "active": false,
+  "alias": "Garen",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/86.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Garen/Skins/Base/GarenLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Garen/Skins/Base/Images/garen_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/86.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 86,
+  "isVisibleInClient": true,
+  "name": "ガレン",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791719902000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791719902000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/86.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/86.ogg",
+  "title": "デマーシアの勇士"
+ },
+ {
+  "active": false,
+  "alias": "Leona",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/89.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Leona/Skins/Base/LeonaLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Leona/Skins/Base/Images/leona_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/89.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 89,
+  "isVisibleInClient": true,
+  "name": "レオナ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791895315000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791895315000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/89.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/89.ogg",
+  "title": "暁光の戦士"
+ },
+ {
+  "active": false,
+  "alias": "Malzahar",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/90.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Malzahar/Skins/Base/MalzaharLoadscreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Malzahar/Skins/Base/Images/malzahar_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/90.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 90,
+  "isVisibleInClient": true,
+  "name": "マルザハール",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791808032000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791808032000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/90.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/90.ogg",
+  "title": "ヴォイドの予言者"
+ },
+ {
+  "active": false,
+  "alias": "Talon",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/91.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Talon/Skins/Base/TalonLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Talon/Skins/Base/Images/talon_splash_centered_0.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/91.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 91,
+  "isVisibleInClient": true,
+  "name": "タロン",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1792065630000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1792065630000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "assassin"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/91.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/91.ogg",
+  "title": "将軍の懐刀"
+ },
+ {
+  "active": false,
+  "alias": "KogMaw",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/96.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/KogMaw/Skins/Base/KogmawLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/KogMaw/Skins/Base/Images/kogmaw_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/96.ogg",
+  "disabledQueues": [],
+  "freeToPlay": true,
+  "id": 96,
+  "isVisibleInClient": true,
+  "name": "コグ＝マウ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": false,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 0,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 0,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "marksman",
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/96.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/96.ogg",
+  "title": "深淵のアギト"
+ },
+ {
+  "active": false,
+  "alias": "Lux",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/99.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Lux/Skins/Base/LuxLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Lux/Skins/Base/Images/lux_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/99.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 99,
+  "isVisibleInClient": true,
+  "name": "ラックス",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1792243973000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1792243973000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/99.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/99.ogg",
+  "title": "光の才女"
+ },
+ {
+  "active": false,
+  "alias": "Shyvana",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/102.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Shyvana/Skins/Base/ShyvanaLoadScreen_0.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Shyvana/Skins/Base/Images/Shyvana_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/102.ogg",
+  "disabledQueues": [],
+  "freeToPlay": true,
+  "id": 102,
+  "isVisibleInClient": true,
+  "name": "シヴァーナ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": false,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 0,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 0,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/102.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/102.ogg",
+  "title": "半龍人"
+ },
+ {
+  "active": false,
+  "alias": "Ahri",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/103.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Ahri/Skins/Base/AhriLoadscreen_0.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Ahri/Skins/Base/Images/ahri_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/103.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 103,
+  "isVisibleInClient": true,
+  "name": "アーリ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791732554000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791732554000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "mage",
+   "assassin"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/103.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/103.ogg",
+  "title": "九尾の狐"
+ },
+ {
+  "active": false,
+  "alias": "Volibear",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/106.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Volibear/Skins/Base/VolibearLoadscreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Volibear/Skins/Base/Images/volibear_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/106.ogg",
+  "disabledQueues": [],
+  "freeToPlay": true,
+  "id": 106,
+  "isVisibleInClient": true,
+  "name": "ボリベア",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": false,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 0,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 0,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/106.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/106.ogg",
+  "title": "無慈悲の嵐"
+ },
+ {
+  "active": false,
+  "alias": "Nautilus",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/111.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Nautilus/Skins/Base/NautilusLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Nautilus/Skins/Base/Images/nautilus_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/111.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 111,
+  "isVisibleInClient": true,
+  "name": "ノーチラス",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791895300000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791895300000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/111.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/111.ogg",
+  "title": "深海の巨人"
+ },
+ {
+  "active": false,
+  "alias": "Viktor",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/112.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Viktor/Skins/Base/ViktorLoadScreen_0.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Viktor/Skins/Base/Images/Viktor_splash_centered_0.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/112.ogg",
+  "disabledQueues": [],
+  "freeToPlay": true,
+  "id": 112,
+  "isVisibleInClient": true,
+  "name": "ビクター",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": false,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 0,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 0,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/112.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/112.ogg",
+  "title": "アーケインの先触れ"
+ },
+ {
+  "active": false,
+  "alias": "Sejuani",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/113.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Sejuani/Skins/Base/SejuaniLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Sejuani/Skins/Base/Images/sejuani_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/113.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 113,
+  "isVisibleInClient": true,
+  "name": "セジュアニ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1792243939000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1792243939000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "tank"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/113.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/113.ogg",
+  "title": "極北の激憤"
+ },
+ {
+  "active": false,
+  "alias": "Fiora",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/114.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Fiora/Skins/Base/FioraLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Fiora/Skins/Base/Images/fiora_splash_centered_0.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/114.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 114,
+  "isVisibleInClient": true,
+  "name": "フィオラ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1794803380000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1794803380000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/114.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/114.ogg",
+  "title": "高潔なるデュエリスト"
+ },
+ {
+  "active": false,
+  "alias": "Darius",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/122.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Darius/Skins/Base/DariusLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Darius/Skins/Base/Images/darius_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/122.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 122,
+  "isVisibleInClient": true,
+  "name": "ダリウス",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791719236000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791719236000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/122.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/122.ogg",
+  "title": "ノクサスの戦斧"
+ },
+ {
+  "active": false,
+  "alias": "Diana",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/131.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Diana/Skins/Base/DianaLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Diana/Skins/Base/Images/diana_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/131.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 131,
+  "isVisibleInClient": true,
+  "name": "ダイアナ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1792243929000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1792243929000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/131.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/131.ogg",
+  "title": "嘲りの月"
+ },
+ {
+  "active": false,
+  "alias": "AurelionSol",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/136.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/AurelionSol/Skins/Base/AurelionSolLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/AurelionSol/Skins/Base/Images/aurelionsol_splash_centered_0.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/136.ogg",
+  "disabledQueues": [],
+  "freeToPlay": true,
+  "id": 136,
+  "isVisibleInClient": true,
+  "name": "オレリオン・ソル",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": false,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 0,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 0,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/136.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/136.ogg",
+  "title": "星を創りし者"
+ },
+ {
+  "active": false,
+  "alias": "Seraphine",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/147.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Seraphine/Skins/Base/SeraphineLoadscreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Seraphine/Skins/Base/Images/seraphine_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/147.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 147,
+  "isVisibleInClient": true,
+  "name": "セラフィーン",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1794572424000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1794572424000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/147.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/147.ogg",
+  "title": "希望のメロディー"
+ },
+ {
+  "active": false,
+  "alias": "Yasuo",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/157.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Yasuo/Skins/Base/YasuoLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Yasuo/Skins/Base/Images/yasuo_splash_centered_0.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/157.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 157,
+  "isVisibleInClient": true,
+  "name": "ヤスオ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1794226423000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1794226423000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/157.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/157.ogg",
+  "title": "赦されざる者"
+ },
+ {
+  "active": false,
+  "alias": "Taliyah",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/163.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Taliyah/Skins/Base/TaliyahLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Taliyah/Skins/Base/Images/taliyah_splash_centered_0.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/163.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 163,
+  "isVisibleInClient": true,
+  "name": "タリヤ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791816807000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791816807000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/163.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/163.ogg",
+  "title": "ストーンウィーバー"
+ },
+ {
+  "active": false,
+  "alias": "Camille",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/164.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Camille/skins/base/CamilleLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Camille/skins/base/Images/camille_splash_centered_0.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/164.ogg",
+  "disabledQueues": [],
+  "freeToPlay": true,
+  "id": 164,
+  "isVisibleInClient": true,
+  "name": "カミール",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": false,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 0,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 0,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/164.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/164.ogg",
+  "title": "スチールシャドウ"
+ },
+ {
+  "active": false,
+  "alias": "Braum",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/201.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Braum/Skins/Base/BraumLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Braum/Skins/Base/Images/braum_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/201.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 201,
+  "isVisibleInClient": true,
+  "name": "ブラウム",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791980136000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791980136000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/201.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/201.ogg",
+  "title": "フレヨルドの漢気"
+ },
+ {
+  "active": false,
+  "alias": "Kindred",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/203.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Kindred/skins/base/KindredLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Kindred/skins/base/Images/kindred_splash_centered_0.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/203.ogg",
+  "disabledQueues": [],
+  "freeToPlay": true,
+  "id": 203,
+  "isVisibleInClient": true,
+  "name": "キンドレッド",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": false,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 0,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 0,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "marksman"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/203.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/203.ogg",
+  "title": "永遠なる狩人"
+ },
+ {
+  "active": false,
+  "alias": "Jinx",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/222.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jinx/Skins/Base/JinxLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jinx/Skins/Base/Images/jinx_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/222.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 222,
+  "isVisibleInClient": true,
+  "name": "ジンクス",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791895276000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791895276000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "marksman"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/222.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/222.ogg",
+  "title": "暴走パンクガール"
+ },
+ {
+  "active": false,
+  "alias": "Illaoi",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/420.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Illaoi/Skins/Base/IllaoiLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Illaoi/Skins/Base/Images/illaoi_splash_centered_0.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/420.ogg",
+  "disabledQueues": [],
+  "freeToPlay": true,
+  "id": 420,
+  "isVisibleInClient": true,
+  "name": "イラオイ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": false,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 0,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 0,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/420.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/420.ogg",
+  "title": "海の女司祭"
+ },
+ {
+  "active": false,
+  "alias": "Kalista",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/429.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Kalista/Skins/Base/KalistaLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Kalista/Skins/Base/Images/kalista_splash_centered_0.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/429.ogg",
+  "disabledQueues": [],
+  "freeToPlay": true,
+  "id": 429,
+  "isVisibleInClient": true,
+  "name": "カリスタ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": false,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 0,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 0,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "marksman"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/429.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/429.ogg",
+  "title": "復讐の槍"
+ },
+ {
+  "active": false,
+  "alias": "Bard",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/432.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Bard/Skins/Base/BardLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Bard/Skins/Base/Images/bard_splash_centered_0.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/432.ogg",
+  "disabledQueues": [],
+  "freeToPlay": true,
+  "id": 432,
+  "isVisibleInClient": true,
+  "name": "バード",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": false,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 0,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 0,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/432.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/432.ogg",
+  "title": "流離いの庇護者"
+ },
+ {
+  "active": false,
+  "alias": "Sylas",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/517.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Sylas/Skins/Base/SylasLoadscreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Sylas/Skins/Base/Images/sylas_splash_centered_0.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/517.ogg",
+  "disabledQueues": [],
+  "freeToPlay": true,
+  "id": 517,
+  "isVisibleInClient": true,
+  "name": "サイラス",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": false,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 0,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 0,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "mage",
+   "assassin"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/517.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/517.ogg",
+  "title": "解き放たれし者"
+ },
+ {
+  "active": false,
+  "alias": "Aphelios",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/523.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Aphelios/Skins/Base/ApheliosLoadscreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Aphelios/Skins/Base/Images/aphelios_splash_centered_0.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/523.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 523,
+  "isVisibleInClient": true,
+  "name": "アフェリオス",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791728717000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791728717000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "marksman"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/523.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/523.ogg",
+  "title": "信ずる者の武器"
+ },
+ {
+  "active": false,
+  "alias": "Rell",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/526.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Rell/Skins/Base/RellLoadscreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Rell/Skins/Base/Images/rell_splash_centered_0.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/526.ogg",
+  "disabledQueues": [],
+  "freeToPlay": true,
+  "id": 526,
+  "isVisibleInClient": true,
+  "name": "レル",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": false,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 0,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 0,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/526.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/526.ogg",
+  "title": "鋼鉄の乙女"
+ },
+ {
+  "active": false,
+  "alias": "Yone",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/777.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Yone/Skins/Base/YoneLoadscreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Yone/Skins/Base/Images/yone_splash_centered_0.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/777.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 777,
+  "isVisibleInClient": true,
+  "name": "ヨネ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791733446000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791733446000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/777.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/777.ogg",
+  "title": "忘られざる者"
+ },
+ {
+  "active": false,
+  "alias": "Sett",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/875.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Sett/Skins/Base/SettLoadscreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Sett/Skins/Base/Images/sett_splash_centered_0.jpg",
+  "botEnabled": true,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/875.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 875,
+  "isVisibleInClient": true,
+  "name": "セト",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1792855314000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1792855314000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/875.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/875.ogg",
+  "title": "ザ・ボス"
+ },
+ {
+  "active": false,
+  "alias": "Gwen",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/887.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Gwen/Skins/Base/GwenLoadscreen_0.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Gwen/Skins/Base/Images/gwen_splash_centered_0.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/887.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 887,
+  "isVisibleInClient": true,
+  "name": "グウェン",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1794572578000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1794572578000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "fighter"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/887.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/887.ogg",
+  "title": "聖なるお針子"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Annie",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60001.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Annie/Skins/Base/Jade_AnnieLoadScreen.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Annie/Skins/Base/Images/Jade_Annie_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60001.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60001,
+  "isVisibleInClient": true,
+  "name": "アニー",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1792243979000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1792243979000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "0b95894e-0df2-470e-b282-6c5f5cf41955",
+  "relatedPrimeItemId": 1,
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60001.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60001.ogg",
+  "title": "闇の申し子"
+ },
+ {
+  "active": false,
+  "alias": "Jade_TwistedFate",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60004.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_TwistedFate/skins/base/Jade_TwistedFateLoadScreen.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_TwistedFate/skins/base/Images/Jade_TwistedFate_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60004.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60004,
+  "isVisibleInClient": true,
+  "name": "ツイステッド・フェイト",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1794803367000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1794803367000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "cf9428c9-230d-4bd7-9e28-f09269bf2a47",
+  "relatedPrimeItemId": 4,
+  "roles": [
+   "mage",
+   "marksman"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60004.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60004.ogg",
+  "title": "不敗のイカサマ師"
+ },
+ {
+  "active": false,
+  "alias": "Jade_XinZhao",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60005.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_XinZhao/Skins/Base/Jade_XinZhaoReworkLoadScreen_0.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_XinZhao/Skins/Base/Images/Jade_XinZhaoRework_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60005.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60005,
+  "isVisibleInClient": true,
+  "name": "シン・ジャオ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1794226486000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1794226486000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "5aec3771-c92f-4a86-a43e-f00fbd2db5f6",
+  "relatedPrimeItemId": 5,
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60005.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60005.ogg",
+  "title": "デマーシアの家令長"
+ },
+ {
+  "active": false,
+  "alias": "Jade_MasterYi",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60011.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_MasterYi/Skins/Base/Jade_MasterYiLoadScreen.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_MasterYi/Skins/Base/Images/Jade_MasterYi_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60011.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60011,
+  "isVisibleInClient": true,
+  "name": "マスター・イー",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791808153000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791808153000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "0b4f900a-05a2-40eb-b966-c26a854fd472",
+  "relatedPrimeItemId": 11,
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60011.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60011.ogg",
+  "title": "ウージューの剣客"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Alistar",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60012.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Alistar/Skins/Base/Jade_AlistarLoadScreen.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Alistar/Skins/Base/Images/Jade_Alistar_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60012.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60012,
+  "isVisibleInClient": true,
+  "name": "アリスター",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1792206733000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1792206733000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "68840740-4a18-4af1-815a-a3b670d37fb8",
+  "relatedPrimeItemId": 12,
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60012.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60012.ogg",
+  "title": "ミノタウロスの戦士"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Sivir",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60015.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Sivir/Skins/Base/Jade_SivirLoadscreen_0.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Sivir/Skins/Base/Images/Jade_Sivir_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60015.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60015,
+  "isVisibleInClient": true,
+  "name": "シヴィア",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1792243998000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1792243998000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "4196b22e-0803-4399-815b-1126422949ab",
+  "relatedPrimeItemId": 15,
+  "roles": [
+   "marksman"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60015.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60015.ogg",
+  "title": "戦場の女王"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Soraka",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60016.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Soraka/Skins/Base/Jade_SorakaLoadScreen.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Soraka/Skins/Base/Images/Jade_Soraka_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60016.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60016,
+  "isVisibleInClient": true,
+  "name": "ソラカ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1792243995000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1792243995000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "2e3c9b95-2005-49ce-be0b-811d1bc02634",
+  "relatedPrimeItemId": 16,
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60016.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60016.ogg",
+  "title": "星の子"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Teemo",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60017.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Teemo/Skins/Base/Jade_TeemoLoadScreen_0.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Teemo/Skins/Base/Images/Jade_Teemo_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60017.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60017,
+  "isVisibleInClient": true,
+  "name": "ティーモ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791808010000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791808010000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "0751f02e-72e5-40c3-bde0-00d01e8bc0f9",
+  "relatedPrimeItemId": 17,
+  "roles": [
+   "marksman",
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60017.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60017.ogg",
+  "title": "俊足の斥候"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Warwick",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60019.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Warwick/Skins/Base/Jade_WarwickLoadscreen.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Warwick/Skins/Base/Images/Jade_Warwick_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60019.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60019,
+  "isVisibleInClient": true,
+  "name": "ワーウィック",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1792074826000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1792074826000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "af2cf03c-dae3-4998-b24d-fbca76c39a16",
+  "relatedPrimeItemId": 19,
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60019.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60019.ogg",
+  "title": "血の狩人"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Nunu",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60020.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Nunu/Skins/Base/Jade_NunuLoadScreen.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Nunu/Skins/Base/Images/Jade_Nunu_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60020.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60020,
+  "isVisibleInClient": true,
+  "name": "ヌヌ＆ウィルンプ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791808175000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791808175000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "2cc3fe64-8edb-41c2-a6cd-f9cd6d93dde6",
+  "relatedPrimeItemId": 20,
+  "roles": [
+   "tank",
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60020.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60020.ogg",
+  "title": "イエティを駆る少年"
+ },
+ {
+  "active": false,
+  "alias": "Jade_MissFortune",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60021.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_MissFortune/Skins/Base/Jade_MissFortuneLoadScreen.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_MissFortune/Skins/Base/Images/Jade_MissFortune_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60021.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60021,
+  "isVisibleInClient": true,
+  "name": "ミス・フォーチュン",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791713163000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791713163000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "a2675968-f147-4cbf-b067-d15a6109b34c",
+  "relatedPrimeItemId": 21,
+  "roles": [
+   "marksman",
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60021.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60021.ogg",
+  "title": "美貌の賞金稼ぎ"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Ashe",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60022.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Ashe/Skins/Base/Jade_AsheLoadScreen_0.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Ashe/Skins/Base/Images/jade_ashe_splash_centered_0.project_jade_16_16.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60022.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60022,
+  "isVisibleInClient": true,
+  "name": "アッシュ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1792243963000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1792243963000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "7f276de2-1a5f-4ad3-aaf8-8137c0224304",
+  "relatedPrimeItemId": 22,
+  "roles": [
+   "marksman",
+   "support"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60022.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60022.ogg",
+  "title": "氷の射手"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Tryndamere",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60023.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Tryndamere/Skins/Base/Jade_TryndamereLoadScreen_0.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Tryndamere/Skins/Base/Images/Jade_Tryndamere_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60023.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60023,
+  "isVisibleInClient": true,
+  "name": "トリンダメア",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1794827947000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1794827947000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "417ecd9e-b090-496d-b51b-94498950ec75",
+  "relatedPrimeItemId": 23,
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60023.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60023.ogg",
+  "title": "孤高の蛮王"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Morgana",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60025.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Morgana/Skins/Base/Jade_MorganaLoadscreen.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Morgana/Skins/Base/Images/Jade_Morgana_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60025.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60025,
+  "isVisibleInClient": true,
+  "name": "モルガナ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791893913000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791893913000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "c5c4606a-a436-4125-8f33-2afb2423ad60",
+  "relatedPrimeItemId": 25,
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60025.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60025.ogg",
+  "title": "不屈の堕天使"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Zilean",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60026.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Zilean/Skins/Base/Jade_ZileanLoadScreen_0.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Zilean/Skins/Base/Images/Jade_Zilean_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60026.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60026,
+  "isVisibleInClient": true,
+  "name": "ジリアン",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791808059000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791808059000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "829f170b-4fcf-413b-9ff5-e598fd4412e9",
+  "relatedPrimeItemId": 26,
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60026.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60026.ogg",
+  "title": "時の番人"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Singed",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60027.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Singed/Skins/Base/Jade_SingedLoadScreen_0.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Singed/Skins/Base/Images/Jade_Singed_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60027.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60027,
+  "isVisibleInClient": true,
+  "name": "シンジド",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791717926000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791717926000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "3dea3293-2007-4136-9ead-ac2443eadd59",
+  "relatedPrimeItemId": 27,
+  "roles": [
+   "tank",
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60027.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60027.ogg",
+  "title": "マッドケミスト"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Karthus",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60030.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Karthus/Skins/Base/Jade_KarthusLoadScreen.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Karthus/Skins/Base/Images/Jade_Karthus_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60030.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60030,
+  "isVisibleInClient": true,
+  "name": "カーサス",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1794572457000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1794572457000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "a1ee1a8a-59ee-44dd-941f-4fcbd8f0facc",
+  "relatedPrimeItemId": 30,
+  "roles": [
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60030.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60030.ogg",
+  "title": "死を歌う者"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Chogath",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60031.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Chogath/skins/base/Jade_ChogathLoadScreen_0.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Chogath/skins/base/Images/Jade_Chogath_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60031.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60031,
+  "isVisibleInClient": true,
+  "name": "チョ＝ガス",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1793439182000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1793439182000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "f225e3e3-e08a-4583-a54a-734d9f4a8b1e",
+  "relatedPrimeItemId": 31,
+  "roles": [
+   "tank",
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60031.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60031.ogg",
+  "title": "未知なる恐怖"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Amumu",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60032.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Amumu/Skins/Base/Jade_AmumuLoadScreen_0.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Amumu/Skins/Base/Images/Jade_Amumu_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60032.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60032,
+  "isVisibleInClient": true,
+  "name": "アムム",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791895335000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791895335000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "aad16047-3695-4687-a7ad-a56389d846dc",
+  "relatedPrimeItemId": 32,
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60032.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60032.ogg",
+  "title": "めそめそミイラ"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Rammus",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60033.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Rammus/skins/base/Jade_RammusLoadScreen_0.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Rammus/skins/base/Images/Jade_Rammus_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60033.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60033,
+  "isVisibleInClient": true,
+  "name": "ラムス",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791980109000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791980109000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "b51cf47b-6d43-4a13-994d-05b6693415e4",
+  "relatedPrimeItemId": 33,
+  "roles": [
+   "tank"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60033.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60033.ogg",
+  "title": "アーマージロ"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Anivia",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60034.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Anivia/Skins/Base/Jade_AniviaLoadScreen_0.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Anivia/Skins/Base/Images/Jade_Anivia_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60034.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60034,
+  "isVisibleInClient": true,
+  "name": "アニビア",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791733426000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791733426000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "291d7cbe-9323-4053-bcff-f045daeb00cc",
+  "relatedPrimeItemId": 34,
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60034.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60034.ogg",
+  "title": "氷の不死鳥"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Shaco",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60035.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Shaco/Skins/Base/Jade_ShacoLoadScreen_0.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Shaco/Skins/Base/Images/Jade_Shaco_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60035.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60035,
+  "isVisibleInClient": true,
+  "name": "シャコ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791807964000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791807964000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "c0dfe5bf-767c-439f-a489-d88f3f3310a1",
+  "relatedPrimeItemId": 35,
+  "roles": [
+   "assassin"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60035.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60035.ogg",
+  "title": "悪魔の道化師"
+ },
+ {
+  "active": false,
+  "alias": "Jade_DrMundo",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60036.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_DrMundo/Skins/Base/Jade_DrMundoLoadscreen_0.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_DrMundo/Skins/Base/Images/Jade_DrMundo_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60036.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60036,
+  "isVisibleInClient": true,
+  "name": "ドクター・ムンド",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1792244010000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1792244010000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "a5222e88-fdba-4f45-86f4-173b479a0870",
+  "relatedPrimeItemId": 36,
+  "roles": [
+   "tank",
+   "fighter"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60036.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60036.ogg",
+  "title": "ゾウンの狂人"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Sona",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60037.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Sona/Skins/Base/Jade_SonaLoadScreen_0.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Sona/Skins/Base/Images/Jade_Sona_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60037.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60037,
+  "isVisibleInClient": true,
+  "name": "ソナ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791981092000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791981092000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "224be767-810f-4abe-8fce-746facdab943",
+  "relatedPrimeItemId": 37,
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60037.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60037.ogg",
+  "title": "沈黙の弦奏師"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Veigar",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60045.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Veigar/Skins/Base/Jade_VeigarLoadScreen_0.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Veigar/Skins/Base/Images/Jade_Veigar_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60045.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60045,
+  "isVisibleInClient": true,
+  "name": "ベイガー",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791732567000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791732567000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "9741e5a4-8902-499d-ba4d-c57dcd8e7005",
+  "relatedPrimeItemId": 45,
+  "roles": [
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60045.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60045.ogg",
+  "title": "小さき大魔王"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Swain",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60050.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Swain/Skins/Base/Jade_SwainLoadScreen_0.project_jade_16_22.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Swain/Skins/Base/Images/jade_swain_splash_centered_0.project_jade_16_22.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60050.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60050,
+  "isVisibleInClient": true,
+  "name": "スウェイン",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791732514000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791732514000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "5833411f-c754-43ab-8d8b-2ba0595979b0",
+  "relatedPrimeItemId": 50,
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60050.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60050.ogg",
+  "title": "マスター タクティシャン"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Caitlyn",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60051.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Caitlyn/Skins/Base/Jade_CaitlynLoadscreen_0.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Caitlyn/Skins/Base/Images/Jade_Caitlyn_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60051.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60051,
+  "isVisibleInClient": true,
+  "name": "ケイトリン",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791719313000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791719313000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "ecc1177c-672d-4b00-a0e8-b151dfe2f9cb",
+  "relatedPrimeItemId": 51,
+  "roles": [
+   "marksman"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60051.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60051.ogg",
+  "title": "ピルトーヴァーの保安官"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Blitzcrank",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60053.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Blitzcrank/Skins/Base/Jade_BlitzcrankLoadScreen_0.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Blitzcrank/Skins/Base/Images/jade_blitzcrank_splash_centered_0.project_jade_16_16.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60053.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60053,
+  "isVisibleInClient": true,
+  "name": "ブリッツクランク",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791808132000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791808132000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "9d88f7e9-a881-4c57-ad17-77b991d935b7",
+  "relatedPrimeItemId": 53,
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60053.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60053.ogg",
+  "title": "偉大なるスチームゴーレム"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Malphite",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60054.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Malphite/Skins/Base/Jade_MalphiteLoadScreen_0.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Malphite/Skins/Base/Images/Jade_Malphite_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60054.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60054,
+  "isVisibleInClient": true,
+  "name": "マルファイト",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791980149000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791980149000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "5e610cf0-8c94-4446-ab25-162cc416d68f",
+  "relatedPrimeItemId": 54,
+  "roles": [
+   "tank",
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60054.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60054.ogg",
+  "title": "モノリスの欠片"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Wukong",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60062.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Wukong/Skins/Base/Jade_WukongLoadScreen_0.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Wukong/Skins/Base/Images/Jade_Wukong_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60062.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60062,
+  "isVisibleInClient": true,
+  "name": "ウーコン",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791980120000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791980120000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "fdb8b34a-6480-4af7-b81d-300fc22131ea",
+  "relatedPrimeItemId": 62,
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60062.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60062.ogg",
+  "title": "美猴王"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Brand",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60063.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Brand/Skins/Base/Jade_BrandLoadScreen_0.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Brand/Skins/Base/Images/Jade_Brand_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60063.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60063,
+  "isVisibleInClient": true,
+  "name": "ブランド",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791731038000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791731038000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "03123254-71ad-40c3-a8b6-c3370a4c13d4",
+  "relatedPrimeItemId": 63,
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60063.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60063.ogg",
+  "title": "復讐の炎"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Udyr",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60077.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Udyr/Skins/Base/Jade_UdyrLoadScreen_0.project_jade_16_23.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Udyr/Skins/Base/Images/jade_udyr_splash_centered_0.project_jade_16_23.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60077.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60077,
+  "isVisibleInClient": true,
+  "name": "ウディア",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1794572472000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1794572472000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "210171db-fb05-4556-a555-d53f628acd55",
+  "relatedPrimeItemId": 77,
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60077.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60077.ogg",
+  "title": "動物霊"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Poppy",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60078.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Poppy/Skins/Base/Jade_PoppyLoadScreen.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Poppy/Skins/Base/Images/Jade_Poppy_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60078.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60078,
+  "isVisibleInClient": true,
+  "name": "ポッピー",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1792244017000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1792244017000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "0445e49b-5326-43e3-a667-ea4f2f6fb7db",
+  "relatedPrimeItemId": 78,
+  "roles": [
+   "tank",
+   "fighter"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60078.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60078.ogg",
+  "title": "鋼鉄の大使"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Mordekaiser",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60082.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Mordekaiser/Skins/Base/Jade_MordekaiserLoadScreen_0.project_jade_16_21.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Mordekaiser/Skins/Base/Images/jade_mordekaiser_splash_centered_0.project_jade_16_21.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60082.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60082,
+  "isVisibleInClient": true,
+  "name": "モルデカイザー",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791732437000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791732437000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "154e1bd3-e5fa-448b-b947-661c623b4b52",
+  "relatedPrimeItemId": 82,
+  "roles": [
+   "fighter",
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60082.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60082.ogg",
+  "title": "メタルの支配者"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Garen",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60086.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Garen/Skins/Base/Jade_GarenLoadScreen.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Garen/Skins/Base/Images/Jade_Garen_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60086.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60086,
+  "isVisibleInClient": true,
+  "name": "ガレン",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791719902000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791719902000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "4ce0327d-2689-4ff2-bd5c-c0710a0f94f6",
+  "relatedPrimeItemId": 86,
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60086.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60086.ogg",
+  "title": "デマーシアの勇士"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Leona",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60089.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Leona/Skins/Base/Jade_LeonaLoadScreen.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Leona/Skins/Base/Images/Jade_Leona_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60089.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60089,
+  "isVisibleInClient": true,
+  "name": "レオナ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791895315000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791895315000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "9e39e1f2-33de-4e0e-9b91-4fc1d5a1533d",
+  "relatedPrimeItemId": 89,
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60089.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60089.ogg",
+  "title": "暁光の戦士"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Malzahar",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60090.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Malzahar/Skins/Base/Jade_MalzaharLoadScreen_0.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Malzahar/Skins/Base/Images/Jade_Malzahar_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60090.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60090,
+  "isVisibleInClient": true,
+  "name": "マルザハール",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791808032000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791808032000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "347566b6-52bb-4e89-87da-d954477a1ba9",
+  "relatedPrimeItemId": 90,
+  "roles": [
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60090.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60090.ogg",
+  "title": "ヴォイドの予言者"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Talon",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60091.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Talon/Skins/Base/Jade_TalonLoadScreen_0.project_jade_talon.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Talon/Skins/Base/Images/Jade_Talon_splash_centered_0.project_jade_talon.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60091.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60091,
+  "isVisibleInClient": true,
+  "name": "タロン",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1792065630000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1792065630000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "b6447476-7126-4fa8-b6f3-6d1550801b0a",
+  "relatedPrimeItemId": 91,
+  "roles": [
+   "assassin",
+   "fighter"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60091.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60091.ogg",
+  "title": "将軍の懐刀"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Lux",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60099.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Lux/Skins/Base/Jade_LuxLoadScreen_0.project_jade_16_16.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Lux/Skins/Base/Images/jade_lux_splash_centered_0.project_jade_16_16.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60099.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60099,
+  "isVisibleInClient": true,
+  "name": "ラックス",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1792243973000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1792243973000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "6b4aecb3-8ca4-4ad8-8085-2e161014d0c3",
+  "relatedPrimeItemId": 99,
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60099.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60099.ogg",
+  "title": "光の才女"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Ahri",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60103.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Ahri/Skins/Base/Jade_AhriLoadscreen_0.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Ahri/Skins/Base/Images/Jade_Ahri_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60103.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60103,
+  "isVisibleInClient": true,
+  "name": "アーリ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791732554000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791732554000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "9bb28454-55ae-4cbe-9adb-c0fcd878680d",
+  "relatedPrimeItemId": 103,
+  "roles": [
+   "mage",
+   "assassin"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60103.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60103.ogg",
+  "title": "九尾の狐"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Nautilus",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60111.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Nautilus/Skins/Base/Jade_NautilusLoadScreen.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Nautilus/Skins/Base/Images/Jade_Nautilus_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60111.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60111,
+  "isVisibleInClient": true,
+  "name": "ノーチラス",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1791895300000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1791895300000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "f11b0404-5847-4066-980b-bb02cc24cddd",
+  "relatedPrimeItemId": 111,
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60111.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60111.ogg",
+  "title": "深海の巨人"
+ },
+ {
+  "active": false,
+  "alias": "Jade_Fiora",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/60114.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Fiora/Skins/Base/Jade_FioraLoadScreen.project_jade.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Jade_Fiora/Skins/Base/Images/Jade_Fiora_splash_centered_0.project_jade.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/60114.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 60114,
+  "isVisibleInClient": true,
+  "name": "フィオラ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1794803380000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1794803380000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "8a55878a-be01-466a-a39a-b72fe3c1ace4",
+  "relatedPrimeItemId": 114,
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/60114.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/60114.ogg",
+  "title": "高潔なるデュエリスト"
+ }
+]

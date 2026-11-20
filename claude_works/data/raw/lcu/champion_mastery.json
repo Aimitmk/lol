@@ -1,0 +1,1302 @@
+[
+ {
+  "championId": 27,
+  "championLevel": 7,
+  "championPoints": 48320,
+  "championPointsSinceLastLevel": 5720,
+  "championPointsUntilNextLevel": 5280,
+  "championSeasonMilestone": 11,
+  "highestGrade": "S+",
+  "lastPlayTime": 1795100837000,
+  "markRequiredForNextLevel": 1,
+  "milestoneGrades": [
+   "C+",
+   "A+",
+   "B",
+   "B+",
+   "C+",
+   "B+",
+   "C+",
+   "A",
+   "S+",
+   "B",
+   "B",
+   "B+",
+   "C+",
+   "B+",
+   "A+"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": true,
+   "requireGradeCounts": {
+    "S-": 2
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 10
+ },
+ {
+  "championId": 86,
+  "championLevel": 6,
+  "championPoints": 35398,
+  "championPointsSinceLastLevel": 3798,
+  "championPointsUntilNextLevel": 7202,
+  "championSeasonMilestone": 4,
+  "highestGrade": "S",
+  "lastPlayTime": 1795013777000,
+  "markRequiredForNextLevel": 1,
+  "milestoneGrades": [
+   "A+",
+   "C+",
+   "D+",
+   "S"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": true,
+   "requireGradeCounts": {
+    "S-": 2
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 4
+ },
+ {
+  "championId": 89,
+  "championLevel": 3,
+  "championPoints": 6002,
+  "championPointsSinceLastLevel": 2,
+  "championPointsUntilNextLevel": 6598,
+  "championSeasonMilestone": 1,
+  "highestGrade": "A",
+  "lastPlayTime": 1795097951000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "B+",
+   "C+",
+   "C",
+   "B",
+   "C+",
+   "B",
+   "B+",
+   "B",
+   "B+"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 1
+ },
+ {
+  "championId": 875,
+  "championLevel": 2,
+  "championPoints": 5762,
+  "championPointsSinceLastLevel": 3962,
+  "championPointsUntilNextLevel": 238,
+  "championSeasonMilestone": 2,
+  "highestGrade": "A+",
+  "lastPlayTime": 1795017797000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "A+",
+   "B+",
+   "D",
+   "B+",
+   "C+"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "S-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 2
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 2
+ },
+ {
+  "championId": 82,
+  "championLevel": 2,
+  "championPoints": 3629,
+  "championPointsSinceLastLevel": 1829,
+  "championPointsUntilNextLevel": 2371,
+  "championSeasonMilestone": 1,
+  "highestGrade": "A+",
+  "lastPlayTime": 1794806368000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "C"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 1
+ },
+ {
+  "championId": 114,
+  "championLevel": 2,
+  "championPoints": 2805,
+  "championPointsSinceLastLevel": 1005,
+  "championPointsUntilNextLevel": 3195,
+  "championSeasonMilestone": 2,
+  "highestGrade": "S+",
+  "lastPlayTime": 1795008146000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "S-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 2
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 2
+ },
+ {
+  "championId": 111,
+  "championLevel": 2,
+  "championPoints": 2690,
+  "championPointsSinceLastLevel": 890,
+  "championPointsUntilNextLevel": 3310,
+  "championSeasonMilestone": 2,
+  "highestGrade": "A+",
+  "lastPlayTime": 1795092176000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "B+"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "S-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 2
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 2
+ },
+ {
+  "championId": 122,
+  "championLevel": 2,
+  "championPoints": 2484,
+  "championPointsSinceLastLevel": 684,
+  "championPointsUntilNextLevel": 3516,
+  "championSeasonMilestone": 1,
+  "highestGrade": "A+",
+  "lastPlayTime": 1794232203000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "C+",
+   "B+"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 1
+ },
+ {
+  "championId": 54,
+  "championLevel": 2,
+  "championPoints": 2414,
+  "championPointsSinceLastLevel": 614,
+  "championPointsUntilNextLevel": 3586,
+  "championSeasonMilestone": 1,
+  "highestGrade": "A+",
+  "lastPlayTime": 1795081508000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "B",
+   "B"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 1
+ },
+ {
+  "championId": 75,
+  "championLevel": 2,
+  "championPoints": 2145,
+  "championPointsSinceLastLevel": 345,
+  "championPointsUntilNextLevel": 3855,
+  "championSeasonMilestone": 0,
+  "highestGrade": "B+",
+  "lastPlayTime": 1794997726000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "B+",
+   "C"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 0
+ },
+ {
+  "championId": 4,
+  "championLevel": 2,
+  "championPoints": 2108,
+  "championPointsSinceLastLevel": 308,
+  "championPointsUntilNextLevel": 3892,
+  "championSeasonMilestone": 2,
+  "highestGrade": "A+",
+  "lastPlayTime": 1794925416000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "B"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "S-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 2
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 2
+ },
+ {
+  "championId": 31,
+  "championLevel": 2,
+  "championPoints": 1964,
+  "championPointsSinceLastLevel": 164,
+  "championPointsUntilNextLevel": 4036,
+  "championSeasonMilestone": 1,
+  "highestGrade": "A+",
+  "lastPlayTime": 1795016396000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "D+",
+   "D+",
+   "B+"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 1
+ },
+ {
+  "championId": 11,
+  "championLevel": 2,
+  "championPoints": 1830,
+  "championPointsSinceLastLevel": 30,
+  "championPointsUntilNextLevel": 4170,
+  "championSeasonMilestone": 1,
+  "highestGrade": "A",
+  "lastPlayTime": 1794741287000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 1
+ },
+ {
+  "championId": 53,
+  "championLevel": 1,
+  "championPoints": 1764,
+  "championPointsSinceLastLevel": 1764,
+  "championPointsUntilNextLevel": 36,
+  "championSeasonMilestone": 0,
+  "highestGrade": "B",
+  "lastPlayTime": 1794835847000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "C+",
+   "C+",
+   "B",
+   "D+"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 0
+ },
+ {
+  "championId": 17,
+  "championLevel": 1,
+  "championPoints": 1665,
+  "championPointsSinceLastLevel": 1665,
+  "championPointsUntilNextLevel": 135,
+  "championSeasonMilestone": 0,
+  "highestGrade": "B+",
+  "lastPlayTime": 1793453324000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "C+",
+   "B+",
+   "B+",
+   "B"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 0
+ },
+ {
+  "championId": 106,
+  "championLevel": 1,
+  "championPoints": 1638,
+  "championPointsSinceLastLevel": 1638,
+  "championPointsUntilNextLevel": 162,
+  "championSeasonMilestone": 1,
+  "highestGrade": "A+",
+  "lastPlayTime": 1795091224000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 1
+ },
+ {
+  "championId": 23,
+  "championLevel": 1,
+  "championPoints": 1445,
+  "championPointsSinceLastLevel": 1445,
+  "championPointsUntilNextLevel": 355,
+  "championSeasonMilestone": 0,
+  "highestGrade": "B+",
+  "lastPlayTime": 1795015135000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "B+",
+   "B+"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 0
+ },
+ {
+  "championId": 21,
+  "championLevel": 1,
+  "championPoints": 1418,
+  "championPointsSinceLastLevel": 1418,
+  "championPointsUntilNextLevel": 382,
+  "championSeasonMilestone": 0,
+  "highestGrade": "B+",
+  "lastPlayTime": 1792752521000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "D",
+   "B+"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 0
+ },
+ {
+  "championId": 36,
+  "championLevel": 1,
+  "championPoints": 1364,
+  "championPointsSinceLastLevel": 1364,
+  "championPointsUntilNextLevel": 436,
+  "championSeasonMilestone": 0,
+  "highestGrade": "B+",
+  "lastPlayTime": 1794923237000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "C",
+   "B+",
+   "B+"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 0
+ },
+ {
+  "championId": 266,
+  "championLevel": 1,
+  "championPoints": 1348,
+  "championPointsSinceLastLevel": 1348,
+  "championPointsUntilNextLevel": 452,
+  "championSeasonMilestone": 0,
+  "highestGrade": "B",
+  "lastPlayTime": 1795011445000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "C+",
+   "B",
+   "C+"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 0
+ },
+ {
+  "championId": 147,
+  "championLevel": 1,
+  "championPoints": 1225,
+  "championPointsSinceLastLevel": 1225,
+  "championPointsUntilNextLevel": 575,
+  "championSeasonMilestone": 1,
+  "highestGrade": "A+",
+  "lastPlayTime": 1794487995000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 1
+ },
+ {
+  "championId": 887,
+  "championLevel": 1,
+  "championPoints": 1199,
+  "championPointsSinceLastLevel": 1199,
+  "championPointsUntilNextLevel": 601,
+  "championSeasonMilestone": 0,
+  "highestGrade": "C+",
+  "lastPlayTime": 1793461094000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "C+"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 0
+ },
+ {
+  "championId": 950,
+  "championLevel": 1,
+  "championPoints": 1190,
+  "championPointsSinceLastLevel": 1190,
+  "championPointsUntilNextLevel": 610,
+  "championSeasonMilestone": 0,
+  "highestGrade": "C+",
+  "lastPlayTime": 1794813946000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "C+",
+   "C+"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 0
+ },
+ {
+  "championId": 497,
+  "championLevel": 1,
+  "championPoints": 1165,
+  "championPointsSinceLastLevel": 1165,
+  "championPointsUntilNextLevel": 635,
+  "championSeasonMilestone": 1,
+  "highestGrade": "A+",
+  "lastPlayTime": 1795007027000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "C+"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 1
+ },
+ {
+  "championId": 516,
+  "championLevel": 1,
+  "championPoints": 1152,
+  "championPointsSinceLastLevel": 1152,
+  "championPointsUntilNextLevel": 648,
+  "championSeasonMilestone": 1,
+  "highestGrade": "A",
+  "lastPlayTime": 1795096132000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 1
+ },
+ {
+  "championId": 157,
+  "championLevel": 1,
+  "championPoints": 1034,
+  "championPointsSinceLastLevel": 1034,
+  "championPointsUntilNextLevel": 766,
+  "championSeasonMilestone": 0,
+  "highestGrade": "B",
+  "lastPlayTime": 1794731660000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "B",
+   "B"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 0
+ },
+ {
+  "championId": 103,
+  "championLevel": 1,
+  "championPoints": 903,
+  "championPointsSinceLastLevel": 903,
+  "championPointsUntilNextLevel": 897,
+  "championSeasonMilestone": 1,
+  "highestGrade": "A+",
+  "lastPlayTime": 1795093702000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 1
+ },
+ {
+  "championId": 90,
+  "championLevel": 1,
+  "championPoints": 847,
+  "championPointsSinceLastLevel": 847,
+  "championPointsUntilNextLevel": 953,
+  "championSeasonMilestone": 0,
+  "highestGrade": "D+",
+  "lastPlayTime": 1795089468000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "D+"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 0
+ },
+ {
+  "championId": 51,
+  "championLevel": 1,
+  "championPoints": 816,
+  "championPointsSinceLastLevel": 816,
+  "championPointsUntilNextLevel": 984,
+  "championSeasonMilestone": 0,
+  "highestGrade": "B",
+  "lastPlayTime": 1793467518000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "C",
+   "B"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 0
+ },
+ {
+  "championId": 201,
+  "championLevel": 1,
+  "championPoints": 780,
+  "championPointsSinceLastLevel": 780,
+  "championPointsUntilNextLevel": 1020,
+  "championSeasonMilestone": 0,
+  "highestGrade": "B",
+  "lastPlayTime": 1795088217000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "B",
+   "B"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 0
+ },
+ {
+  "championId": 897,
+  "championLevel": 1,
+  "championPoints": 779,
+  "championPointsSinceLastLevel": 779,
+  "championPointsUntilNextLevel": 1021,
+  "championSeasonMilestone": 0,
+  "highestGrade": "D+",
+  "lastPlayTime": 1794920541000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "D+"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 0
+ },
+ {
+  "championId": 804,
+  "championLevel": 1,
+  "championPoints": 689,
+  "championPointsSinceLastLevel": 689,
+  "championPointsUntilNextLevel": 1111,
+  "championSeasonMilestone": 0,
+  "highestGrade": "C+",
+  "lastPlayTime": 1793468289000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "C+",
+   "C+"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 0
+ },
+ {
+  "championId": 33,
+  "championLevel": 1,
+  "championPoints": 647,
+  "championPointsSinceLastLevel": 647,
+  "championPointsUntilNextLevel": 1153,
+  "championSeasonMilestone": 1,
+  "highestGrade": "A",
+  "lastPlayTime": 1794722990000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 1
+ },
+ {
+  "championId": 62,
+  "championLevel": 1,
+  "championPoints": 569,
+  "championPointsSinceLastLevel": 569,
+  "championPointsUntilNextLevel": 1231,
+  "championSeasonMilestone": 1,
+  "highestGrade": "A",
+  "lastPlayTime": 1794918712000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 1
+ },
+ {
+  "championId": 50,
+  "championLevel": 1,
+  "championPoints": 568,
+  "championPointsSinceLastLevel": 568,
+  "championPointsUntilNextLevel": 1232,
+  "championSeasonMilestone": 0,
+  "highestGrade": "B+",
+  "lastPlayTime": 1794726916000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "B+"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 0
+ },
+ {
+  "championId": 150,
+  "championLevel": 1,
+  "championPoints": 465,
+  "championPointsSinceLastLevel": 465,
+  "championPointsUntilNextLevel": 1335,
+  "championSeasonMilestone": 1,
+  "highestGrade": "A",
+  "lastPlayTime": 1793464303000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 1
+ },
+ {
+  "championId": 78,
+  "championLevel": 1,
+  "championPoints": 451,
+  "championPointsSinceLastLevel": 451,
+  "championPointsUntilNextLevel": 1349,
+  "championSeasonMilestone": 0,
+  "highestGrade": "B",
+  "lastPlayTime": 1795094887000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "B"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 0
+ },
+ {
+  "championId": 412,
+  "championLevel": 1,
+  "championPoints": 448,
+  "championPointsSinceLastLevel": 448,
+  "championPointsUntilNextLevel": 1352,
+  "championSeasonMilestone": 0,
+  "highestGrade": "C+",
+  "lastPlayTime": 1794059094000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "C+"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 0
+ },
+ {
+  "championId": 77,
+  "championLevel": 1,
+  "championPoints": 424,
+  "championPointsSinceLastLevel": 424,
+  "championPointsUntilNextLevel": 1376,
+  "championSeasonMilestone": 0,
+  "highestGrade": "B+",
+  "lastPlayTime": 1795012484000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "B+"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 0
+ },
+ {
+  "championId": 2,
+  "championLevel": 1,
+  "championPoints": 414,
+  "championPointsSinceLastLevel": 414,
+  "championPointsUntilNextLevel": 1386,
+  "championSeasonMilestone": 0,
+  "highestGrade": "B+",
+  "lastPlayTime": 1793449757000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "B+"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 0
+ },
+ {
+  "championId": 83,
+  "championLevel": 1,
+  "championPoints": 376,
+  "championPointsSinceLastLevel": 376,
+  "championPointsUntilNextLevel": 1424,
+  "championSeasonMilestone": 0,
+  "highestGrade": "C+",
+  "lastPlayTime": 1794739458000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "C+"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 0
+ },
+ {
+  "championId": 79,
+  "championLevel": 1,
+  "championPoints": 357,
+  "championPointsSinceLastLevel": 357,
+  "championPointsUntilNextLevel": 1443,
+  "championSeasonMilestone": 0,
+  "highestGrade": "C",
+  "lastPlayTime": 1793463021000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "C"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 0
+ },
+ {
+  "championId": 35,
+  "championLevel": 1,
+  "championPoints": 324,
+  "championPointsSinceLastLevel": 324,
+  "championPointsUntilNextLevel": 1476,
+  "championSeasonMilestone": 0,
+  "highestGrade": "C",
+  "lastPlayTime": 1794485468000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "C"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 0
+ },
+ {
+  "championId": 555,
+  "championLevel": 1,
+  "championPoints": 317,
+  "championPointsSinceLastLevel": 317,
+  "championPointsUntilNextLevel": 1483,
+  "championSeasonMilestone": 0,
+  "highestGrade": "D+",
+  "lastPlayTime": 1794729763000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "D+"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 0
+ },
+ {
+  "championId": 5,
+  "championLevel": 1,
+  "championPoints": 313,
+  "championPointsSinceLastLevel": 313,
+  "championPointsUntilNextLevel": 1487,
+  "championSeasonMilestone": 1,
+  "highestGrade": "A",
+  "lastPlayTime": 1794230252000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 1
+ },
+ {
+  "championId": 222,
+  "championLevel": 1,
+  "championPoints": 301,
+  "championPointsSinceLastLevel": 301,
+  "championPointsUntilNextLevel": 1499,
+  "championSeasonMilestone": 0,
+  "highestGrade": "D+",
+  "lastPlayTime": 1794483248000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "D+"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 0
+ },
+ {
+  "championId": 43,
+  "championLevel": 1,
+  "championPoints": 287,
+  "championPointsSinceLastLevel": 287,
+  "championPointsUntilNextLevel": 1513,
+  "championSeasonMilestone": 0,
+  "highestGrade": "D+",
+  "lastPlayTime": 1794919520000,
+  "markRequiredForNextLevel": 0,
+  "milestoneGrades": [
+   "D+"
+  ],
+  "nextSeasonMilestone": {
+   "bonus": false,
+   "requireGradeCounts": {
+    "A-": 1
+   },
+   "rewardConfig": {
+    "maximumReward": 0,
+    "rewardValue": ""
+   },
+   "rewardMarks": 1
+  },
+  "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "tokensEarned": 0
+ }
+]

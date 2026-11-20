@@ -1,0 +1,49 @@
+{
+ "current_summoner": {
+  "path": "/lol-summoner/v1/current-summoner",
+  "status": 200
+ },
+ "region_locale": {
+  "path": "/riotclient/region-locale",
+  "status": 200
+ },
+ "ranked_stats": {
+  "path": "/lol-ranked/v1/current-ranked-stats",
+  "status": 200
+ },
+ "perk_pages": {
+  "path": "/lol-perks/v1/pages",
+  "status": 200
+ },
+ "champion_mastery": {
+  "path": "/lol-champion-mastery/v1/local-player/champion-mastery",
+  "status": 200
+ },
+ "owned_champions_minimal": {
+  "path": "/lol-champions/v1/owned-champions-minimal",
+  "status": 200
+ },
+ "champions_minimal": {
+  "path": "/lol-champions/v1/inventories/4119571723666048/champions-minimal",
+  "status": 200
+ },
+ "item_sets": {
+  "path": "/lol-item-sets/v1/item-sets/4119571723666048/sets",
+  "status": 200
+ },
+ "career_stats_games": {
+  "path": "/lol-career-stats/v1/summoner-games/07def0e1-c80a-5338-9e41-a3f6f3272232",
+  "status": 404
+ },
+ "match_history": {
+  "path": "/lol-match-history/v1/products/lol/current-summoner/matches",
+  "status": 200,
+  "games": 100,
+  "new": 79
+ },
+ "game_details": {
+  "new_details": 100,
+  "new_mayhem_timelines": 60,
+  "failed": 0
+ }
+}
