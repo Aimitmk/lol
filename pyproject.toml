@@ -1,0 +1,15 @@
+[project]
+name = "lol-analysis"
+version = "0.1.0"
+description = "LoL 戦績データの収集と分析"
+requires-python = ">=3.12"
+dependencies = [
+    "requests>=2.32",
+    "pandas>=2.2",
+    "numpy>=2.0",
+    "matplotlib>=3.9",
+]
+
+[tool.uv]
+# スクリプト集なのでパッケージとしてインストールしない（仮想プロジェクト）
+package = false

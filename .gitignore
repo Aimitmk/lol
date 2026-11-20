@@ -1,0 +1,7 @@
+# 秘密情報（APIキー）
+.env
+
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
