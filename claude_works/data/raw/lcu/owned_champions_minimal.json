@@ -2327,6 +2327,42 @@
  },
  {
   "active": false,
+  "alias": "TahmKench",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/223.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/TahmKench/Skins/Base/TahmKenchLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/TahmKench/Skins/Base/Images/tahmkench_splash_centered_0.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/223.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 223,
+  "isVisibleInClient": true,
+  "name": "タム・ケンチ",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1795181139000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1795181139000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/223.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/223.ogg",
+  "title": "川の王様"
+ },
+ {
+  "active": false,
   "alias": "Illaoi",
   "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/420.ogg",
   "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Illaoi/Skins/Base/IllaoiLoadScreen.jpg",
