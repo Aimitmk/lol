@@ -84,11 +84,15 @@ uv の仮想プロジェクト（`package = false`、Python 3.12、`.venv/`）�
 - メイヘムには対面が無い。チーム内の比率と、同じ試合で同じクラスを使った他プレイヤーとの比較で評価する。
 - オーグメントは、Riot の開発者ポリシーに合わせて勝率を出さず、採用数だけを集計する。
 - `reports/analysis_tables.md` は自動生成なので、手で編集しない。
-- `reports/` のほかの .md は手書きで、数字は集計表とメタメモから引く。
-  - 本文: `*_lol_report.md`
-  - 定石シート: `cheatsheet_*.md`
-  - 外部統計のメモ: `meta_notes_*.md`
-- 外部統計（op.gg、lolalytics、arammayhem など）は、出典を付けて `meta_notes_*.md` に残す。
+- `reports/` のほかの .md は手書きで、数字は集計表とメタメモから引く。置き場所は、キューごとのフォルダに分ける。
+  - 本文: `reports/*_lol_report.md`（直下。集計表と `figures/` も直下）
+  - チャンプ別シート: `reports/ranked_draft/`・`reports/swift/`・`reports/mayhem/` の `cheatsheet_<チャンプ>_<キュー>_<パッチ>.md`
+  - メイヘム攻略シート: `reports/mayhem/cheatsheet_mayhem_hack_*.md`
+  - キューをまたぐシート（定石、ロール別、チャンプ別シートの目次、遠隔、設定）: `reports/common/cheatsheet_*.md`
+  - 外部統計のメモ: `reports/meta_notes/meta_notes_*.md`
+  - フォルダに入れても、ファイル名のキュー名は残す。エディタのタブで見分けるため。
+  - md どうしのリンクは、そのファイルからの相対パスで書く（例: `swift/` のシートから定石シートへは `../common/cheatsheet_26.23.md`）。
+- 外部統計（op.gg、lolalytics、arammayhem など）は、出典を付けて `reports/meta_notes/meta_notes_*.md` に残す。
   - 取れなかった項目は「見つからず」と書き、推測で埋めない。
   - 外部サイトを調べるときは、チャンピオン名とパッチだけを使う。Riot ID などの個人情報は使わない。
 

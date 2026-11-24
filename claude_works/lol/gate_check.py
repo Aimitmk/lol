@@ -33,7 +33,7 @@ from common import (
 def lcu_sections(acct_puuid: str, lcu_puuid: str) -> None:
     hist = load_json(RAW_LCU / "match_history.json")
     ids = set(load_json(RAW_RIOT / "match_ids.json"))
-    print("\n== 7. LCU（クライアントが保持する最新100試合） ==")
+    print("\n== 7. LCU（クライアントが保持する直近の試合。11/21 は100試合、11/22 は200試合を返した） ==")
     if hist:
         ts = [h["gameCreation"] for h in hist]
         print(f"  {len(hist)}試合  {datetime.fromtimestamp(min(ts) / 1000):%m/%d %H:%M} 〜 {datetime.fromtimestamp(max(ts) / 1000):%m/%d %H:%M}")
@@ -56,7 +56,7 @@ def lcu_sections(acct_puuid: str, lcu_puuid: str) -> None:
     print("\n== 8. 変換の検証（LCU→match-v5 形式、両方にある SR 試合） ==")
     st = Static()
     fields = ["champion", "win", "kills", "deaths", "assists", "cs", "gold", "dmg_champ", "dmg_taken",
-              "dmg_mitigated", "vision", "items_final", "spells", "keystone"]
+              "dmg_mitigated", "vision", "items_final", "spells", "keystone", "control_wards_bought", "wards_placed"]
     checked, mism = 0, []
     for h in hist:
         mid = f"{h.get('platformId') or 'JP1'}_{h['gameId']}"

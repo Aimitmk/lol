@@ -1,0 +1,2571 @@
+{
+ "metadata": {
+  "dataVersion": "2",
+  "matchId": "JP1_613897020",
+  "participants": [
+   "HsakwCQbc7S-ffkjcnrEQzc2GyLfKgF8eqnZOaMvOkPpV6qQAXOM3Be0jtIrAsybT3SwfHzfSnGcLg",
+   "uItDE_INS-jw8xEjP4xZcWmXk-wom91q5GLewmrqQeXSAF4KVQynDCJCkRhv4HvaCkFAqBXMi4Zz2w",
+   "o902UGwv8NTx_aApwUAkyoXYRCisXmUvvETNxw_8-XD69OylmX28AMczL3XQITJ2UevmHg6eNhoiWA",
+   "5KHzgb7hrwoHzIzepvWRvQv2JWeRQFrHWqVO_F3MRkYL2inDb2EEiXmffvVapEn1jeGQ5utDWuuMLg",
+   "3yhseFgE18w5UF5bOHdEgfp2liZLH_A0KKKqdvVeY17XBO-IWa3OPDTEUaCo1XJ2MD7HY8sNkbkuxw",
+   "7BEg3hnpD-1gJ18I09L4C9jbEHA82-Dhk45k_JVYIc8RtKLXDfvCBxY1jhGgrUBIOYadGRqyHbnOUQ",
+   "0MMKXN9TEdsnnpUg6b_aRG8eLq4NT989ZpvUBKdzwmGH1kL_pVJXQElrVxrdf5qROaHjLjwdyvK8TQ",
+   "G3HYGXmo5Z7g8CCat0qjXFMbKop8c_QOAp3XMOJz5DePCOQN5oBfYdTCV6AvCspu7KKYeiD_prCLHw",
+   "Y3MuAyfhU7572u_9IxUN4l72nT6tC2gOROCYZzlh591TGS7VkPm2LIaG2muwvFHNSrxeGPFz71RdIA",
+   "Q9Yed5KpxYlEpFXVUQyENFA2dnyGMlsc_kyrjLoiJQSUrZxtlIoTfVS1--tAVVhFLe9VhvbDNXjdYw"
+  ]
+ },
+ "info": {
+  "endOfGameResult": "GameComplete",
+  "frameInterval": 60000,
+  "frames": [
+   {
+    "events": [
+     {
+      "realTimestamp": 1795252748768,
+      "timestamp": 0,
+      "type": "PAUSE_END"
+     },
+     {
+      "level": 2,
+      "participantId": 0,
+      "timestamp": 0,
+      "type": "LEVEL_UP"
+     },
+     {
+      "level": 3,
+      "participantId": 0,
+      "timestamp": 0,
+      "type": "LEVEL_UP"
+     },
+     {
+      "level": 2,
+      "participantId": 0,
+      "timestamp": 0,
+      "type": "LEVEL_UP"
+     },
+     {
+      "level": 3,
+      "participantId": 0,
+      "timestamp": 0,
+      "type": "LEVEL_UP"
+     },
+     {
+      "level": 2,
+      "participantId": 0,
+      "timestamp": 0,
+      "type": "LEVEL_UP"
+     },
+     {
+      "level": 3,
+      "participantId": 0,
+      "timestamp": 0,
+      "type": "LEVEL_UP"
+     },
+     {
+      "level": 2,
+      "participantId": 0,
+      "timestamp": 0,
+      "type": "LEVEL_UP"
+     },
+     {
+      "level": 3,
+      "participantId": 0,
+      "timestamp": 0,
+      "type": "LEVEL_UP"
+     },
+     {
+      "itemId": 3865,
+      "participantId": 0,
+      "timestamp": 0,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "level": 2,
+      "participantId": 0,
+      "timestamp": 0,
+      "type": "LEVEL_UP"
+     },
+     {
+      "level": 3,
+      "participantId": 0,
+      "timestamp": 0,
+      "type": "LEVEL_UP"
+     },
+     {
+      "level": 2,
+      "participantId": 0,
+      "timestamp": 0,
+      "type": "LEVEL_UP"
+     },
+     {
+      "level": 3,
+      "participantId": 0,
+      "timestamp": 0,
+      "type": "LEVEL_UP"
+     },
+     {
+      "level": 2,
+      "participantId": 0,
+      "timestamp": 0,
+      "type": "LEVEL_UP"
+     },
+     {
+      "level": 3,
+      "participantId": 0,
+      "timestamp": 0,
+      "type": "LEVEL_UP"
+     },
+     {
+      "level": 2,
+      "participantId": 0,
+      "timestamp": 0,
+      "type": "LEVEL_UP"
+     },
+     {
+      "level": 3,
+      "participantId": 0,
+      "timestamp": 0,
+      "type": "LEVEL_UP"
+     },
+     {
+      "level": 2,
+      "participantId": 0,
+      "timestamp": 0,
+      "type": "LEVEL_UP"
+     },
+     {
+      "level": 3,
+      "participantId": 0,
+      "timestamp": 0,
+      "type": "LEVEL_UP"
+     },
+     {
+      "itemId": 3865,
+      "participantId": 0,
+      "timestamp": 0,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "level": 2,
+      "participantId": 0,
+      "timestamp": 0,
+      "type": "LEVEL_UP"
+     },
+     {
+      "level": 3,
+      "participantId": 0,
+      "timestamp": 0,
+      "type": "LEVEL_UP"
+     }
+    ],
+    "participantFrames": {
+     "1": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 0,
+       "armor": 34,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 25,
+       "attackSpeed": 100,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 791,
+       "healthMax": 791,
+       "healthRegen": 0,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 32,
+       "movementSpeed": 345,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 330,
+       "powerMax": 330,
+       "powerRegen": 0,
+       "spellVamp": 0
+      },
+      "currentGold": 1400,
+      "damageStats": {
+       "magicDamageDone": 0,
+       "magicDamageDoneToChampions": 0,
+       "magicDamageTaken": 0,
+       "physicalDamageDone": 0,
+       "physicalDamageDoneToChampions": 0,
+       "physicalDamageTaken": 0,
+       "totalDamageDone": 0,
+       "totalDamageDoneToChampions": 0,
+       "totalDamageTaken": 0,
+       "trueDamageDone": 0,
+       "trueDamageDoneToChampions": 0,
+       "trueDamageTaken": 0
+      },
+      "goldPerSecond": 0,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 0,
+      "participantId": 1,
+      "position": {
+       "x": 603,
+       "y": 611
+      },
+      "timeEnemySpentControlled": 0,
+      "totalGold": 1400,
+      "xp": 660
+     },
+     "2": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 0,
+       "armor": 34,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 25,
+       "attackSpeed": 100,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 782,
+       "healthMax": 782,
+       "healthRegen": 0,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 32,
+       "movementSpeed": 345,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 0,
+       "powerMax": 4,
+       "powerRegen": 0,
+       "spellVamp": 0
+      },
+      "currentGold": 1400,
+      "damageStats": {
+       "magicDamageDone": 0,
+       "magicDamageDoneToChampions": 0,
+       "magicDamageTaken": 0,
+       "physicalDamageDone": 0,
+       "physicalDamageDoneToChampions": 0,
+       "physicalDamageTaken": 0,
+       "totalDamageDone": 0,
+       "totalDamageDoneToChampions": 0,
+       "totalDamageTaken": 0,
+       "trueDamageDone": 0,
+       "trueDamageDoneToChampions": 0,
+       "trueDamageTaken": 0
+      },
+      "goldPerSecond": 0,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 0,
+      "participantId": 2,
+      "position": {
+       "x": 662,
+       "y": 285
+      },
+      "timeEnemySpentControlled": 0,
+      "totalGold": 1400,
+      "xp": 660
+     },
+     "3": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 0,
+       "armor": 36,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 65,
+       "attackSpeed": 105,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 779,
+       "healthMax": 779,
+       "healthRegen": 20,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 35,
+       "movementSpeed": 340,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 503,
+       "powerMax": 503,
+       "powerRegen": 18,
+       "spellVamp": 0
+      },
+      "currentGold": 1400,
+      "damageStats": {
+       "magicDamageDone": 0,
+       "magicDamageDoneToChampions": 0,
+       "magicDamageTaken": 0,
+       "physicalDamageDone": 0,
+       "physicalDamageDoneToChampions": 0,
+       "physicalDamageTaken": 0,
+       "totalDamageDone": 0,
+       "totalDamageDoneToChampions": 0,
+       "totalDamageTaken": 0,
+       "trueDamageDone": 0,
+       "trueDamageDoneToChampions": 0,
+       "trueDamageTaken": 0
+      },
+      "goldPerSecond": 0,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 0,
+      "participantId": 3,
+      "position": {
+       "x": 362,
+       "y": 135
+      },
+      "timeEnemySpentControlled": 0,
+      "totalGold": 1400,
+      "xp": 660
+     },
+     "4": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 0,
+       "armor": 24,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 25,
+       "attackSpeed": 100,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 754,
+       "healthMax": 754,
+       "healthRegen": 0,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 33,
+       "movementSpeed": 330,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 320,
+       "powerMax": 320,
+       "powerRegen": 0,
+       "spellVamp": 0
+      },
+      "currentGold": 1400,
+      "damageStats": {
+       "magicDamageDone": 0,
+       "magicDamageDoneToChampions": 0,
+       "magicDamageTaken": 0,
+       "physicalDamageDone": 0,
+       "physicalDamageDoneToChampions": 0,
+       "physicalDamageTaken": 0,
+       "totalDamageDone": 0,
+       "totalDamageDoneToChampions": 0,
+       "totalDamageTaken": 0,
+       "trueDamageDone": 0,
+       "trueDamageDoneToChampions": 0,
+       "trueDamageTaken": 0
+      },
+      "goldPerSecond": 0,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 0,
+      "participantId": 4,
+      "position": {
+       "x": 130,
+       "y": 401
+      },
+      "timeEnemySpentControlled": 0,
+      "totalGold": 1400,
+      "xp": 660
+     },
+     "5": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 0,
+       "armor": 21,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 54,
+       "attackSpeed": 100,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 726,
+       "healthMax": 726,
+       "healthRegen": 16,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 30,
+       "movementSpeed": 330,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 440,
+       "powerMax": 440,
+       "powerRegen": 22,
+       "spellVamp": 0
+      },
+      "currentGold": 1000,
+      "damageStats": {
+       "magicDamageDone": 0,
+       "magicDamageDoneToChampions": 0,
+       "magicDamageTaken": 0,
+       "physicalDamageDone": 0,
+       "physicalDamageDoneToChampions": 0,
+       "physicalDamageTaken": 0,
+       "totalDamageDone": 0,
+       "totalDamageDoneToChampions": 0,
+       "totalDamageTaken": 0,
+       "trueDamageDone": 0,
+       "trueDamageDoneToChampions": 0,
+       "trueDamageTaken": 0
+      },
+      "goldPerSecond": 30,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 0,
+      "participantId": 5,
+      "position": {
+       "x": 298,
+       "y": 675
+      },
+      "timeEnemySpentControlled": 0,
+      "totalGold": 1400,
+      "xp": 660
+     },
+     "6": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 0,
+       "armor": 38,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 25,
+       "attackSpeed": 100,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 782,
+       "healthMax": 782,
+       "healthRegen": 0,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 32,
+       "movementSpeed": 345,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 270,
+       "powerMax": 270,
+       "powerRegen": 0,
+       "spellVamp": 0
+      },
+      "currentGold": 1400,
+      "damageStats": {
+       "magicDamageDone": 0,
+       "magicDamageDoneToChampions": 0,
+       "magicDamageTaken": 0,
+       "physicalDamageDone": 0,
+       "physicalDamageDoneToChampions": 0,
+       "physicalDamageTaken": 0,
+       "totalDamageDone": 0,
+       "totalDamageDoneToChampions": 0,
+       "totalDamageTaken": 0,
+       "trueDamageDone": 0,
+       "trueDamageDoneToChampions": 0,
+       "trueDamageTaken": 0
+      },
+      "goldPerSecond": 0,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 0,
+      "participantId": 6,
+      "position": {
+       "x": 14103,
+       "y": 14195
+      },
+      "timeEnemySpentControlled": 0,
+      "totalGold": 1400,
+      "xp": 660
+     },
+     "7": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 0,
+       "armor": 36,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 25,
+       "attackSpeed": 100,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 793,
+       "healthMax": 793,
+       "healthRegen": 0,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 32,
+       "movementSpeed": 340,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 300,
+       "powerMax": 300,
+       "powerRegen": 0,
+       "spellVamp": 0
+      },
+      "currentGold": 1400,
+      "damageStats": {
+       "magicDamageDone": 0,
+       "magicDamageDoneToChampions": 0,
+       "magicDamageTaken": 0,
+       "physicalDamageDone": 0,
+       "physicalDamageDoneToChampions": 0,
+       "physicalDamageTaken": 0,
+       "totalDamageDone": 0,
+       "totalDamageDoneToChampions": 0,
+       "totalDamageTaken": 0,
+       "trueDamageDone": 0,
+       "trueDamageDoneToChampions": 0,
+       "trueDamageTaken": 0
+      },
+      "goldPerSecond": 0,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 0,
+      "participantId": 7,
+      "position": {
+       "x": 14426,
+       "y": 14170
+      },
+      "timeEnemySpentControlled": 0,
+      "totalGold": 1400,
+      "xp": 660
+     },
+     "8": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 0,
+       "armor": 23,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 25,
+       "attackSpeed": 100,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 743,
+       "healthMax": 743,
+       "healthRegen": 0,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 30,
+       "movementSpeed": 330,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 405,
+       "powerMax": 405,
+       "powerRegen": 0,
+       "spellVamp": 0
+      },
+      "currentGold": 1400,
+      "damageStats": {
+       "magicDamageDone": 0,
+       "magicDamageDoneToChampions": 0,
+       "magicDamageTaken": 0,
+       "physicalDamageDone": 0,
+       "physicalDamageDoneToChampions": 0,
+       "physicalDamageTaken": 0,
+       "totalDamageDone": 0,
+       "totalDamageDoneToChampions": 0,
+       "totalDamageTaken": 0,
+       "trueDamageDone": 0,
+       "trueDamageDoneToChampions": 0,
+       "trueDamageTaken": 0
+      },
+      "goldPerSecond": 0,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 0,
+      "participantId": 8,
+      "position": {
+       "x": 14321,
+       "y": 14673
+      },
+      "timeEnemySpentControlled": 0,
+      "totalGold": 1400,
+      "xp": 660
+     },
+     "9": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 0,
+       "armor": 31,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 64,
+       "attackSpeed": 106,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 728,
+       "healthMax": 728,
+       "healthRegen": 10,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 34,
+       "movementSpeed": 330,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 366,
+       "powerMax": 366,
+       "powerRegen": 14,
+       "spellVamp": 0
+      },
+      "currentGold": 1400,
+      "damageStats": {
+       "magicDamageDone": 0,
+       "magicDamageDoneToChampions": 0,
+       "magicDamageTaken": 0,
+       "physicalDamageDone": 0,
+       "physicalDamageDoneToChampions": 0,
+       "physicalDamageTaken": 0,
+       "totalDamageDone": 0,
+       "totalDamageDoneToChampions": 0,
+       "totalDamageTaken": 0,
+       "trueDamageDone": 0,
+       "trueDamageDoneToChampions": 0,
+       "trueDamageTaken": 0
+      },
+      "goldPerSecond": 0,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 0,
+      "participantId": 9,
+      "position": {
+       "x": 14589,
+       "y": 14454
+      },
+      "timeEnemySpentControlled": 0,
+      "totalGold": 1400,
+      "xp": 660
+     },
+     "10": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 0,
+       "armor": 21,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 58,
+       "attackSpeed": 100,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 786,
+       "healthMax": 786,
+       "healthRegen": 22,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 30,
+       "movementSpeed": 340,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 425,
+       "powerMax": 425,
+       "powerRegen": 20,
+       "spellVamp": 0
+      },
+      "currentGold": 1000,
+      "damageStats": {
+       "magicDamageDone": 0,
+       "magicDamageDoneToChampions": 0,
+       "magicDamageTaken": 0,
+       "physicalDamageDone": 0,
+       "physicalDamageDoneToChampions": 0,
+       "physicalDamageTaken": 0,
+       "totalDamageDone": 0,
+       "totalDamageDoneToChampions": 0,
+       "totalDamageTaken": 0,
+       "trueDamageDone": 0,
+       "trueDamageDoneToChampions": 0,
+       "trueDamageTaken": 0
+      },
+      "goldPerSecond": 30,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 0,
+      "participantId": 10,
+      "position": {
+       "x": 14055,
+       "y": 14493
+      },
+      "timeEnemySpentControlled": 0,
+      "totalGold": 1400,
+      "xp": 660
+     }
+    },
+    "timestamp": 0
+   },
+   {
+    "events": [
+     {
+      "levelUpType": "NORMAL",
+      "participantId": 6,
+      "skillSlot": 1,
+      "timestamp": 3329,
+      "type": "SKILL_LEVEL_UP"
+     },
+     {
+      "levelUpType": "NORMAL",
+      "participantId": 5,
+      "skillSlot": 1,
+      "timestamp": 3396,
+      "type": "SKILL_LEVEL_UP"
+     },
+     {
+      "levelUpType": "NORMAL",
+      "participantId": 5,
+      "skillSlot": 2,
+      "timestamp": 3429,
+      "type": "SKILL_LEVEL_UP"
+     },
+     {
+      "levelUpType": "NORMAL",
+      "participantId": 5,
+      "skillSlot": 3,
+      "timestamp": 3530,
+      "type": "SKILL_LEVEL_UP"
+     },
+     {
+      "levelUpType": "NORMAL",
+      "participantId": 6,
+      "skillSlot": 2,
+      "timestamp": 3765,
+      "type": "SKILL_LEVEL_UP"
+     },
+     {
+      "levelUpType": "NORMAL",
+      "participantId": 8,
+      "skillSlot": 1,
+      "timestamp": 4032,
+      "type": "SKILL_LEVEL_UP"
+     },
+     {
+      "levelUpType": "NORMAL",
+      "participantId": 6,
+      "skillSlot": 3,
+      "timestamp": 4333,
+      "type": "SKILL_LEVEL_UP"
+     },
+     {
+      "levelUpType": "NORMAL",
+      "participantId": 8,
+      "skillSlot": 2,
+      "timestamp": 4367,
+      "type": "SKILL_LEVEL_UP"
+     },
+     {
+      "levelUpType": "NORMAL",
+      "participantId": 9,
+      "skillSlot": 3,
+      "timestamp": 4600,
+      "type": "SKILL_LEVEL_UP"
+     },
+     {
+      "levelUpType": "NORMAL",
+      "participantId": 8,
+      "skillSlot": 3,
+      "timestamp": 4734,
+      "type": "SKILL_LEVEL_UP"
+     },
+     {
+      "levelUpType": "NORMAL",
+      "participantId": 9,
+      "skillSlot": 2,
+      "timestamp": 4934,
+      "type": "SKILL_LEVEL_UP"
+     },
+     {
+      "levelUpType": "NORMAL",
+      "participantId": 1,
+      "skillSlot": 1,
+      "timestamp": 5168,
+      "type": "SKILL_LEVEL_UP"
+     },
+     {
+      "levelUpType": "NORMAL",
+      "participantId": 1,
+      "skillSlot": 2,
+      "timestamp": 5539,
+      "type": "SKILL_LEVEL_UP"
+     },
+     {
+      "levelUpType": "NORMAL",
+      "participantId": 9,
+      "skillSlot": 1,
+      "timestamp": 5572,
+      "type": "SKILL_LEVEL_UP"
+     },
+     {
+      "levelUpType": "NORMAL",
+      "participantId": 1,
+      "skillSlot": 3,
+      "timestamp": 5873,
+      "type": "SKILL_LEVEL_UP"
+     },
+     {
+      "levelUpType": "NORMAL",
+      "participantId": 4,
+      "skillSlot": 1,
+      "timestamp": 6175,
+      "type": "SKILL_LEVEL_UP"
+     },
+     {
+      "levelUpType": "NORMAL",
+      "participantId": 10,
+      "skillSlot": 3,
+      "timestamp": 6309,
+      "type": "SKILL_LEVEL_UP"
+     },
+     {
+      "itemId": 1052,
+      "participantId": 5,
+      "timestamp": 6476,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "itemId": 1052,
+      "participantId": 5,
+      "timestamp": 6543,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "levelUpType": "NORMAL",
+      "participantId": 4,
+      "skillSlot": 2,
+      "timestamp": 6610,
+      "type": "SKILL_LEVEL_UP"
+     },
+     {
+      "levelUpType": "NORMAL",
+      "participantId": 10,
+      "skillSlot": 2,
+      "timestamp": 6877,
+      "type": "SKILL_LEVEL_UP"
+     },
+     {
+      "levelUpType": "NORMAL",
+      "participantId": 4,
+      "skillSlot": 3,
+      "timestamp": 7144,
+      "type": "SKILL_LEVEL_UP"
+     },
+     {
+      "levelUpType": "NORMAL",
+      "participantId": 10,
+      "skillSlot": 1,
+      "timestamp": 7214,
+      "type": "SKILL_LEVEL_UP"
+     },
+     {
+      "levelUpType": "NORMAL",
+      "participantId": 2,
+      "skillSlot": 1,
+      "timestamp": 7882,
+      "type": "SKILL_LEVEL_UP"
+     },
+     {
+      "itemId": 3147,
+      "participantId": 1,
+      "timestamp": 8082,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "itemId": 2003,
+      "participantId": 1,
+      "timestamp": 8082,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "itemId": 2003,
+      "participantId": 1,
+      "timestamp": 8082,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "levelUpType": "NORMAL",
+      "participantId": 2,
+      "skillSlot": 2,
+      "timestamp": 8283,
+      "type": "SKILL_LEVEL_UP"
+     },
+     {
+      "itemId": 2003,
+      "participantId": 5,
+      "timestamp": 8485,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "levelUpType": "NORMAL",
+      "participantId": 2,
+      "skillSlot": 3,
+      "timestamp": 8752,
+      "type": "SKILL_LEVEL_UP"
+     },
+     {
+      "itemId": 3006,
+      "participantId": 9,
+      "timestamp": 9053,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "itemId": 1052,
+      "participantId": 10,
+      "timestamp": 10122,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "itemId": 1027,
+      "participantId": 10,
+      "timestamp": 10155,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "itemId": 2022,
+      "participantId": 10,
+      "timestamp": 10189,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "itemId": 1011,
+      "participantId": 6,
+      "timestamp": 10723,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "itemId": 1082,
+      "participantId": 6,
+      "timestamp": 10723,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "itemId": 2031,
+      "participantId": 6,
+      "timestamp": 10723,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "itemId": 1101,
+      "participantId": 2,
+      "timestamp": 11558,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "itemId": 2031,
+      "participantId": 4,
+      "timestamp": 11892,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "afterId": 0,
+      "beforeId": 2031,
+      "goldGain": 150,
+      "participantId": 6,
+      "timestamp": 13197,
+      "type": "ITEM_UNDO"
+     },
+     {
+      "itemId": 3599,
+      "participantId": 9,
+      "timestamp": 13364,
+      "type": "ITEM_DESTROYED"
+     },
+     {
+      "afterId": 0,
+      "beforeId": 1082,
+      "goldGain": 350,
+      "participantId": 6,
+      "timestamp": 13397,
+      "type": "ITEM_UNDO"
+     },
+     {
+      "afterId": 0,
+      "beforeId": 1011,
+      "goldGain": 900,
+      "participantId": 6,
+      "timestamp": 13564,
+      "type": "ITEM_UNDO"
+     },
+     {
+      "itemId": 1036,
+      "participantId": 2,
+      "timestamp": 13932,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "itemId": 1036,
+      "participantId": 2,
+      "timestamp": 14801,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "itemId": 3802,
+      "participantId": 8,
+      "timestamp": 15470,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "itemId": 3113,
+      "participantId": 4,
+      "timestamp": 15837,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "itemId": 1042,
+      "participantId": 4,
+      "timestamp": 15904,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "itemId": 1011,
+      "participantId": 6,
+      "timestamp": 16639,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "itemId": 1028,
+      "participantId": 6,
+      "timestamp": 16672,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "itemId": 2031,
+      "participantId": 8,
+      "timestamp": 16806,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "itemId": 3145,
+      "participantId": 3,
+      "timestamp": 17674,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "itemId": 2022,
+      "participantId": 3,
+      "timestamp": 17674,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "itemId": 2003,
+      "participantId": 3,
+      "timestamp": 17674,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "itemId": 3340,
+      "participantId": 3,
+      "timestamp": 18346,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "afterId": 0,
+      "beforeId": 1028,
+      "goldGain": 400,
+      "participantId": 6,
+      "timestamp": 18980,
+      "type": "ITEM_UNDO"
+     },
+     {
+      "itemId": 2031,
+      "participantId": 6,
+      "timestamp": 20885,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "itemId": 1006,
+      "participantId": 6,
+      "timestamp": 21686,
+      "type": "ITEM_PURCHASED"
+     },
+     {
+      "levelUpType": "NORMAL",
+      "participantId": 3,
+      "skillSlot": 1,
+      "timestamp": 27336,
+      "type": "SKILL_LEVEL_UP"
+     },
+     {
+      "levelUpType": "NORMAL",
+      "participantId": 3,
+      "skillSlot": 2,
+      "timestamp": 27536,
+      "type": "SKILL_LEVEL_UP"
+     },
+     {
+      "levelUpType": "NORMAL",
+      "participantId": 3,
+      "skillSlot": 3,
+      "timestamp": 27773,
+      "type": "SKILL_LEVEL_UP"
+     },
+     {
+      "creatorId": 5,
+      "timestamp": 31251,
+      "type": "WARD_PLACED",
+      "wardType": "YELLOW_TRINKET"
+     },
+     {
+      "creatorId": 1,
+      "timestamp": 32655,
+      "type": "WARD_PLACED",
+      "wardType": "YELLOW_TRINKET"
+     },
+     {
+      "creatorId": 9,
+      "timestamp": 41649,
+      "type": "WARD_PLACED",
+      "wardType": "YELLOW_TRINKET"
+     },
+     {
+      "creatorId": 3,
+      "timestamp": 41816,
+      "type": "WARD_PLACED",
+      "wardType": "YELLOW_TRINKET"
+     },
+     {
+      "creatorId": 8,
+      "timestamp": 41917,
+      "type": "WARD_PLACED",
+      "wardType": "YELLOW_TRINKET"
+     },
+     {
+      "itemId": 2003,
+      "participantId": 3,
+      "timestamp": 46194,
+      "type": "ITEM_DESTROYED"
+     },
+     {
+      "bounty": 300,
+      "killStreakLength": 0,
+      "killerId": 3,
+      "position": {
+       "x": 8270,
+       "y": 8188
+      },
+      "shutdownBounty": 0,
+      "timestamp": 50604,
+      "type": "CHAMPION_KILL",
+      "victimDamageReceived": [
+       {
+        "basic": false,
+        "magicDamage": 85,
+        "name": "Sylas",
+        "participantId": 3,
+        "physicalDamage": 0,
+        "spellName": "sylasw",
+        "spellSlot": 1,
+        "trueDamage": 0,
+        "type": "OTHER"
+       },
+       {
+        "basic": false,
+        "magicDamage": 49,
+        "name": "Sylas",
+        "participantId": 3,
+        "physicalDamage": 0,
+        "spellName": "sylasq",
+        "spellSlot": 0,
+        "trueDamage": 0,
+        "type": "OTHER"
+       },
+       {
+        "basic": false,
+        "magicDamage": 157,
+        "name": "Sylas",
+        "participantId": 3,
+        "physicalDamage": 0,
+        "spellName": "sylaspassive",
+        "spellSlot": 63,
+        "trueDamage": 0,
+        "type": "OTHER"
+       },
+       {
+        "basic": false,
+        "magicDamage": 16,
+        "name": "Sylas",
+        "participantId": 3,
+        "physicalDamage": 0,
+        "spellName": "",
+        "spellSlot": 7,
+        "trueDamage": 0,
+        "type": "OTHER"
+       },
+       {
+        "basic": false,
+        "magicDamage": 0,
+        "name": "Sylas",
+        "participantId": 3,
+        "physicalDamage": 0,
+        "spellName": "",
+        "spellSlot": -1,
+        "trueDamage": 27,
+        "type": "OTHER"
+       },
+       {
+        "basic": false,
+        "magicDamage": 98,
+        "name": "Sylas",
+        "participantId": 3,
+        "physicalDamage": 0,
+        "spellName": "sylase2",
+        "spellSlot": 2,
+        "trueDamage": 0,
+        "type": "OTHER"
+       }
+      ],
+      "victimId": 8,
+      "victimTeamfightDamageDealt": [
+       {
+        "basic": false,
+        "magicDamage": 16,
+        "name": "Viktor",
+        "participantId": 3,
+        "physicalDamage": 0,
+        "spellName": "",
+        "spellSlot": 7,
+        "trueDamage": 0,
+        "type": "OTHER"
+       },
+       {
+        "basic": false,
+        "magicDamage": 17,
+        "name": "Viktor",
+        "participantId": 3,
+        "physicalDamage": 0,
+        "spellName": "",
+        "spellSlot": -1,
+        "trueDamage": 0,
+        "type": "OTHER"
+       },
+       {
+        "basic": false,
+        "magicDamage": 69,
+        "name": "Viktor",
+        "participantId": 3,
+        "physicalDamage": 0,
+        "spellName": "viktore",
+        "spellSlot": 2,
+        "trueDamage": 0,
+        "type": "OTHER"
+       },
+       {
+        "basic": false,
+        "magicDamage": 58,
+        "name": "Viktor",
+        "participantId": 3,
+        "physicalDamage": 0,
+        "spellName": "viktorq",
+        "spellSlot": 0,
+        "trueDamage": 0,
+        "type": "OTHER"
+       }
+      ],
+      "victimTeamfightDamageReceived": [
+       {
+        "basic": false,
+        "magicDamage": 315,
+        "name": "Sylas",
+        "participantId": 3,
+        "physicalDamage": 0,
+        "spellName": "sylaspassive",
+        "spellSlot": 63,
+        "trueDamage": 0,
+        "type": "OTHER"
+       },
+       {
+        "basic": false,
+        "magicDamage": 182,
+        "name": "Sylas",
+        "participantId": 3,
+        "physicalDamage": 0,
+        "spellName": "sylasq",
+        "spellSlot": 0,
+        "trueDamage": 0,
+        "type": "OTHER"
+       },
+       {
+        "basic": false,
+        "magicDamage": 164,
+        "name": "Sylas",
+        "participantId": 3,
+        "physicalDamage": 0,
+        "spellName": "sylase2",
+        "spellSlot": 2,
+        "trueDamage": 0,
+        "type": "OTHER"
+       },
+       {
+        "basic": false,
+        "magicDamage": 33,
+        "name": "Sylas",
+        "participantId": 3,
+        "physicalDamage": 0,
+        "spellName": "",
+        "spellSlot": 7,
+        "trueDamage": 0,
+        "type": "OTHER"
+       },
+       {
+        "basic": false,
+        "magicDamage": 19,
+        "name": "Sylas",
+        "participantId": 3,
+        "physicalDamage": 0,
+        "spellName": "",
+        "spellSlot": -1,
+        "trueDamage": 27,
+        "type": "OTHER"
+       },
+       {
+        "basic": false,
+        "magicDamage": 137,
+        "name": "Sylas",
+        "participantId": 3,
+        "physicalDamage": 0,
+        "spellName": "sylasw",
+        "spellSlot": 1,
+        "trueDamage": 0,
+        "type": "OTHER"
+       },
+       {
+        "basic": false,
+        "magicDamage": 49,
+        "name": "Sylas",
+        "participantId": 3,
+        "physicalDamage": 0,
+        "spellName": "",
+        "spellSlot": 0,
+        "trueDamage": 0,
+        "type": "OTHER"
+       }
+      ]
+     },
+     {
+      "killType": "KILL_FIRST_BLOOD",
+      "killerId": 3,
+      "position": {
+       "x": 8118,
+       "y": 8032
+      },
+      "timestamp": 50604,
+      "type": "CHAMPION_SPECIAL_KILL"
+     },
+     {
+      "itemId": 2003,
+      "participantId": 5,
+      "timestamp": 54219,
+      "type": "ITEM_DESTROYED"
+     }
+    ],
+    "participantFrames": {
+     "1": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 48,
+       "armor": 40,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 68,
+       "attackSpeed": 102,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 1021,
+       "healthMax": 1021,
+       "healthRegen": 20,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 35,
+       "movementSpeed": 348,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 396,
+       "powerMax": 396,
+       "powerRegen": 16,
+       "spellVamp": 0
+      },
+      "currentGold": 0,
+      "damageStats": {
+       "magicDamageDone": 0,
+       "magicDamageDoneToChampions": 0,
+       "magicDamageTaken": 0,
+       "physicalDamageDone": 0,
+       "physicalDamageDoneToChampions": 0,
+       "physicalDamageTaken": 0,
+       "totalDamageDone": 0,
+       "totalDamageDoneToChampions": 0,
+       "totalDamageTaken": 0,
+       "trueDamageDone": 0,
+       "trueDamageDoneToChampions": 0,
+       "trueDamageTaken": 0
+      },
+      "goldPerSecond": 4,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 0,
+      "participantId": 1,
+      "position": {
+       "x": 1271,
+       "y": 12386
+      },
+      "timeEnemySpentControlled": 0,
+      "totalGold": 1400,
+      "xp": 660
+     },
+     "2": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 0,
+       "armor": 40,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 98,
+       "attackSpeed": 117,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 795,
+       "healthMax": 812,
+       "healthRegen": 13,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 35,
+       "movementSpeed": 345,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 3,
+       "powerMax": 4,
+       "powerRegen": 0,
+       "spellVamp": 0
+      },
+      "currentGold": 250,
+      "damageStats": {
+       "magicDamageDone": 95,
+       "magicDamageDoneToChampions": 0,
+       "magicDamageTaken": 0,
+       "physicalDamageDone": 401,
+       "physicalDamageDoneToChampions": 0,
+       "physicalDamageTaken": 80,
+       "totalDamageDone": 652,
+       "totalDamageDoneToChampions": 0,
+       "totalDamageTaken": 80,
+       "trueDamageDone": 156,
+       "trueDamageDoneToChampions": 0,
+       "trueDamageTaken": 0
+      },
+      "goldPerSecond": 4,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 0,
+      "participantId": 2,
+      "position": {
+       "x": 3344,
+       "y": 7824
+      },
+      "timeEnemySpentControlled": 0,
+      "totalGold": 1400,
+      "xp": 660
+     },
+     "3": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 63,
+       "armor": 36,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 65,
+       "attackSpeed": 105,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 798,
+       "healthMax": 809,
+       "healthRegen": 100,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 35,
+       "movementSpeed": 340,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 213,
+       "powerMax": 503,
+       "powerRegen": 18,
+       "spellVamp": 0
+      },
+      "currentGold": 365,
+      "damageStats": {
+       "magicDamageDone": 1638,
+       "magicDamageDoneToChampions": 901,
+       "magicDamageTaken": 161,
+       "physicalDamageDone": 130,
+       "physicalDamageDoneToChampions": 0,
+       "physicalDamageTaken": 54,
+       "totalDamageDone": 1796,
+       "totalDamageDoneToChampions": 928,
+       "totalDamageTaken": 216,
+       "trueDamageDone": 27,
+       "trueDamageDoneToChampions": 27,
+       "trueDamageTaken": 0
+      },
+      "goldPerSecond": 0,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 1,
+      "participantId": 3,
+      "position": {
+       "x": 7922,
+       "y": 7836
+      },
+      "timeEnemySpentControlled": 7622,
+      "totalGold": 1765,
+      "xp": 998
+     },
+     "4": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 39,
+       "armor": 29,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 64,
+       "attackSpeed": 128,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 514,
+       "healthMax": 784,
+       "healthRegen": 91,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 34,
+       "movementSpeed": 343,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 225,
+       "powerMax": 379,
+       "powerRegen": 18,
+       "spellVamp": 0
+      },
+      "currentGold": 100,
+      "damageStats": {
+       "magicDamageDone": 115,
+       "magicDamageDoneToChampions": 115,
+       "magicDamageTaken": 0,
+       "physicalDamageDone": 429,
+       "physicalDamageDoneToChampions": 429,
+       "physicalDamageTaken": 309,
+       "totalDamageDone": 545,
+       "totalDamageDoneToChampions": 545,
+       "totalDamageTaken": 363,
+       "trueDamageDone": 0,
+       "trueDamageDoneToChampions": 0,
+       "trueDamageTaken": 54
+      },
+      "goldPerSecond": 4,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 0,
+      "participantId": 4,
+      "position": {
+       "x": 11516,
+       "y": 1347
+      },
+      "timeEnemySpentControlled": 2239,
+      "totalGold": 1400,
+      "xp": 660
+     },
+     "5": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 49,
+       "armor": 28,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 58,
+       "attackSpeed": 104,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 331,
+       "healthMax": 791,
+       "healthRegen": 98,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 31,
+       "movementSpeed": 330,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 225,
+       "powerMax": 499,
+       "powerRegen": 25,
+       "spellVamp": 0
+      },
+      "currentGold": 187,
+      "damageStats": {
+       "magicDamageDone": 216,
+       "magicDamageDoneToChampions": 216,
+       "magicDamageTaken": 138,
+       "physicalDamageDone": 0,
+       "physicalDamageDoneToChampions": 0,
+       "physicalDamageTaken": 393,
+       "totalDamageDone": 216,
+       "totalDamageDoneToChampions": 216,
+       "totalDamageTaken": 543,
+       "trueDamageDone": 0,
+       "trueDamageDoneToChampions": 0,
+       "trueDamageTaken": 11
+      },
+      "goldPerSecond": 31,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 0,
+      "participantId": 5,
+      "position": {
+       "x": 10991,
+       "y": 1584
+      },
+      "timeEnemySpentControlled": 3280,
+      "totalGold": 1437,
+      "xp": 660
+     },
+     "6": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 0,
+       "armor": 44,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 75,
+       "attackSpeed": 112,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 1192,
+       "healthMax": 1192,
+       "healthRegen": 41,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 35,
+       "movementSpeed": 345,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 358,
+       "powerMax": 358,
+       "powerRegen": 15,
+       "spellVamp": 0
+      },
+      "currentGold": 50,
+      "damageStats": {
+       "magicDamageDone": 0,
+       "magicDamageDoneToChampions": 0,
+       "magicDamageTaken": 0,
+       "physicalDamageDone": 0,
+       "physicalDamageDoneToChampions": 0,
+       "physicalDamageTaken": 0,
+       "totalDamageDone": 0,
+       "totalDamageDoneToChampions": 0,
+       "totalDamageTaken": 0,
+       "trueDamageDone": 0,
+       "trueDamageDoneToChampions": 0,
+       "trueDamageTaken": 0
+      },
+      "goldPerSecond": 4,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 0,
+      "participantId": 6,
+      "position": {
+       "x": 3049,
+       "y": 13325
+      },
+      "timeEnemySpentControlled": 0,
+      "totalGold": 1400,
+      "xp": 660
+     },
+     "7": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 0,
+       "armor": 42,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 73,
+       "attackSpeed": 116,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 823,
+       "healthMax": 823,
+       "healthRegen": 18,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 35,
+       "movementSpeed": 1037,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 381,
+       "powerMax": 381,
+       "powerRegen": 14,
+       "spellVamp": 0
+      },
+      "currentGold": 1400,
+      "damageStats": {
+       "magicDamageDone": 0,
+       "magicDamageDoneToChampions": 0,
+       "magicDamageTaken": 0,
+       "physicalDamageDone": 0,
+       "physicalDamageDoneToChampions": 0,
+       "physicalDamageTaken": 0,
+       "totalDamageDone": 0,
+       "totalDamageDoneToChampions": 0,
+       "totalDamageTaken": 0,
+       "trueDamageDone": 0,
+       "trueDamageDoneToChampions": 0,
+       "trueDamageTaken": 0
+      },
+      "goldPerSecond": 4,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 0,
+      "participantId": 7,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "timeEnemySpentControlled": 0,
+      "totalGold": 1400,
+      "xp": 660
+     },
+     "8": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 49,
+       "armor": 29,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 57,
+       "attackSpeed": 113,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 0,
+       "healthMax": 773,
+       "healthRegen": 17,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 31,
+       "movementSpeed": 330,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 629,
+       "powerMax": 796,
+       "powerRegen": 18,
+       "spellVamp": 0
+      },
+      "currentGold": 50,
+      "damageStats": {
+       "magicDamageDone": 161,
+       "magicDamageDoneToChampions": 161,
+       "magicDamageTaken": 901,
+       "physicalDamageDone": 0,
+       "physicalDamageDoneToChampions": 0,
+       "physicalDamageTaken": 0,
+       "totalDamageDone": 161,
+       "totalDamageDoneToChampions": 161,
+       "totalDamageTaken": 928,
+       "trueDamageDone": 0,
+       "trueDamageDoneToChampions": 0,
+       "trueDamageTaken": 27
+      },
+      "goldPerSecond": 4,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 0,
+      "participantId": 8,
+      "position": {
+       "x": 8270,
+       "y": 8188
+      },
+      "timeEnemySpentControlled": 21623,
+      "totalGold": 1400,
+      "xp": 660
+     },
+     "9": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 0,
+       "armor": 31,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 69,
+       "attackSpeed": 173,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 607,
+       "healthMax": 793,
+       "healthRegen": 10,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 34,
+       "movementSpeed": 375,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 278,
+       "powerMax": 366,
+       "powerRegen": 14,
+       "spellVamp": 0
+      },
+      "currentGold": 300,
+      "damageStats": {
+       "magicDamageDone": 105,
+       "magicDamageDoneToChampions": 59,
+       "magicDamageTaken": 36,
+       "physicalDamageDone": 903,
+       "physicalDamageDoneToChampions": 653,
+       "physicalDamageTaken": 161,
+       "totalDamageDone": 1062,
+       "totalDamageDoneToChampions": 768,
+       "totalDamageTaken": 198,
+       "trueDamageDone": 54,
+       "trueDamageDoneToChampions": 54,
+       "trueDamageTaken": 0
+      },
+      "goldPerSecond": 4,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 0,
+      "participantId": 9,
+      "position": {
+       "x": 12415,
+       "y": 1761
+      },
+      "timeEnemySpentControlled": 0,
+      "totalGold": 1400,
+      "xp": 660
+     },
+     "10": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 38,
+       "armor": 27,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 62,
+       "attackSpeed": 103,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 314,
+       "healthMax": 816,
+       "healthRegen": 25,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 31,
+       "movementSpeed": 340,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 643,
+       "powerMax": 786,
+       "powerRegen": 22,
+       "spellVamp": 0
+      },
+      "currentGold": 86,
+      "damageStats": {
+       "magicDamageDone": 110,
+       "magicDamageDoneToChampions": 78,
+       "magicDamageTaken": 295,
+       "physicalDamageDone": 111,
+       "physicalDamageDoneToChampions": 48,
+       "physicalDamageTaken": 272,
+       "totalDamageDone": 233,
+       "totalDamageDoneToChampions": 138,
+       "totalDamageTaken": 567,
+       "trueDamageDone": 11,
+       "trueDamageDoneToChampions": 11,
+       "trueDamageTaken": 0
+      },
+      "goldPerSecond": 31,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 0,
+      "participantId": 10,
+      "position": {
+       "x": 12343,
+       "y": 2148
+      },
+      "timeEnemySpentControlled": 3908,
+      "totalGold": 1436,
+      "xp": 660
+     }
+    },
+    "timestamp": 60032
+   },
+   {
+    "events": [
+     {
+      "gameId": 613897020,
+      "realTimestamp": 1795252817009,
+      "timestamp": 68185,
+      "type": "GAME_END",
+      "winningTeam": 100
+     }
+    ],
+    "participantFrames": {
+     "1": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 48,
+       "armor": 40,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 68,
+       "attackSpeed": 102,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 1021,
+       "healthMax": 1021,
+       "healthRegen": 20,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 35,
+       "movementSpeed": 348,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 396,
+       "powerMax": 396,
+       "powerRegen": 16,
+       "spellVamp": 0
+      },
+      "currentGold": 6,
+      "damageStats": {
+       "magicDamageDone": 0,
+       "magicDamageDoneToChampions": 0,
+       "magicDamageTaken": 0,
+       "physicalDamageDone": 0,
+       "physicalDamageDoneToChampions": 0,
+       "physicalDamageTaken": 0,
+       "totalDamageDone": 0,
+       "totalDamageDoneToChampions": 0,
+       "totalDamageTaken": 0,
+       "trueDamageDone": 0,
+       "trueDamageDoneToChampions": 0,
+       "trueDamageTaken": 0
+      },
+      "goldPerSecond": 6,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 0,
+      "participantId": 1,
+      "position": {
+       "x": 1356,
+       "y": 12438
+      },
+      "timeEnemySpentControlled": 0,
+      "totalGold": 1406,
+      "xp": 660
+     },
+     "2": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 0,
+       "armor": 40,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 98,
+       "attackSpeed": 117,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 761,
+       "healthMax": 812,
+       "healthRegen": 13,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 35,
+       "movementSpeed": 345,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 1,
+       "powerMax": 4,
+       "powerRegen": 0,
+       "spellVamp": 0
+      },
+      "currentGold": 256,
+      "damageStats": {
+       "magicDamageDone": 95,
+       "magicDamageDoneToChampions": 0,
+       "magicDamageTaken": 0,
+       "physicalDamageDone": 709,
+       "physicalDamageDoneToChampions": 0,
+       "physicalDamageTaken": 160,
+       "totalDamageDone": 1116,
+       "totalDamageDoneToChampions": 0,
+       "totalDamageTaken": 160,
+       "trueDamageDone": 312,
+       "trueDamageDoneToChampions": 0,
+       "trueDamageTaken": 0
+      },
+      "goldPerSecond": 6,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 0,
+      "participantId": 2,
+      "position": {
+       "x": 3666,
+       "y": 7949
+      },
+      "timeEnemySpentControlled": 3677,
+      "totalGold": 1406,
+      "xp": 660
+     },
+     "3": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 63,
+       "armor": 36,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 65,
+       "attackSpeed": 105,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 809,
+       "healthMax": 809,
+       "healthRegen": 20,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 35,
+       "movementSpeed": 348,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 227,
+       "powerMax": 503,
+       "powerRegen": 18,
+       "spellVamp": 0
+      },
+      "currentGold": 390,
+      "damageStats": {
+       "magicDamageDone": 1638,
+       "magicDamageDoneToChampions": 901,
+       "magicDamageTaken": 161,
+       "physicalDamageDone": 130,
+       "physicalDamageDoneToChampions": 0,
+       "physicalDamageTaken": 54,
+       "totalDamageDone": 1796,
+       "totalDamageDoneToChampions": 928,
+       "totalDamageTaken": 216,
+       "trueDamageDone": 27,
+       "trueDamageDoneToChampions": 27,
+       "trueDamageTaken": 0
+      },
+      "goldPerSecond": 0,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 1,
+      "participantId": 3,
+      "position": {
+       "x": 7850,
+       "y": 7960
+      },
+      "timeEnemySpentControlled": 7622,
+      "totalGold": 1790,
+      "xp": 1062
+     },
+     "4": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 39,
+       "armor": 29,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 64,
+       "attackSpeed": 128,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 503,
+       "healthMax": 784,
+       "healthRegen": 8,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 34,
+       "movementSpeed": 343,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 239,
+       "powerMax": 379,
+       "powerRegen": 18,
+       "spellVamp": 0
+      },
+      "currentGold": 106,
+      "damageStats": {
+       "magicDamageDone": 127,
+       "magicDamageDoneToChampions": 127,
+       "magicDamageTaken": 0,
+       "physicalDamageDone": 478,
+       "physicalDamageDoneToChampions": 478,
+       "physicalDamageTaken": 366,
+       "totalDamageDone": 605,
+       "totalDamageDoneToChampions": 605,
+       "totalDamageTaken": 447,
+       "trueDamageDone": 0,
+       "trueDamageDoneToChampions": 0,
+       "trueDamageTaken": 81
+      },
+      "goldPerSecond": 6,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 0,
+      "participantId": 4,
+      "position": {
+       "x": 12219,
+       "y": 1242
+      },
+      "timeEnemySpentControlled": 2239,
+      "totalGold": 1406,
+      "xp": 660
+     },
+     "5": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 49,
+       "armor": 28,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 58,
+       "attackSpeed": 104,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 405,
+       "healthMax": 791,
+       "healthRegen": 98,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 31,
+       "movementSpeed": 330,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 184,
+       "powerMax": 499,
+       "powerRegen": 25,
+       "spellVamp": 0
+      },
+      "currentGold": 194,
+      "damageStats": {
+       "magicDamageDone": 216,
+       "magicDamageDoneToChampions": 216,
+       "magicDamageTaken": 138,
+       "physicalDamageDone": 0,
+       "physicalDamageDoneToChampions": 0,
+       "physicalDamageTaken": 393,
+       "totalDamageDone": 216,
+       "totalDamageDoneToChampions": 216,
+       "totalDamageTaken": 543,
+       "trueDamageDone": 0,
+       "trueDamageDoneToChampions": 0,
+       "trueDamageTaken": 11
+      },
+      "goldPerSecond": 33,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 0,
+      "participantId": 5,
+      "position": {
+       "x": 11737,
+       "y": 1658
+      },
+      "timeEnemySpentControlled": 3280,
+      "totalGold": 1444,
+      "xp": 660
+     },
+     "6": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 0,
+       "armor": 44,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 75,
+       "attackSpeed": 112,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 1192,
+       "healthMax": 1192,
+       "healthRegen": 41,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 35,
+       "movementSpeed": 345,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 358,
+       "powerMax": 358,
+       "powerRegen": 15,
+       "spellVamp": 0
+      },
+      "currentGold": 56,
+      "damageStats": {
+       "magicDamageDone": 0,
+       "magicDamageDoneToChampions": 0,
+       "magicDamageTaken": 0,
+       "physicalDamageDone": 75,
+       "physicalDamageDoneToChampions": 0,
+       "physicalDamageTaken": 0,
+       "totalDamageDone": 75,
+       "totalDamageDoneToChampions": 0,
+       "totalDamageTaken": 0,
+       "trueDamageDone": 0,
+       "trueDamageDoneToChampions": 0,
+       "trueDamageTaken": 0
+      },
+      "goldPerSecond": 6,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 0,
+      "participantId": 6,
+      "position": {
+       "x": 2481,
+       "y": 12691
+      },
+      "timeEnemySpentControlled": 0,
+      "totalGold": 1406,
+      "xp": 660
+     },
+     "7": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 0,
+       "armor": 42,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 73,
+       "attackSpeed": 116,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 823,
+       "healthMax": 823,
+       "healthRegen": 18,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 35,
+       "movementSpeed": 894,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 381,
+       "powerMax": 381,
+       "powerRegen": 14,
+       "spellVamp": 0
+      },
+      "currentGold": 1406,
+      "damageStats": {
+       "magicDamageDone": 0,
+       "magicDamageDoneToChampions": 0,
+       "magicDamageTaken": 0,
+       "physicalDamageDone": 0,
+       "physicalDamageDoneToChampions": 0,
+       "physicalDamageTaken": 0,
+       "totalDamageDone": 0,
+       "totalDamageDoneToChampions": 0,
+       "totalDamageTaken": 0,
+       "trueDamageDone": 0,
+       "trueDamageDoneToChampions": 0,
+       "trueDamageTaken": 0
+      },
+      "goldPerSecond": 6,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 0,
+      "participantId": 7,
+      "position": {
+       "x": 14340,
+       "y": 14390
+      },
+      "timeEnemySpentControlled": 0,
+      "totalGold": 1406,
+      "xp": 660
+     },
+     "8": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 49,
+       "armor": 29,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 57,
+       "attackSpeed": 113,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 773,
+       "healthMax": 773,
+       "healthRegen": 17,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 31,
+       "movementSpeed": 585,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 796,
+       "powerMax": 796,
+       "powerRegen": 18,
+       "spellVamp": 0
+      },
+      "currentGold": 56,
+      "damageStats": {
+       "magicDamageDone": 161,
+       "magicDamageDoneToChampions": 161,
+       "magicDamageTaken": 901,
+       "physicalDamageDone": 0,
+       "physicalDamageDoneToChampions": 0,
+       "physicalDamageTaken": 0,
+       "totalDamageDone": 161,
+       "totalDamageDoneToChampions": 161,
+       "totalDamageTaken": 928,
+       "trueDamageDone": 0,
+       "trueDamageDoneToChampions": 0,
+       "trueDamageTaken": 27
+      },
+      "goldPerSecond": 6,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 0,
+      "participantId": 8,
+      "position": {
+       "x": 14311,
+       "y": 14508
+      },
+      "timeEnemySpentControlled": 21623,
+      "totalGold": 1406,
+      "xp": 660
+     },
+     "9": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 0,
+       "armor": 31,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 69,
+       "attackSpeed": 154,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 554,
+       "healthMax": 793,
+       "healthRegen": 10,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 34,
+       "movementSpeed": 375,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 229,
+       "powerMax": 366,
+       "powerRegen": 14,
+       "spellVamp": 0
+      },
+      "currentGold": 355,
+      "damageStats": {
+       "magicDamageDone": 150,
+       "magicDamageDoneToChampions": 59,
+       "magicDamageTaken": 48,
+       "physicalDamageDone": 1168,
+       "physicalDamageDoneToChampions": 711,
+       "physicalDamageTaken": 210,
+       "totalDamageDone": 1401,
+       "totalDamageDoneToChampions": 852,
+       "totalDamageTaken": 258,
+       "trueDamageDone": 81,
+       "trueDamageDoneToChampions": 81,
+       "trueDamageTaken": 0
+      },
+      "goldPerSecond": 2,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 2,
+      "participantId": 9,
+      "position": {
+       "x": 12982,
+       "y": 1932
+      },
+      "timeEnemySpentControlled": 0,
+      "totalGold": 1455,
+      "xp": 749
+     },
+     "10": {
+      "championStats": {
+       "abilityHaste": 0,
+       "abilityPower": 38,
+       "armor": 27,
+       "armorPen": 0,
+       "armorPenPercent": 0,
+       "attackDamage": 62,
+       "attackSpeed": 103,
+       "bonusArmorPenPercent": 0,
+       "bonusMagicPenPercent": 0,
+       "ccReduction": 0,
+       "cooldownReduction": 0,
+       "health": 332,
+       "healthMax": 816,
+       "healthRegen": 25,
+       "lifesteal": 0,
+       "magicPen": 0,
+       "magicPenPercent": 0,
+       "magicResist": 31,
+       "movementSpeed": 340,
+       "omnivamp": 0,
+       "physicalVamp": 0,
+       "power": 660,
+       "powerMax": 786,
+       "powerRegen": 22,
+       "spellVamp": 0
+      },
+      "currentGold": 120,
+      "damageStats": {
+       "magicDamageDone": 110,
+       "magicDamageDoneToChampions": 78,
+       "magicDamageTaken": 295,
+       "physicalDamageDone": 237,
+       "physicalDamageDoneToChampions": 48,
+       "physicalDamageTaken": 272,
+       "totalDamageDone": 566,
+       "totalDamageDoneToChampions": 138,
+       "totalDamageTaken": 567,
+       "trueDamageDone": 219,
+       "trueDamageDoneToChampions": 11,
+       "trueDamageTaken": 0
+      },
+      "goldPerSecond": 32,
+      "jungleMinionsKilled": 0,
+      "level": 3,
+      "minionsKilled": 1,
+      "participantId": 10,
+      "position": {
+       "x": 12326,
+       "y": 2635
+      },
+      "timeEnemySpentControlled": 3908,
+      "totalGold": 1470,
+      "xp": 747
+     }
+    },
+    "timestamp": 68185
+   }
+  ],
+  "gameId": 613897020,
+  "participants": [
+   {
+    "participantId": 1,
+    "puuid": "3yhseFgE18w5UF5bOHdEgfp2liZLH_A0KKKqdvVeY17XBO-IWa3OPDTEUaCo1XJ2MD7HY8sNkbkuxw"
+   },
+   {
+    "participantId": 2,
+    "puuid": "o902UGwv8NTx_aApwUAkyoXYRCisXmUvvETNxw_8-XD69OylmX28AMczL3XQITJ2UevmHg6eNhoiWA"
+   },
+   {
+    "participantId": 3,
+    "puuid": "uItDE_INS-jw8xEjP4xZcWmXk-wom91q5GLewmrqQeXSAF4KVQynDCJCkRhv4HvaCkFAqBXMi4Zz2w"
+   },
+   {
+    "participantId": 4,
+    "puuid": "HsakwCQbc7S-ffkjcnrEQzc2GyLfKgF8eqnZOaMvOkPpV6qQAXOM3Be0jtIrAsybT3SwfHzfSnGcLg"
+   },
+   {
+    "participantId": 5,
+    "puuid": "5KHzgb7hrwoHzIzepvWRvQv2JWeRQFrHWqVO_F3MRkYL2inDb2EEiXmffvVapEn1jeGQ5utDWuuMLg"
+   },
+   {
+    "participantId": 6,
+    "puuid": "Y3MuAyfhU7572u_9IxUN4l72nT6tC2gOROCYZzlh591TGS7VkPm2LIaG2muwvFHNSrxeGPFz71RdIA"
+   },
+   {
+    "participantId": 7,
+    "puuid": "7BEg3hnpD-1gJ18I09L4C9jbEHA82-Dhk45k_JVYIc8RtKLXDfvCBxY1jhGgrUBIOYadGRqyHbnOUQ"
+   },
+   {
+    "participantId": 8,
+    "puuid": "G3HYGXmo5Z7g8CCat0qjXFMbKop8c_QOAp3XMOJz5DePCOQN5oBfYdTCV6AvCspu7KKYeiD_prCLHw"
+   },
+   {
+    "participantId": 9,
+    "puuid": "Q9Yed5KpxYlEpFXVUQyENFA2dnyGMlsc_kyrjLoiJQSUrZxtlIoTfVS1--tAVVhFLe9VhvbDNXjdYw"
+   },
+   {
+    "participantId": 10,
+    "puuid": "0MMKXN9TEdsnnpUg6b_aRG8eLq4NT989ZpvUBKdzwmGH1kL_pVJXQElrVxrdf5qROaHjLjwdyvK8TQ"
+   }
+  ]
+ }
+}

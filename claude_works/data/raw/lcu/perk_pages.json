@@ -1,125 +1,15 @@
 [
  {
   "autoModifiedSelections": [],
-  "current": false,
-  "id": 1266148947,
-  "isActive": false,
-  "isDeletable": false,
-  "isEditable": true,
-  "isRecommendationOverride": false,
-  "isTemporary": true,
-  "isValid": true,
-  "lastModified": 1795190137249,
-  "name": "マスター・イー - リーサルテンポ",
-  "order": 5,
-  "pageKeystone": {
-   "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Precision/LethalTempo/LethalTempoTemp.png",
-   "id": 8008,
-   "name": "リーサルテンポ",
-   "slotType": "kKeyStone",
-   "styleId": 8000
-  },
-  "primaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Precision/precision_icon_16.svg",
-  "primaryStyleId": 8000,
-  "primaryStyleName": "栄華",
-  "quickPlayChampionIds": [
-   11
-  ],
-  "recommendationChampionId": 0,
-  "recommendationIndex": -1,
-  "runeRecommendationId": "",
-  "secondaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Inspiration/inspiration_icon_16.svg",
-  "secondaryStyleName": "天啓",
-  "selectedPerkIds": [
-   8008,
-   9111,
-   9104,
-   8014,
-   8347,
-   8304,
-   5005,
-   5008,
-   5001
-  ],
-  "subStyleId": 8300,
-  "tooltipBgPath": "/lol-game-data/assets/v1/perk-images/Styles/Precision/p8000_s8300_k8008.jpg",
-  "uiPerks": [
-   {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Precision/LethalTempo/LethalTempoTemp.png",
-    "id": 8008,
-    "name": "リーサルテンポ",
-    "slotType": "kKeyStone",
-    "styleId": 8000
-   },
-   {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Precision/Triumph.png",
-    "id": 9111,
-    "name": "凱旋",
-    "slotType": "kMixedRegularSplashable",
-    "styleId": 8000
-   },
-   {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Precision/LegendAlacrity/LegendAlacrity.png",
-    "id": 9104,
-    "name": "レジェンド: 迅速",
-    "slotType": "kMixedRegularSplashable",
-    "styleId": 8000
-   },
-   {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Precision/CoupDeGrace/CoupDeGrace.png",
-    "id": 8014,
-    "name": "最期の慈悲",
-    "slotType": "kMixedRegularSplashable",
-    "styleId": 8000
-   },
-   {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Inspiration/CosmicInsight/CosmicInsight.png",
-    "id": 8347,
-    "name": "宇宙の英知",
-    "slotType": "kMixedRegularSplashable",
-    "styleId": 8300
-   },
-   {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Inspiration/MagicalFootwear/MagicalFootwear.png",
-    "id": 8304,
-    "name": "魔法の靴",
-    "slotType": "kMixedRegularSplashable",
-    "styleId": 8300
-   },
-   {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsAttackSpeedIcon.png",
-    "id": 5005,
-    "name": "攻撃速度",
-    "slotType": "kStatMod",
-    "styleId": 8400
-   },
-   {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsAdaptiveForceIcon.png",
-    "id": 5008,
-    "name": "アダプティブフォース",
-    "slotType": "kStatMod",
-    "styleId": 8400
-   },
-   {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsHealthPlusIcon.png",
-    "id": 5001,
-    "name": "体力の伸び",
-    "slotType": "kStatMod",
-    "styleId": 8400
-   }
-  ]
- },
- {
-  "autoModifiedSelections": [],
-  "current": false,
+  "current": true,
   "id": 1825400196,
   "isActive": false,
-  "isDeletable": false,
+  "isDeletable": true,
   "isEditable": true,
   "isRecommendationOverride": false,
   "isTemporary": false,
   "isValid": true,
-  "lastModified": 1795175662130,
+  "lastModified": 1795362095192,
   "name": "シンジド",
   "order": 0,
   "pageKeystone": {
@@ -132,9 +22,7 @@
   "primaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/sorcery_icon_16.svg",
   "primaryStyleId": 8200,
   "primaryStyleName": "魔道",
-  "quickPlayChampionIds": [
-   27
-  ],
+  "quickPlayChampionIds": [],
   "recommendationChampionId": 0,
   "recommendationIndex": -1,
   "runeRecommendationId": "",
@@ -222,20 +110,20 @@
  {
   "autoModifiedSelections": [],
   "current": false,
-  "id": 1829829370,
+  "id": 1150019362,
   "isActive": false,
   "isDeletable": true,
   "isEditable": true,
   "isRecommendationOverride": false,
   "isTemporary": false,
   "isValid": true,
-  "lastModified": 1794996526874,
-  "name": "ガレン",
-  "order": 3,
+  "lastModified": 1795231383077,
+  "name": "ミス・フォーチュン",
+  "order": 4,
   "pageKeystone": {
-   "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Precision/Conqueror/Conqueror.png",
-   "id": 8010,
-   "name": "征服者",
+   "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Precision/PressTheAttack/PressTheAttack.png",
+   "id": 8005,
+   "name": "プレスアタック",
    "slotType": "kKeyStone",
    "styleId": 8000
   },
@@ -246,68 +134,68 @@
   "recommendationChampionId": 0,
   "recommendationIndex": -1,
   "runeRecommendationId": "",
-  "secondaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/sorcery_icon_16.svg",
-  "secondaryStyleName": "魔道",
+  "secondaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Inspiration/inspiration_icon_16.svg",
+  "secondaryStyleName": "天啓",
   "selectedPerkIds": [
-   8010,
-   9111,
-   9105,
-   8299,
-   8224,
-   8234,
-   5008,
+   8005,
+   8009,
+   9103,
+   8014,
+   8304,
+   8345,
+   5005,
    5008,
    5001
   ],
-  "subStyleId": 8200,
-  "tooltipBgPath": "/lol-game-data/assets/v1/perk-images/Styles/Precision/p8000_s8200_k8010.jpg",
+  "subStyleId": 8300,
+  "tooltipBgPath": "/lol-game-data/assets/v1/perk-images/Styles/Precision/p8000_s8300_k8005.jpg",
   "uiPerks": [
    {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Precision/Conqueror/Conqueror.png",
-    "id": 8010,
-    "name": "征服者",
+    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Precision/PressTheAttack/PressTheAttack.png",
+    "id": 8005,
+    "name": "プレスアタック",
     "slotType": "kKeyStone",
     "styleId": 8000
    },
    {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Precision/Triumph.png",
-    "id": 9111,
-    "name": "凱旋",
+    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Precision/PresenceOfMind/PresenceOfMind.png",
+    "id": 8009,
+    "name": "冷静沈着",
     "slotType": "kMixedRegularSplashable",
     "styleId": 8000
    },
    {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Precision/LegendHaste/LegendHaste.png",
-    "id": 9105,
-    "name": "レジェンド: ヘイスト",
+    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Precision/LegendBloodline/LegendBloodline.png",
+    "id": 9103,
+    "name": "レジェンド: 血脈",
     "slotType": "kMixedRegularSplashable",
     "styleId": 8000
    },
    {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/LastStand/LastStand.png",
-    "id": 8299,
-    "name": "背水の陣",
+    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Precision/CoupDeGrace/CoupDeGrace.png",
+    "id": 8014,
+    "name": "最期の慈悲",
     "slotType": "kMixedRegularSplashable",
     "styleId": 8000
    },
    {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/NullifyingOrb/Axiom_Arcanist.png",
-    "id": 8224,
-    "name": "アクシオム アルカニスト",
+    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Inspiration/MagicalFootwear/MagicalFootwear.png",
+    "id": 8304,
+    "name": "魔法の靴",
     "slotType": "kMixedRegularSplashable",
-    "styleId": 8200
+    "styleId": 8300
    },
    {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/Celerity/CelerityTemp.png",
-    "id": 8234,
-    "name": "追い風",
+    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Inspiration/BiscuitDelivery/BiscuitDelivery.png",
+    "id": 8345,
+    "name": "ビスケットデリバリー",
     "slotType": "kMixedRegularSplashable",
-    "styleId": 8200
+    "styleId": 8300
    },
    {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsAdaptiveForceIcon.png",
-    "id": 5008,
-    "name": "アダプティブフォース",
+    "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsAttackSpeedIcon.png",
+    "id": 5005,
+    "name": "攻撃速度",
     "slotType": "kStatMod",
     "styleId": 8400
    },
@@ -330,106 +218,106 @@
  {
   "autoModifiedSelections": [],
   "current": false,
-  "id": 1125237941,
+  "id": 206527703,
   "isActive": false,
   "isDeletable": true,
   "isEditable": true,
   "isRecommendationOverride": false,
   "isTemporary": false,
   "isValid": true,
-  "lastModified": 1794993183718,
-  "name": "ガレンR",
-  "order": 4,
+  "lastModified": 1795260854594,
+  "name": "レオナ",
+  "order": 5,
   "pageKeystone": {
-   "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/PhaseRush/StormraidersSurgeRuneIcon2.png",
-   "id": 8230,
-   "name": "嵐乗りの勇躍",
+   "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/VeteranAftershock/VeteranAftershock.png",
+   "id": 8439,
+   "name": "アフターショック",
    "slotType": "kKeyStone",
-   "styleId": 8200
+   "styleId": 8400
   },
-  "primaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/sorcery_icon_16.svg",
-  "primaryStyleId": 8200,
-  "primaryStyleName": "魔道",
+  "primaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/resolve_icon_16.svg",
+  "primaryStyleId": 8400,
+  "primaryStyleName": "不滅",
   "quickPlayChampionIds": [],
   "recommendationChampionId": 0,
   "recommendationIndex": -1,
   "runeRecommendationId": "",
-  "secondaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/resolve_icon_16.svg",
-  "secondaryStyleName": "不滅",
+  "secondaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Inspiration/inspiration_icon_16.svg",
+  "secondaryStyleName": "天啓",
   "selectedPerkIds": [
-   8230,
-   8275,
-   8234,
-   8236,
-   8444,
-   8451,
-   5008,
-   5010,
-   5013
+   8439,
+   8463,
+   8473,
+   8242,
+   8345,
+   8347,
+   5007,
+   5001,
+   5001
   ],
-  "subStyleId": 8400,
-  "tooltipBgPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/STORMRAIDERS.jpg",
+  "subStyleId": 8300,
+  "tooltipBgPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/p8400_s8300_k8439.jpg",
   "uiPerks": [
    {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/PhaseRush/StormraidersSurgeRuneIcon2.png",
-    "id": 8230,
-    "name": "嵐乗りの勇躍",
+    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/VeteranAftershock/VeteranAftershock.png",
+    "id": 8439,
+    "name": "アフターショック",
     "slotType": "kKeyStone",
-    "styleId": 8200
+    "styleId": 8400
    },
    {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/NimbusCloak/6361.png",
-    "id": 8275,
-    "name": "ニンバスクローク",
-    "slotType": "kMixedRegularSplashable",
-    "styleId": 8200
-   },
-   {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/Celerity/CelerityTemp.png",
-    "id": 8234,
-    "name": "追い風",
-    "slotType": "kMixedRegularSplashable",
-    "styleId": 8200
-   },
-   {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/GatheringStorm/GatheringStorm.png",
-    "id": 8236,
-    "name": "強まる嵐",
-    "slotType": "kMixedRegularSplashable",
-    "styleId": 8200
-   },
-   {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/SecondWind/SecondWind.png",
-    "id": 8444,
-    "name": "息継ぎ",
+    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/FontOfLife/FontOfLife.png",
+    "id": 8463,
+    "name": "生命の泉",
     "slotType": "kMixedRegularSplashable",
     "styleId": 8400
    },
    {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/Overgrowth/Overgrowth.png",
-    "id": 8451,
-    "name": "超成長",
+    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/BonePlating/BonePlating.png",
+    "id": 8473,
+    "name": "ボーンアーマー",
     "slotType": "kMixedRegularSplashable",
     "styleId": 8400
    },
    {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsAdaptiveForceIcon.png",
-    "id": 5008,
-    "name": "アダプティブフォース",
+    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/Unflinching/Unflinching.png",
+    "id": 8242,
+    "name": "気迫",
+    "slotType": "kMixedRegularSplashable",
+    "styleId": 8400
+   },
+   {
+    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Inspiration/BiscuitDelivery/BiscuitDelivery.png",
+    "id": 8345,
+    "name": "ビスケットデリバリー",
+    "slotType": "kMixedRegularSplashable",
+    "styleId": 8300
+   },
+   {
+    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Inspiration/CosmicInsight/CosmicInsight.png",
+    "id": 8347,
+    "name": "宇宙の英知",
+    "slotType": "kMixedRegularSplashable",
+    "styleId": 8300
+   },
+   {
+    "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsCDRScalingIcon.png",
+    "id": 5007,
+    "name": "スキルヘイスト",
     "slotType": "kStatMod",
     "styleId": 8400
    },
    {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsMovementSpeedIcon.png",
-    "id": 5010,
-    "name": "移動速度",
+    "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsHealthPlusIcon.png",
+    "id": 5001,
+    "name": "体力の伸び",
     "slotType": "kStatMod",
     "styleId": 8400
    },
    {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsTenacityIcon.png",
-    "id": 5013,
-    "name": "行動妨害耐性とスロウ耐性",
+    "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsHealthPlusIcon.png",
+    "id": 5001,
+    "name": "体力の伸び",
     "slotType": "kStatMod",
     "styleId": 8400
    }
@@ -546,20 +434,20 @@
  {
   "autoModifiedSelections": [],
   "current": false,
-  "id": 1800619044,
+  "id": 609136593,
   "isActive": false,
   "isDeletable": true,
   "isEditable": true,
   "isRecommendationOverride": false,
   "isTemporary": false,
   "isValid": true,
-  "lastModified": 1795095044664,
-  "name": "シンジドR",
+  "lastModified": 1795234552671,
+  "name": "ツイステッド・フェイト",
   "order": 5,
   "pageKeystone": {
-   "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/DeathfireTouch/DEATHFIRE_TOUCH_KEYSTONE.png",
-   "id": 8992,
-   "name": "死神の残り火",
+   "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/ArcaneComet/ArcaneComet.png",
+   "id": 8229,
+   "name": "秘儀の彗星",
    "slotType": "kKeyStone",
    "styleId": 8200
   },
@@ -573,30 +461,30 @@
   "secondaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/resolve_icon_16.svg",
   "secondaryStyleName": "不滅",
   "selectedPerkIds": [
-   8992,
-   8275,
+   8229,
+   8226,
    8234,
    8237,
-   8444,
-   8451,
-   5008,
-   5008,
-   5001
+   8473,
+   8242,
+   5005,
+   5010,
+   5011
   ],
   "subStyleId": 8400,
-  "tooltipBgPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/DFT.jpg",
+  "tooltipBgPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/p8200_s8400_k8229.jpg",
   "uiPerks": [
    {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/DeathfireTouch/DEATHFIRE_TOUCH_KEYSTONE.png",
-    "id": 8992,
-    "name": "死神の残り火",
+    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/ArcaneComet/ArcaneComet.png",
+    "id": 8229,
+    "name": "秘儀の彗星",
     "slotType": "kKeyStone",
     "styleId": 8200
    },
    {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/NimbusCloak/6361.png",
-    "id": 8275,
-    "name": "ニンバスクローク",
+    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/ManaflowBand/ManaflowBand.png",
+    "id": 8226,
+    "name": "マナフローバンド",
     "slotType": "kMixedRegularSplashable",
     "styleId": 8200
    },
@@ -615,37 +503,37 @@
     "styleId": 8200
    },
    {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/SecondWind/SecondWind.png",
-    "id": 8444,
-    "name": "息継ぎ",
+    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/BonePlating/BonePlating.png",
+    "id": 8473,
+    "name": "ボーンアーマー",
     "slotType": "kMixedRegularSplashable",
     "styleId": 8400
    },
    {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Resolve/Overgrowth/Overgrowth.png",
-    "id": 8451,
-    "name": "超成長",
+    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/Unflinching/Unflinching.png",
+    "id": 8242,
+    "name": "気迫",
     "slotType": "kMixedRegularSplashable",
     "styleId": 8400
    },
    {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsAdaptiveForceIcon.png",
-    "id": 5008,
-    "name": "アダプティブフォース",
+    "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsAttackSpeedIcon.png",
+    "id": 5005,
+    "name": "攻撃速度",
     "slotType": "kStatMod",
     "styleId": 8400
    },
    {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsAdaptiveForceIcon.png",
-    "id": 5008,
-    "name": "アダプティブフォース",
+    "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsMovementSpeedIcon.png",
+    "id": 5010,
+    "name": "移動速度",
     "slotType": "kStatMod",
     "styleId": 8400
    },
    {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsHealthPlusIcon.png",
-    "id": 5001,
-    "name": "体力の伸び",
+    "iconPath": "/lol-game-data/assets/v1/perk-images/StatMods/StatModsHealthScalingIcon.png",
+    "id": 5011,
+    "name": "体力",
     "slotType": "kStatMod",
     "styleId": 8400
    }
@@ -653,7 +541,7 @@
  },
  {
   "autoModifiedSelections": [],
-  "current": true,
+  "current": false,
   "id": 782163231,
   "isActive": false,
   "isDeletable": true,
@@ -661,7 +549,7 @@
   "isRecommendationOverride": false,
   "isTemporary": false,
   "isValid": true,
-  "lastModified": 1795191073278,
+  "lastModified": 1795359629076,
   "name": "マスター・イー",
   "order": 6,
   "pageKeystone": {
@@ -684,7 +572,7 @@
    9923,
    8143,
    8140,
-   8105,
+   8135,
    9104,
    9111,
    5005,
@@ -716,9 +604,9 @@
     "styleId": 8100
    },
    {
-    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Domination/RelentlessHunter/RelentlessHunter.png",
-    "id": 8105,
-    "name": "執拗な賞金首狩り",
+    "iconPath": "/lol-game-data/assets/v1/perk-images/Styles/Domination/TreasureHunter/TreasureHunter.png",
+    "id": 8135,
+    "name": "貪欲な賞金首狩り",
     "slotType": "kMixedRegularSplashable",
     "styleId": 8100
    },
