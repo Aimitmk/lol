@@ -59,11 +59,11 @@
 ## SUP
 | チャンプ | シート | op.gg | Iron / E+ | メイヘム | あなた | メモ |
 |---|---|---|---|---|---|---|
-| **レオナ** | [ランク/ドラフト](../ranked_draft/cheatsheet_leona_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_leona_swift_26.23.md)・[メイヘム](../mayhem/cheatsheet_leona_mayhem_26.23.md) | 52.09% | 上（+3.2） / 上（+1.9） | C #70（攻略シート: 取ってよい） | SR 8試合 3-5 38% [14–69]（参考）・メイヘム 1試合 | SUP の SR 専用枠 |
+| **レオナ** | [ランク/ドラフト](../ranked_draft/cheatsheet_leona_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_leona_swift_26.23.md)・[メイヘム](../mayhem/cheatsheet_leona_mayhem_26.23.md) | 52.09% | 上（+3.2） / 上（+1.9） | C #70（攻略シート: 取ってよい） | SR 16試合 7-9 44% [23–67]・メイヘム 2試合（11/30 更新） | SUP の SR 専用枠 |
 | **ブリッツクランク** | [ランク/ドラフト](../ranked_draft/cheatsheet_blitzcrank_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_blitzcrank_swift_26.23.md)・[メイヘム](../mayhem/cheatsheet_blitzcrank_mayhem_26.23.md) | 50.71% | 並み（+0.6） / 上（+1.2） | C #104（攻略シート: 交換を探す） | SR 1試合 0-1 0% [0–79]（参考）・メイヘム 1試合 | SUP の SR 専用枠 |
 | **ノーチラス** | [ランク/ドラフト](../ranked_draft/cheatsheet_nautilus_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_nautilus_swift_26.23.md)・[メイヘム](../mayhem/cheatsheet_nautilus_mayhem_26.23.md) | 49.48% | 並み（+0.7） / 下（−0.5） | C #77（攻略シート: 交換を探す） | SR 1試合 0-1 0% [0–79]（参考）・メイヘム 3試合 | SUP の SR 専用枠 |
 | **タム・ケンチ** | [ランク/ドラフト](../ranked_draft/cheatsheet_tahmkench_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_tahmkench_swift_26.23.md)・[メイヘム](../mayhem/cheatsheet_tahmkench_mayhem_26.23.md) | 49.88% | 並み（+1.3） / 並み（+0.6） | S+ #1（攻略シート: 取る（5章）） | SR 0試合・メイヘム 0試合 | SUP の3番手＋メイヘムの主力 |
-| **モルガナ**（11/24 追加） | [ランク/ドラフト](../ranked_draft/cheatsheet_morgana_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_morgana_swift_26.23.md)・[メイヘム](../mayhem/cheatsheet_morgana_mayhem_26.23.md) | 50.53% | 上（+2.5） / 並み（+0.2） | S+ #6（データ日 11/22。遠隔シート: 取る） | SR 0試合・メイヘム 2試合 | SUP のランク用の1番手。遠隔・スキル型 |
+| **モルガナ**（11/24 追加） | [ランク/ドラフト](../ranked_draft/cheatsheet_morgana_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_morgana_swift_26.23.md)・[メイヘム](../mayhem/cheatsheet_morgana_mayhem_26.23.md) | 50.53% | 上（+2.5） / 並み（+0.2） | S+ #6（データ日 11/22。遠隔シート: 取る） | SR 19試合 9-10 47% [27–68]・メイヘム 3試合（11/30 更新） | SUP のランク用の1番手。遠隔・スキル型 |
 | **セラフィーン**（11/24 追加） | [ランク/ドラフト](../ranked_draft/cheatsheet_seraphine_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_seraphine_swift_26.23.md)・[メイヘム](../mayhem/cheatsheet_seraphine_mayhem_26.23.md) | 50.91% | 上（+2.6） / 上（+0.9） | S #26（データ日 11/22。遠隔シート: 取る） | SR 0試合・メイヘム 1試合 | SUP の2つ目の輪。遠隔・スキル型 |
 | **ブランド**（SUP・MID。11/24 追加） | [ランク/ドラフト](../ranked_draft/cheatsheet_brand_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_brand_swift_26.23.md)・[メイヘム](../mayhem/cheatsheet_brand_mayhem_26.23.md) | SUP 50.62%<br>MID 50.02% | SUP 並み（+1.1） / 並み（+0.6）<br>MID 並み（+0.3） / 並み（−0.2） | A #35（データ日 11/22。遠隔シート: 取ってよい） | SR 0試合・メイヘム 0試合 | SUP の2つ目の輪。MID は3番手（MID シート）で、各シートの8章。遠隔・スキル型 |
 
@@ -89,3 +89,6 @@
 - **11/29 追記**: シンジドとモルガナに似たチャンプの一覧を作りました → [似たチャンプのシート](cheatsheet_similar_26.23.md)（11/28 の依頼と、あなたの回答による。出典は[メタメモ（似たチャンプ）](../meta_notes/meta_notes_similar_26.23.md)の第27波）。この目次の表とプールは変えていません。
 - **11/29 追記（第28波）**: モルデカイザー（TOP）とノクターン（JG）のシートを、1体3枚で足しました（11/29 の依頼と、あなたの回答による。どちらも[似たチャンプのシート](cheatsheet_similar_26.23.md)の一覧から選んだ体です）。値は 11/29 13時台の取得です（op.gg・lolalytics は 26.23、arammayhem はデータ日 11/27）。出典は[メタメモ（似たチャンプ）](../meta_notes/meta_notes_similar_26.23.md)の第28波です。ガリオは 11/25 の MID 用3枚のままです（SUP の分は作っていません）。ピックの判断とプールは変えていません。
   - モルガナの行の「SR 0試合」は、11/24 時点の数です。その後、スイフトの SUP で4試合あります（11/25〜11/27。LoL クライアントの記録だけで、集計表にはまだ入っていません）。
+- **11/30 追記**: レオナとモルガナの行の「あなた」を、11/30 のデータ（SR は 11/30 01:01 開始の試合まで。メイヘムは 11/24 の試合まで）に直しました。上の 11/29 の「SR 0試合」の注記は、それより前の状態です。
+  - 2体の3枚ずつのシートも、同じデータで直しました。レオナのスイフト用には、パンテオンとラックスのカードを足しています（DD の値は[メタメモ（チャンプ別）](../meta_notes/meta_notes_champions_26.23.md)のレオナの節の「11/30 追記」）。
+  - ほかの体の「あなた」の列は、シートを作ったときの数のままです。キューごとの今の数は、[11/30 のレポート](../20261130_lol_report.md)と[集計表](../analysis_tables.md)の2章にあります。

@@ -1262,6 +1262,10 @@
       {
        "count": 1,
        "id": "6653"
+      },
+      {
+       "count": 1,
+       "id": "3158"
       }
      ],
      "showIfSummonerSpell": "",
@@ -1317,9 +1321,114 @@
    "preferredItemSlots": [],
    "sortrank": 0,
    "startedFrom": "blank",
-   "title": "新しいアイテムセット",
+   "title": "モルガナ",
    "type": "custom",
    "uid": "a8697f50-ea77-11f1-a685-cbc02ed5b451"
+  },
+  {
+   "associatedChampions": [
+    56
+   ],
+   "associatedMaps": [
+    11,
+    12
+   ],
+   "blocks": [
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "1101"
+      },
+      {
+       "count": 1,
+       "id": "2003"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    },
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "6698"
+      },
+      {
+       "count": 1,
+       "id": "3073"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    },
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "3047"
+      },
+      {
+       "count": 1,
+       "id": "3111"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    },
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "6696"
+      },
+      {
+       "count": 1,
+       "id": "6631"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    },
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "6699"
+      },
+      {
+       "count": 1,
+       "id": "3071"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    },
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "3026"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    }
+   ],
+   "map": "any",
+   "mode": "any",
+   "preferredItemSlots": [],
+   "sortrank": 0,
+   "startedFrom": "blank",
+   "title": "ノクターン",
+   "type": "custom",
+   "uid": "22501420-ebd9-11f1-8f48-33247c33ffe2"
   }
  ],
  "timestamp": 0

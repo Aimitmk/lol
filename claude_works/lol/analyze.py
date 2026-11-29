@@ -174,6 +174,15 @@ REPORT_BASELINE = "2026-11-20"
 REPORT_PERIODS = [("〜11/19", None, "2026-11-20"),
                   ("11/20〜11/22夕", "2026-11-20", "2026-11-22 17:04"),
                   ("11/22夕〜", "2026-11-22 17:04", None)]
+# 11章の「11/24 のレポートの後」（11/30 追加）: 11/24 のレポートは 11/24 21:41:19 開始の試合まで（games.csv で確認。次の試合は
+# 11/25 00:31 開始）。REPORT_PERIODS の「11/22夕〜」は、11/24 のレポートの判定の目安（11/22 夕方からの期間も目標以下）に
+# 使うので、まとめたまま残す。分けた4期間は、新しい小節（section_since_last_report）だけで使う
+LAST_REPORT_CUT = "2026-11-24 21:42"
+SPLIT_PERIODS = REPORT_PERIODS[:-1] + [("11/22夕〜11/24夜", REPORT_PERIODS[-1][1], LAST_REPORT_CUT),
+                                       ("11/24夜〜", LAST_REPORT_CUT, None)]
+# 追跡している組み合わせ（チャンプ, ポジション, キュー）。11/24 の後はモルガナ（SUP）の方が多いので、
+# 「最新の期間で一番多い組み合わせ」を自動で選ぶと、この表が消える。そのため固定する
+TRACKED_COMBO = ("シンジド", "TOP", "スイフト")
 # 期間別・キュー別の連戦で、区間と p 値を出すのに要る連戦（セッション）の数。少ないと、その日の調子の違いと区別できない
 MIN_SESSIONS_FOR_TEST = 5
 # 13章の「追跡」: 遠隔の見直しシート（cheatsheet_ranged_26.23.md）で、メイヘムの並べ方を今の決まり（案C）にした時刻（JST）。
@@ -443,9 +452,25 @@ def section_positions(g: pd.DataFrame) -> None:
         md_table(["ポジション", "試合", "勝率 [95%区間]", "CS/分", "デス/10分", "キル関与率", "チャンプ"], rows)
 
 
+# 3章「同じ試合の同ポジション」の指標。ADC と SUP の行は 11/30 に足した（11/24 の後に SUP の試合が増えたため）。
+# SUP は、CS と建物へのダメージの代わりに、キル関与率とワードの数を並べる（"%" は割合で表示）
+LOBBY_POSITIONS = ["TOP", "JUNGLE", "MIDDLE", "BOTTOM", "UTILITY"]
+LOBBY_METRICS = [("CS/分", "cs_per_min", "{:.1f}"), ("デス/10分", "deaths_per_10min", "{:.2f}"),
+                 ("視界スコア/分", "vision_per_min", "{:.2f}"), ("ダメージ/分", "dmg_per_min", "{:.0f}"),
+                 ("コントロールワード購入/試合", "control_wards_bought", "{:.1f}"),
+                 ("建物へのダメージ/試合", "dmg_buildings", "{:.0f}")]
+LOBBY_METRICS_SUP = [("デス/10分", "deaths_per_10min", "{:.2f}"), ("キル関与率", "kp_calc", "%"),
+                     ("視界スコア/分", "vision_per_min", "{:.2f}"), ("ワード設置/試合", "wards_placed", "{:.1f}"),
+                     ("ワード破壊/試合", "wards_killed", "{:.1f}"),
+                     ("コントロールワード購入/試合", "control_wards_bought", "{:.1f}"),
+                     ("ダメージ/分", "dmg_per_min", "{:.0f}")]
+
+
 def lobby_benchmark(parts: pd.DataFrame, g: pd.DataFrame) -> None:
     """同じ試合・同じポジションの他プレイヤーとの比較（同じ実力帯の基準として使う）。"""
     h(3, "同じ試合の同ポジション（自分以外の9人中の該当者）との比較")
+    p("- SUP は、CS と建物へのダメージの代わりに、キル関与率とワードの数を並べる（ADC と SUP の行は 11/30 から）。"
+      "試合終了時の値なので、勝敗の影響を含む。")
     v = valid(g)
     rows = []
     for bucket, groups in SR_BUCKETS:
@@ -453,17 +478,17 @@ def lobby_benchmark(parts: pd.DataFrame, g: pd.DataFrame) -> None:
         if sr.empty:
             continue
         pp = mark_me(parts, sr)
-        for pos in ["TOP", "JUNGLE", "MIDDLE"]:
+        for pos in LOBBY_POSITIONS:
             mine = pp[pp["is_me"] & (pp["position"] == pos)]
             others = pp[(~pp["is_me"]) & (pp["position"] == pos)]
             if mine.empty:
                 continue
-            for label, col, fmt in [("CS/分", "cs_per_min", "{:.1f}"), ("デス/10分", "deaths_per_10min", "{:.2f}"),
-                                    ("視界スコア/分", "vision_per_min", "{:.2f}"), ("ダメージ/分", "dmg_per_min", "{:.0f}"),
-                                    ("コントロールワード購入/試合", "control_wards_bought", "{:.1f}"),
-                                    ("建物へのダメージ/試合", "dmg_buildings", "{:.0f}")]:
-                rows.append([bucket, POS_JA[pos], label, num(mine[col].mean(), fmt), num(others[col].mean(), fmt),
-                             len(mine), len(others)])
+            for label, col, fmt in (LOBBY_METRICS_SUP if pos == "UTILITY" else LOBBY_METRICS):
+                if fmt == "%":
+                    a, b = pct(mine[col].mean()), pct(others[col].mean())
+                else:
+                    a, b = num(mine[col].mean(), fmt), num(others[col].mean(), fmt)
+                rows.append([bucket, POS_JA[pos], label, a, b, len(mine), len(others)])
     md_table(["キュー", "ポジション", "指標", "自分（平均）", "同じ試合の同ポジ（平均）", "自分n", "比較n"], rows)
 
 
@@ -952,6 +977,7 @@ def section_trends(g: pd.DataFrame, parts: pd.DataFrame) -> None:
         md_table(["指標", "傾向（順位相関。＋なら後の試合ほど大きい）", "p値", "n"], rows)
     section_baseline(g, parts)
     section_report_periods(g, parts)
+    section_since_last_report(g, parts)
 
 
 def section_baseline(g: pd.DataFrame, parts: pd.DataFrame) -> None:
@@ -1016,11 +1042,11 @@ def section_baseline(g: pd.DataFrame, parts: pd.DataFrame) -> None:
                   "タンク系以外で心の鋼＋ワーモグ"], rows)
 
 
-def report_period(ts: pd.Series) -> pd.Series:
-    """試合の開始時刻（JST）を、REPORT_PERIODS の期間名にする。"""
+def report_period(ts: pd.Series, periods: list | None = None) -> pd.Series:
+    """試合の開始時刻（JST）を、期間名にする（既定は REPORT_PERIODS）。"""
     t = naive(ts)
     out = pd.Series(None, index=ts.index, dtype=object)
-    for label, lo, hi in REPORT_PERIODS:
+    for label, lo, hi in (periods or REPORT_PERIODS):
         mask = pd.Series(True, index=ts.index)
         if lo is not None:
             mask &= t >= pd.Timestamp(lo)
@@ -1131,6 +1157,171 @@ def section_report_periods(g: pd.DataFrame, parts: pd.DataFrame) -> None:
                      num(x["deaths_before_14"].mean(), "{:.2f}"), num(x["cs_10"].mean()),
                      num(x["control_wards_bought"].mean()), champs or "—"])
     md_table(["期間", "試合", "勝-敗", "14分前デス", "CS@10", "Cワード購入/試合", "チャンプ"], rows)
+
+
+def section_since_last_report(g: pd.DataFrame, parts: pd.DataFrame) -> None:
+    """11章の追加（11/30）: 11/24 のレポートの後（LAST_REPORT_CUT 以降）の内訳。記述が主。
+
+    前の小節（レポートごとの期間別）は、11/24 のレポートの判定の目安に使うので変えない。ここでは「11/22夕〜」を2つに分ける。
+    """
+    labels = [x[0] for x in SPLIT_PERIODS]
+    last, prev = labels[-1], labels[-2]
+    h(3, f"11/24 のレポートの後（{pd.Timestamp(LAST_REPORT_CUT):%m/%d %H:%M}〜）")
+    p(f"- 11/24 のレポートには、11/24 21:41 開始の試合までが入っている。上の「レポートごとの期間別」の「11/22夕〜」を、"
+      f"ここでは「{prev}」と「{last}」に分ける。上の表は、11/24 のレポートの判定の目安（11/22 夕方からの期間も目標以下）に"
+      "使うので、まとめたまま残してある。")
+    p(f"- 最新の期間は短いので、記述として読む。差の区間と p 値は、比べる2つの期間の連戦（セッション）がどちらも"
+      f"{MIN_SESSIONS_FOR_TEST}以上のときだけ出す。補正なしの検定なので、p<0.05 でも「△ まで」とする。")
+    lcu_path = RAW_LCU / "match_history.json"
+    hist = load_json(lcu_path) if lcu_path.exists() else []
+    v5 = g[g["data_source"] == "match-v5"]
+    if hist and len(v5):
+        lcu_last = datetime.fromtimestamp(max(x.get("gameCreation", 0) for x in hist) / 1000)
+        v5_last = naive(v5["start_ts"]).max()
+        gap = ("LCU の記録より後のメイヘムは、ここに入っていない。" if lcu_last < v5_last - pd.Timedelta(minutes=5)
+               else "LCU も、Riot API の最後の試合まで入っている。")
+        p(f"- メイヘムと練習は、クライアント（LCU）からだけ取れる。LCU の記録は {lcu_last:%m/%d %H:%M} 開始の試合まで、"
+          f"Riot API（match-v5）の記録は {v5_last:%m/%d %H:%M} 開始の試合まで。" + gap)
+    v = valid(g).copy()
+    v["period"] = report_period(v["start_ts"], SPLIT_PERIODS)
+
+    rows = []
+    for lab in labels:
+        x = v[v["period"] == lab]
+        cells = []
+        for grp in MAIN_GROUPS:
+            y = x[x["queue_group"] == grp]
+            k = int(y["win"].sum())
+            cells.append(f"{len(y)}（{k}-{len(y) - k}）" if len(y) else "—")
+        span = f"{x['start_ts'].min():%m/%d}〜{x['start_ts'].max():%m/%d}" if len(x) else "—"
+        rows.append([lab, span, *cells])
+    md_table(["期間", "試合の日付", *MAIN_GROUPS], rows)
+    p("括弧は勝-敗。リメイク・Bot・練習を除く。")
+
+    sr = v[v["queue_group"].isin(SR_GROUPS)]
+    pos_cols = ["TOP", "JG", "MID", "ADC", "SUP"]
+    h(4, "SR のポジション × 期間")
+    p("セルは「試合（勝-敗）」。リメイクを除く。ポジションは match-v5 の teamPosition。")
+    rows = []
+    for bucket, groups in SR_BUCKETS:
+        b = sr[sr["queue_group"].isin(groups)]
+        for lab in labels:
+            x = b[b["period"] == lab]
+            cells = []
+            for pos in pos_cols:
+                y = x[x["pos_ja"] == pos]
+                k = int(y["win"].sum())
+                cells.append(f"{len(y)}（{k}-{len(y) - k}）" if len(y) else "—")
+            rows.append([bucket, lab, len(x), *cells])
+    md_table(["キュー", "期間", "試合", *pos_cols], rows)
+
+    def metrics(x: pd.DataFrame) -> list[str]:
+        return [num(x["deaths_before_14"].mean(), "{:.2f}"), num(x["deaths_per_10min"].mean(), "{:.2f}"),
+                pct(x["kp_calc"].mean()), num(x["vision_per_min"].mean(), "{:.2f}"), num(x["control_wards_bought"].mean())]
+
+    mh = ["14分前デス", "デス/10分", "キル関与率", "視界スコア/分", "Cワード購入/試合"]
+    lat = sr[sr["period"] == last]
+    if lat.empty:
+        p(f"{last}の SR の試合はまだない。")
+    else:
+        h(4, f"{last}に SR で使ったチャンプ")
+        rows = []
+        for (c, pos, grp), x in sorted(lat.groupby(["champion", "pos_ja", "queue_group"]), key=lambda kv: -len(kv[1])):
+            k = int(x["win"].sum())
+            rows.append([c, pos, grp, len(x), f"{k}-{len(x) - k}", *metrics(x)])
+        md_table(["チャンプ", "ポジション", "キュー", "試合", "勝-敗", *mh], rows)
+        h(4, f"{last}の SR：ポジション別")
+        p("「同じ試合の同ポジション」との比べは3章（全期間）。")
+        rows = []
+        for bucket, groups in SR_BUCKETS:
+            b = lat[lat["queue_group"].isin(groups)]
+            for pos, x in sorted(b.groupby("pos_ja"), key=lambda kv: -len(kv[1])):
+                k = int(x["win"].sum())
+                champs = ", ".join(f"{c}({n})" for c, n in x["champion"].value_counts().items())
+                rows.append([bucket, pos, f"{len(x)}（{x['session_id'].nunique()}）", wr_cell(k, len(x)), *metrics(x), champs])
+        md_table(["キュー", "ポジション", "試合（連戦）", "勝率 [95%区間]", *mh, "チャンプ"], rows)
+
+    def combo_table(champ: str, pos: str, grp: str) -> None:
+        same = sr[(sr["champion"] == champ) & (sr["pos_ja"] == pos) & (sr["queue_group"] == grp)]
+        by = {lab: same[same["period"] == lab] for lab in labels}
+        ses = {lab: by[lab]["session_id"].nunique() for lab in labels}
+        a, b = by[last], by[prev]
+        ok = ses[last] >= MIN_SESSIONS_FOR_TEST and ses[prev] >= MIN_SESSIONS_FOR_TEST
+        gate = f"—（連戦が {ses[prev]} と {ses[last]}。{MIN_SESSIONS_FOR_TEST}以上で出す）"
+        rows = [["試合（連戦）", *[f"{len(by[lab])}（{ses[lab]}）" for lab in labels], "", "", ""]]
+        for label, col, fmt in TREND_METRICS + [("Cワード購入(15分前)", "control_wards_before_15", "{:.2f}")]:
+            if col == "win":
+                vals = [wr_cell(int(by[lab]["win"].sum()), len(by[lab])) for lab in labels]
+            else:
+                vals = [num(by[lab][col].mean(), fmt) for lab in labels]
+            d, q = perm_test(a[col], b[col])
+            diff = num(d * 100, "{:+.0f}pt") if col == "win" else num(d, signed(fmt))
+            if not ok:
+                rows.append([label, *vals, diff, gate, "—"])
+                continue
+            clo, chi = cluster_boot_ci_diff(a[col], a["session_id"], b[col], b["session_id"])
+            ci = (f"[{num(clo * 100, '{:+.0f}')}, {num(chi * 100, '{:+.0f}')}]pt" if col == "win"
+                  else f"[{num(clo, signed(fmt))}, {num(chi, signed(fmt))}]")
+            rows.append([label, *vals, diff, ci, pfmt(q)])
+        md_table(["指標", *labels, f"差（{last} − {prev}）", "95%区間（連戦単位）", "p値（置換検定・試合単位）"], rows)
+
+    champ, pos, grp = TRACKED_COMBO
+    h(4, f"{grp}の{champ}（{pos}）：11/24 夜で分けた期間（追跡中の組み合わせ）")
+    combo_table(champ, pos, grp)
+    if not lat.empty:
+        (c0, pos0, grp0), x0 = sorted(lat.groupby(["champion", "pos_ja", "queue_group"]), key=lambda kv: -len(kv[1]))[0]
+        if (c0, pos0, grp0) != TRACKED_COMBO:
+            earlier = sr[(sr["champion"] == c0) & (sr["pos_ja"] == pos0) & (sr["queue_group"] == grp0) & (sr["period"] != last)]
+            if len(earlier):
+                h(4, f"{grp0}の{c0}（{pos0}）：11/24 夜で分けた期間（{last}で一番多い組み合わせ）")
+                combo_table(c0, pos0, grp0)
+            else:
+                p(f"- {last}で一番多い組み合わせは、{grp0}の{c0}（{pos0}。{len(x0)}試合）。{last}より前の試合が無いので、"
+                  "期間の比べは出さない（上のチャンプの表を参照）。")
+
+    m = v[v["queue_group"] == "メイヘム"].copy()
+    if not (m["period"] == last).any():
+        p(f"- {last}のメイヘム: 0試合。")
+    else:
+        m["peer_diff"] = m["match_id"].map(mayhem_peer_diff(m, parts))
+        ids = m["item_ids_final"].fillna("").astype(str).str.split()
+        m["hs_wm"] = ids.apply(lambda xs: str(HEARTSTEEL) in xs and str(WARMOG) in xs)
+        m["holy"] = m["augments"].fillna("").astype(str).str.contains("聖体")
+        h(4, "メイヘム：11/24 夜で分けた期間")
+        p("列の意味は、上の「メイヘム：期間別」と同じ。")
+        rows = []
+        for lab in [prev, last]:
+            x = m[m["period"] == lab]
+            if x.empty:
+                rows.append([lab, 0, "—", "—", "—", 0, "—", "—", "—"])
+                continue
+            d = x["peer_diff"].dropna()
+            t = x[x["is_tank"]]
+            nt = x[x["cls"] != "Tank"]
+            rows.append([lab, len(x), wr_cell(int(x["win"].sum()), len(x)), pct(x["dmg_share"].mean()),
+                         num(d.mean() * 100, "{:+.1f}pt") + ("（参考）" if 0 < len(d) < 10 else ""), len(d),
+                         f"{pct(t['dmg_share'].mean())}（{len(t)}試合）",
+                         f"{int(x['holy'].sum())}/{len(x)}", f"{int(nt['hs_wm'].sum())}/{len(nt)}"])
+        md_table(["期間", "試合", "勝率 [95%区間]", "ダメージ比率", "同じ試合の同クラスとの差（平均）", "同クラスがいた試合",
+                  "タンク系の試合のダメージ比率", "聖体を選んだ試合", "主クラスがタンク以外で心の鋼＋ワーモグ"], rows)
+
+    dr = v[v["queue_group"].isin(["ドラフト", "ランク"]) & (v["pos_ja"] == "TOP")]
+    n_since = int(dr["period"].isin([prev, last]).sum())
+    if not (dr["period"] == last).any():
+        p(f"- {last}のドラフト＋ランクの TOP: 0試合。11/22 夕方からは{n_since}試合"
+          "（11/22 のレポートの「次の10試合で14分前のデスを確かめる」の進み具合）。")
+    else:
+        h(4, "ドラフト＋ランク（TOP）：11/24 夜で分けた期間")
+        p(f"11/22 夕方からは{n_since}試合（11/22 のレポートの「次の10試合で14分前のデスを確かめる」の進み具合）。")
+        rows = []
+        for lab in [prev, last]:
+            x = dr[dr["period"] == lab]
+            k = int(x["win"].sum())
+            champs = ", ".join(f"{c}({n})" for c, n in x["champion"].value_counts().items())
+            rows.append([lab, f"{len(x)}" + ("（参考）" if 0 < len(x) < 10 else ""), f"{k}-{len(x) - k}" if len(x) else "—",
+                         num(x["deaths_before_14"].mean(), "{:.2f}"), num(x["cs_10"].mean()),
+                         num(x["control_wards_bought"].mean()), champs or "—"])
+        md_table(["期間", "試合", "勝-敗", "14分前デス", "CS@10", "Cワード購入/試合", "チャンプ"], rows)
 
 
 def section_reliability(g: pd.DataFrame, parts: pd.DataFrame) -> None:
