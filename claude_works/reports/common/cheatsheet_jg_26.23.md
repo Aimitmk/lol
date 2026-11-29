@@ -61,6 +61,8 @@
   - シン・ジャオ: [ランク/ドラフト用](../ranked_draft/cheatsheet_xinzhao_ranked_draft_26.23.md)・[スイフト用](../swift/cheatsheet_xinzhao_swift_26.23.md)・[メイヘム用](../mayhem/cheatsheet_xinzhao_mayhem_26.23.md)
 - 11/22 追記: プールの外ですが、シャコ（JG）のシートを作りました → [ランク/ドラフト用](../ranked_draft/cheatsheet_shaco_ranked_draft_26.23.md)・[スイフト用](../swift/cheatsheet_shaco_swift_26.23.md)・[メイヘム用](../mayhem/cheatsheet_shaco_mayhem_26.23.md)。AP 型（あなたのアイテムセット「APシャコ」と同じ型）で書いています。難易度は 9、Iron の BAN 率は約3割です。プールは変えていません。
 - **11/23 追記**: 1番手（マスター・イー）を、遠隔を含めて見直しました → [遠隔シート](cheatsheet_ranged_26.23.md) 4-2。あなたの回答で、**今のまま**に決めました。マスター・イーを約20試合続け、勝率ではなく CS とデスで判断します（スイフトの9試合 1勝8敗は参考）。11/24 の取り直しで、スイフトは11試合 2勝9敗です。
+- **11/25 追記**: 遠隔の見直しのやり直し（[遠隔シート](cheatsheet_ranged_26.23.md) 4-2）で、**イーを約20試合続けた後に、シン・ジャオを試す**ことにしました（あなたの回答）。シン・ジャオは、広げたふるいの1位（Iron で平均より上、メイヘム #7 S+、W は射程1000の突き）です。
+- **11/28 追記**: プールの外ですが、イブリン（JG）のシートを作りました → [ランク/ドラフト用](../ranked_draft/cheatsheet_evelynn_ranked_draft_26.23.md)・[スイフト用](../swift/cheatsheet_evelynn_swift_26.23.md)・[メイヘム用](../mayhem/cheatsheet_evelynn_mayhem_26.23.md)。イブリンは 11/27 に購入しました（所持）。難易度は 10（DD の最大）で、2章のふるい3（難易度8を外した）には通りません。lolalytics では Iron で平均より下（−1.9）、エメラルド以上で平均より上（+0.6）、メイヘムは C・#170 です（[メタメモ（イブリン）](../meta_notes/meta_notes_evelynn_26.23.md)の第26波）。プールは変えていません。
 
 ### JG と ADC、どちらにするか（両方選べるとき）
 | | JG | ADC |

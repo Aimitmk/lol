@@ -1117,9 +1117,209 @@
    "preferredItemSlots": [],
    "sortrank": 0,
    "startedFrom": "blank",
-   "title": "新しいアイテムセット",
+   "title": "ツイステッド・フェイト",
    "type": "custom",
    "uid": "7b15bc50-e55c-11f1-b39d-29547bc93aa1"
+  },
+  {
+   "associatedChampions": [
+    90
+   ],
+   "associatedMaps": [
+    11,
+    12
+   ],
+   "blocks": [
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "1056"
+      },
+      {
+       "count": 1,
+       "id": "2003"
+      },
+      {
+       "count": 1,
+       "id": "2003"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    },
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "2503"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    },
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "3020"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    },
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "6653"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    },
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "3116"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    },
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "3157"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    },
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "4645"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    },
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "3089"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    },
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "3165"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    }
+   ],
+   "map": "any",
+   "mode": "any",
+   "preferredItemSlots": [],
+   "sortrank": 0,
+   "startedFrom": "blank",
+   "title": "マルザハール",
+   "type": "custom",
+   "uid": "e60bb790-e902-11f1-9432-030854a45605"
+  },
+  {
+   "associatedChampions": [
+    25
+   ],
+   "associatedMaps": [
+    11,
+    12
+   ],
+   "blocks": [
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "6653"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    },
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "3157"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    },
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "3116"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    },
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "3165"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    },
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "3089"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    }
+   ],
+   "map": "any",
+   "mode": "any",
+   "preferredItemSlots": [],
+   "sortrank": 0,
+   "startedFrom": "blank",
+   "title": "新しいアイテムセット",
+   "type": "custom",
+   "uid": "a8697f50-ea77-11f1-a685-cbc02ed5b451"
   }
  ],
  "timestamp": 0

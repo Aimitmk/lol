@@ -684,6 +684,42 @@
  },
  {
   "active": false,
+  "alias": "Evelynn",
+  "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/28.ogg",
+  "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Evelynn/Skins/Base/evelynnLoadScreen.jpg",
+  "baseSplashPath": "/lol-game-data/assets/ASSETS/Characters/Evelynn/Skins/Base/Images/evelynn_splash_centered_0.jpg",
+  "botEnabled": false,
+  "chooseVoPath": "/lol-game-data/assets/v1/champion-choose-vo/28.ogg",
+  "disabledQueues": [],
+  "freeToPlay": false,
+  "id": 28,
+  "isVisibleInClient": true,
+  "name": "イブリン",
+  "ownership": {
+   "loyaltyReward": false,
+   "owned": true,
+   "rental": {
+    "endDate": 0,
+    "purchaseDate": 1795788137000,
+    "rented": false,
+    "winCountRemaining": 0
+   },
+   "xboxGPReward": false
+  },
+  "purchased": 1795788137000,
+  "rankedPlayEnabled": false,
+  "relatedPrimeContentId": "",
+  "relatedPrimeItemId": 0,
+  "roles": [
+   "assassin",
+   "mage"
+  ],
+  "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/28.png",
+  "stingerSfxPath": "/lol-game-data/assets/v1/champion-sfx-audios/28.ogg",
+  "title": "苦悶の抱擁"
+ },
+ {
+  "active": false,
   "alias": "Karthus",
   "banVoPath": "/lol-game-data/assets/v1/champion-ban-vo/30.ogg",
   "baseLoadScreenPath": "/lol-game-data/assets/ASSETS/Characters/Karthus/Skins/Base/KarthusLoadScreen.jpg",

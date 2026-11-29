@@ -1016,16 +1016,16 @@
   "name": "イブリン",
   "ownership": {
    "loyaltyReward": false,
-   "owned": false,
+   "owned": true,
    "rental": {
     "endDate": 0,
-    "purchaseDate": 0,
+    "purchaseDate": 1795788137000,
     "rented": false,
     "winCountRemaining": 0
    },
    "xboxGPReward": false
   },
-  "purchased": 0,
+  "purchased": 1795788137000,
   "rankedPlayEnabled": false,
   "relatedPrimeContentId": "",
   "relatedPrimeItemId": 0,

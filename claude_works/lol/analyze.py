@@ -166,9 +166,33 @@ N_BOOT = 5000
 Z_A, Z_B = 1.959964, 0.841621  # 両側5%、検出力80%
 # 前回レポート（20261120_lol_report.md。データは 11/19 まで）。この日以降の試合を「後」として比べる
 REPORT_BASELINE = "2026-11-20"
-# 13章の「追跡」: 遠隔の見直しシート（cheatsheet_ranged_26.23.md）を書き終えた時刻（JST）。これより後のメイヘムだけを数える
-RANGE_BASELINE = "2026-11-24 03:38"
-KINDS = ["遠隔・スキル型", "近接", "遠隔・通常攻撃型"]
+# 11章の「レポートごとの期間別」: 本文レポートのデータの区切り（JST の壁時計。下限以上・上限未満）。
+# 11/20 のレポートはデータが 11/19 まで。11/22 のレポートは 11/22 17:03 開始の試合（スイフト111試合目）まで。
+# 11/24 のレポートは 11/24 21:41 開始の試合まで（この3期間で書いた）。
+# 期間を足すと、最新の期間に試合がたまるまで、チャンプ別の表が出ない。次のレポートで要るときに足す。
+# 小節の見出しと説明の文（11/20・11/22）は section_report_periods の中に書いてあるので、足すときは一緒に直す
+REPORT_PERIODS = [("〜11/19", None, "2026-11-20"),
+                  ("11/20〜11/22夕", "2026-11-20", "2026-11-22 17:04"),
+                  ("11/22夕〜", "2026-11-22 17:04", None)]
+# 期間別・キュー別の連戦で、区間と p 値を出すのに要る連戦（セッション）の数。少ないと、その日の調子の違いと区別できない
+MIN_SESSIONS_FOR_TEST = 5
+# 13章の「追跡」: 遠隔の見直しシート（cheatsheet_ranged_26.23.md）で、メイヘムの並べ方を今の決まり（案C）にした時刻（JST）。
+# これより後のメイヘムだけを数える。11/23 版の起点は 2026-11-24 03:38 だった（近接を2つに分けて並べ方が変わったので、やり直した）
+RANGE_BASELINE = "2026-11-25 19:40"
+# 13章のダメージの届け方（4つ）。表の行はこの順。近接どうしの比べでは、最後の「近接・遠隔スキルなし」を基準にする
+KINDS = ["遠隔・スキル型", "遠隔・通常攻撃型", "近接・遠隔スキル持ち", "近接・遠隔スキルなし"]
+MELEE_BASE = "近接・遠隔スキルなし"
+# 近接・遠隔スキル持ち（DD の id）。決め方は meta_notes_ranged_26.23.md の第23波「判定の基準」:
+# 近接で、Q・W・E のどれかが、敵にダメージ・射程600以上・クールダウン10秒以下（どちらも最大ランク）・本人が相手のほうへ
+# 移動しない。DD 16.23.1 のチャンプ別 JSON で判定し、通った技を目で確かめて直した（直した点はメタメモの判定表）。
+# 新しいチャンプやパッチでの変更は入らないので、DD の版を上げたら見直す（入っていない近接は「近接・遠隔スキルなし」）
+MELEE_RANGED_SKILL = frozenset({
+    "Ambessa", "Belveth", "Braum", "Camille", "Chogath", "Diana", "DrMundo", "Ekko", "Evelynn", "Galio", "Gangplank",
+    "Gnar", "Gragas", "Illaoi", "Irelia", "JarvanIV", "Kassadin", "Katarina", "Kayle", "Kayn", "Khazix", "Kled", "Locke",
+    "Malphite", "Mordekaiser", "Naafiri", "Nilah", "Nocturne", "Nunu", "Olaf", "Ornn", "Rell", "Rengar", "Rumble",
+    "Sejuani", "Shaco", "Shyvana", "Sion", "Skarner", "Sylas", "TahmKench", "Talon", "Viego", "XinZhao", "Yorick",
+    "Zac", "Zed",
+})
 
 
 def _arr(x) -> np.ndarray:
@@ -617,6 +641,73 @@ def section_sessions(g: pd.DataFrame) -> None:
         if len(x):
             rows.append([lab, len(x), wr_cell(int(x["win"].sum()), len(x))])
     md_table(["時間帯(JST)", "試合", "勝率 [95%区間]"], rows)
+    section_sessions_by_queue(v, g)
+
+
+SESSION_QUEUE_BUCKETS = [("スイフト", ["スイフト"]), ("ドラフト＋ランク", ["ドラフト", "ランク"]), ("メイヘム", ["メイヘム"])]
+
+
+def section_sessions_by_queue(v: pd.DataFrame, g: pd.DataFrame) -> None:
+    """7章の追加: 連戦の影響を、キューを分けて見る（上の表は、4戦目以降の多くがメイヘムで、キューが混ざっている）。
+
+    v は7章の対象（LCU の保持範囲・主な4キュー・リメイク除外）。g は全試合（連戦の開始時刻を、Bot・練習も含めて取る）。
+    検定は1キューに1つだけ、前もって決めたもの（1〜3戦目 と 4戦目以降）。両方を含む連戦ごとに差を出し、
+    連戦を単位に符号反転検定する（同じ連戦の試合は似た結果になりやすいため、試合単位では甘くなる）。
+    """
+    h(3, "キュー別の連戦")
+    p("- 上の表はキューが混ざっている（4戦目以降の多くがメイヘムで、メイヘムはもともと勝率が低い）。キューごとに分けた。")
+    p("- 何戦目か: 上の表と同じく、キューをまたいで数える（Bot・練習は数えない）。"
+      "連戦の開始からの時間: その連戦の最初の試合（Bot・練習を含む）の開始から、その試合の開始まで。")
+    p(f"- 検定は、1キューにつき前もって決めた1つだけ（「1〜3戦目」と「4戦目以降」）。両方を含む連戦ごとに"
+      "「4戦目以降の勝率 − 1〜3戦目の勝率」を出し、その平均を、連戦を単位にした符号反転検定で調べた。"
+      f"補正なしの検定なので、p<0.05 でも「△ まで」とする。両方を含む連戦が{MIN_SESSIONS_FOR_TEST}未満のキューは判定しない。")
+    if v.empty:
+        p("データなし")
+        return
+    sess_start = naive(g.groupby("session_id")["start_ts"].min())
+    hrs = (naive(v["start_ts"]) - v["session_id"].map(sess_start)).dt.total_seconds() / 3600
+    idx = v["game_in_session"]
+    conds = [("1〜3戦目", idx <= 3), ("4〜6戦目", (idx >= 4) & (idx <= 6)), ("7戦目以降", idx >= 7),
+             ("開始から2時間未満", hrs < 2), ("開始から2〜4時間", (hrs >= 2) & (hrs < 4)), ("開始から4時間以上", hrs >= 4)]
+    rows = []
+    for name, groups in SESSION_QUEUE_BUCKETS:
+        in_q = v["queue_group"].isin(groups)
+        if not in_q.any():
+            continue
+        for lab, mask in conds:
+            x = v[in_q & mask]
+            rows.append([name, lab, len(x), wr_cell(int(x["win"].sum()), len(x)), x["session_id"].nunique()])
+    md_table(["キュー", "条件", "試合", "勝率 [95%区間]", "連戦の数"], rows)
+
+    rows = []
+    for name, groups in SESSION_QUEUE_BUCKETS:
+        x = v[v["queue_group"].isin(groups)]
+        if x.empty:
+            continue
+        early, late = x[x["game_in_session"] <= 3], x[x["game_in_session"] >= 4]
+        both = sorted(set(early["session_id"]) & set(late["session_id"]))
+        if not both:
+            rows.append([name, 0, "—", "—", "—", "—", "—", "— 連戦が少なく判定できない（参考）"])
+            continue
+        e, l = early[early["session_id"].isin(both)], late[late["session_id"].isin(both)]
+        d = (l.groupby("session_id")["win"].mean() - e.groupby("session_id")["win"].mean()).astype(float)
+        q = sign_flip_test(d)
+        size = x[x["session_id"].isin(both)].groupby("session_id").size()
+        big = size.idxmax()
+        d_ex = d.drop(big)
+        big_day = x.loc[x["session_id"] == big, "start_ts"].min()
+        ex_cell = (f"{num(d_ex.mean() * 100, '{:+.0f}pt')}（{big_day:%m/%d} の {int(size[big])}試合を除く）"
+                   if len(d_ex) else "—")
+        if len(both) < MIN_SESSIONS_FOR_TEST:
+            judge = "— 連戦が少なく判定できない（参考）"
+        elif not isnan(q) and q < 0.10:
+            judge = "△ 向きはあるが確かではない"
+        else:
+            judge = "❌ 偶然の範囲"
+        rows.append([name, len(both), wr_cell(int(e["win"].sum()), len(e)), wr_cell(int(l["win"].sum()), len(l)),
+                     num(d.mean() * 100, "{:+.0f}pt"), pfmt(q), ex_cell, judge])
+    md_table(["キュー", "両方を含む連戦", "1〜3戦目の勝率（その連戦の試合）", "4戦目以降の勝率（同）",
+              "連戦ごとの差の平均（後 − 前）", "p値（符号反転・連戦単位）", "一番大きい連戦を除いた差", "判定"], rows)
 
 
 def section_duration(g: pd.DataFrame) -> None:
@@ -860,6 +951,7 @@ def section_trends(g: pd.DataFrame, parts: pd.DataFrame) -> None:
             rows.append([label, num(r, "{:+.2f}"), pfmt(q), n])
         md_table(["指標", "傾向（順位相関。＋なら後の試合ほど大きい）", "p値", "n"], rows)
     section_baseline(g, parts)
+    section_report_periods(g, parts)
 
 
 def section_baseline(g: pd.DataFrame, parts: pd.DataFrame) -> None:
@@ -922,6 +1014,123 @@ def section_baseline(g: pd.DataFrame, parts: pd.DataFrame) -> None:
         h(4, "メイヘム")
         md_table(["", "試合", "勝率 [95%区間]", "ダメージ比率", "同じ試合の同クラスとの差", "聖体を選んだ試合",
                   "タンク系以外で心の鋼＋ワーモグ"], rows)
+
+
+def report_period(ts: pd.Series) -> pd.Series:
+    """試合の開始時刻（JST）を、REPORT_PERIODS の期間名にする。"""
+    t = naive(ts)
+    out = pd.Series(None, index=ts.index, dtype=object)
+    for label, lo, hi in REPORT_PERIODS:
+        mask = pd.Series(True, index=ts.index)
+        if lo is not None:
+            mask &= t >= pd.Timestamp(lo)
+        if hi is not None:
+            mask &= t < pd.Timestamp(hi)
+        out[mask] = label
+    return out
+
+
+def section_report_periods(g: pd.DataFrame, parts: pd.DataFrame) -> None:
+    """11章の追加: 前の小節（11/20 の前と後）の「後」を、本文レポートの区切りで分けた内訳。記述が主。"""
+    labels = [x[0] for x in REPORT_PERIODS]
+    last, prev = labels[-1], labels[-2]
+    h(3, "レポートごとの期間別（11/20・11/22 のレポートで区切る）")
+    p("- 上の「前と後」の「後」を、11/22 のレポートで2つに分けた内訳。11/22 のレポートには、11/22 17:03 開始の試合までが入っている。"
+      f"期間は「{labels[0]}」（11/20 のレポートの範囲）、「{labels[1]}」（11/22 のレポートで足した範囲）、「{labels[2]}」（その後）。")
+    p(f"- 最新の期間は短いので、記述として読む。差の区間と p 値は、比べる2つの期間の連戦（セッション）がどちらも"
+      f"{MIN_SESSIONS_FOR_TEST}以上のときだけ出す（連戦が少ないと、その日の調子の違いと区別できないため）。"
+      "補正なしの検定なので、p<0.05 でも「△ まで」とする。")
+    v = valid(g).copy()
+    v["period"] = report_period(v["start_ts"])
+
+    rows = []
+    for lab in labels:
+        x = v[v["period"] == lab]
+        cells = []
+        for grp in MAIN_GROUPS:
+            y = x[x["queue_group"] == grp]
+            k = int(y["win"].sum())
+            cells.append(f"{len(y)}（{k}-{len(y) - k}）" if len(y) else "—")
+        span = f"{x['start_ts'].min():%m/%d}〜{x['start_ts'].max():%m/%d}" if len(x) else "—"
+        rows.append([lab, span, *cells])
+    md_table(["期間", "試合の日付", *MAIN_GROUPS], rows)
+    p("括弧は勝-敗。リメイク・Bot・練習を除く。メイヘムは 10/31 から（クライアントの保持範囲）。")
+
+    sr = v[v["queue_group"].isin(SR_GROUPS)]
+    lat = sr[sr["period"] == last]
+    if lat.empty:
+        p(f"{last}の SR の試合はまだない。")
+    else:
+        combos = sorted(lat.groupby(["champion", "pos_ja", "queue_group"]), key=lambda kv: -len(kv[1]))
+        rows = [[c, pos, grp, len(x), f"{int(x['win'].sum())}-{len(x) - int(x['win'].sum())}"] for (c, pos, grp), x in combos]
+        md_table([f"{last}に SR で使ったチャンプ", "ポジション", "キュー", "試合", "勝-敗"], rows)
+        # 最新の期間で一番多い「チャンプ × ポジション × キュー」を、期間ごとに並べる（チャンプや経済の違いを混ぜない）
+        champ, pos, grp = combos[0][0]
+        same = sr[(sr["champion"] == champ) & (sr["pos_ja"] == pos) & (sr["queue_group"] == grp)]
+        by = {lab: same[same["period"] == lab] for lab in labels}
+        ses = {lab: by[lab]["session_id"].nunique() for lab in labels}
+        a, b = by[last], by[prev]
+        ok = ses[last] >= MIN_SESSIONS_FOR_TEST and ses[prev] >= MIN_SESSIONS_FOR_TEST
+        gate = f"—（連戦が {ses[prev]} と {ses[last]}。{MIN_SESSIONS_FOR_TEST}以上で出す）"
+        h(4, f"{grp}の{champ}（{pos}）：期間別")
+        rows = [["試合（連戦）", *[f"{len(by[lab])}（{ses[lab]}）" for lab in labels], "", "", ""]]
+        for label, col, fmt in TREND_METRICS + [("Cワード購入(15分前)", "control_wards_before_15", "{:.2f}")]:
+            if col == "win":
+                vals = [wr_cell(int(by[lab]["win"].sum()), len(by[lab])) for lab in labels]
+            else:
+                vals = [num(by[lab][col].mean(), fmt) for lab in labels]
+            d, q = perm_test(a[col], b[col])
+            diff = num(d * 100, "{:+.0f}pt") if col == "win" else num(d, signed(fmt))
+            if not ok:
+                rows.append([label, *vals, diff, gate, "—"])
+                continue
+            clo, chi = cluster_boot_ci_diff(a[col], a["session_id"], b[col], b["session_id"])
+            if col == "win":
+                ci = f"[{num(clo * 100, '{:+.0f}')}, {num(chi * 100, '{:+.0f}')}]pt"
+            else:
+                ci = f"[{num(clo, signed(fmt))}, {num(chi, signed(fmt))}]"
+            rows.append([label, *vals, diff, ci, pfmt(q)])
+        md_table(["指標", *labels, f"差（{last} − {prev}）", "95%区間（連戦単位）", "p値（置換検定・試合単位）"], rows)
+
+    m = v[v["queue_group"] == "メイヘム"].copy()
+    if len(m):
+        m["peer_diff"] = m["match_id"].map(mayhem_peer_diff(m, parts))
+        ids = m["item_ids_final"].fillna("").astype(str).str.split()
+        m["hs_wm"] = ids.apply(lambda xs: str(HEARTSTEEL) in xs and str(WARMOG) in xs)
+        m["holy"] = m["augments"].fillna("").astype(str).str.contains("聖体")
+        h(4, "メイヘム：期間別")
+        p("- 「タンク系」は Tank タグを含むチャンプ（9章と同じ。11/20 のレポートの目標は、ダメージ比率 9% → 15%以上）。")
+        p("- 「主クラスがタンク以外で心の鋼＋ワーモグ」は、11/20 のレポート 7-2 のルール（両方を積んでよいのは、主クラスがタンクのときだけ）"
+          "に合わせた数え方。上の「前と後」の「タンク系以外で心の鋼＋ワーモグ」は Tank タグで分けているので、"
+          "ガレン・セト・ナサスのような Tank タグ付きのファイターが入らない。")
+        rows = []
+        for lab in labels:
+            x = m[m["period"] == lab]
+            if x.empty:
+                rows.append([lab, 0, "—", "—", "—", 0, "—", "—", "—"])
+                continue
+            d = x["peer_diff"].dropna()
+            t = x[x["is_tank"]]
+            nt = x[x["cls"] != "Tank"]
+            rows.append([lab, len(x), wr_cell(int(x["win"].sum()), len(x)), pct(x["dmg_share"].mean()),
+                         num(d.mean() * 100, "{:+.1f}pt") + ("（参考）" if 0 < len(d) < 10 else ""), len(d),
+                         f"{pct(t['dmg_share'].mean())}（{len(t)}試合）",
+                         f"{int(x['holy'].sum())}/{len(x)}", f"{int(nt['hs_wm'].sum())}/{len(nt)}"])
+        md_table(["期間", "試合", "勝率 [95%区間]", "ダメージ比率", "同じ試合の同クラスとの差（平均）", "同クラスがいた試合",
+                  "タンク系の試合のダメージ比率", "聖体を選んだ試合", "主クラスがタンク以外で心の鋼＋ワーモグ"], rows)
+
+    dr = v[v["queue_group"].isin(["ドラフト", "ランク"]) & (v["pos_ja"] == "TOP")]
+    h(4, "ドラフト＋ランク（TOP）：期間別")
+    p("11/22 のレポートの方針「スイフトで身についた『序盤に死なない』と『コントロールワード』を持ち込み、次の10試合で14分前のデスを確かめる」の進み具合。")
+    rows = []
+    for lab in labels:
+        x = dr[dr["period"] == lab]
+        k = int(x["win"].sum())
+        champs = ", ".join(f"{c}({n})" for c, n in x["champion"].value_counts().items())
+        rows.append([lab, f"{len(x)}" + ("（参考）" if 0 < len(x) < 10 else ""), f"{k}-{len(x) - k}" if len(x) else "—",
+                     num(x["deaths_before_14"].mean(), "{:.2f}"), num(x["cs_10"].mean()),
+                     num(x["control_wards_bought"].mean()), champs or "—"])
+    md_table(["期間", "試合", "勝-敗", "14分前デス", "CS@10", "Cワード購入/試合", "チャンプ"], rows)
 
 
 def section_reliability(g: pd.DataFrame, parts: pd.DataFrame) -> None:
@@ -1052,9 +1261,10 @@ def section_reliability(g: pd.DataFrame, parts: pd.DataFrame) -> None:
 
 # ---------------- 13章: ダメージの届け方 ----------------
 def delivery_map() -> dict[int, str]:
-    """チャンプごとの「ダメージの届け方」。Data Dragon の値だけで機械的に決める（名前で決める例外は入れない）。
+    """チャンプごとの「ダメージの届け方」。Data Dragon の値（と MELEE_RANGED_SKILL）だけで機械的に決める（名前で決める例外は入れない）。
 
-    近接: 通常攻撃の射程が300未満（build_dataset の is_ranged と同じ線）
+    近接: 通常攻撃の射程が300未満（build_dataset の is_ranged と同じ線）。MELEE_RANGED_SKILL に入っていれば
+      「近接・遠隔スキル持ち」、それ以外は「近接・遠隔スキルなし」
     遠隔・スキル型: 遠隔で info.magic ≥ info.attack（同点はスキル型。TF は 6/6）
     遠隔・通常攻撃型: 遠隔で info.attack > info.magic
     info が両方0の体（セラフィーンなど）は、最初のタグが Marksman なら通常攻撃型、それ以外はスキル型
@@ -1065,7 +1275,7 @@ def delivery_map() -> dict[int, str]:
         atk, mag = info.get("attack", 0), info.get("magic", 0)
         tags = c.get("tags") or []
         if (c.get("stats") or {}).get("attackrange", 0) < 300:
-            kind = "近接"
+            kind = "近接・遠隔スキル持ち" if c["id"] in MELEE_RANGED_SKILL else MELEE_BASE
         elif atk == 0 and mag == 0:
             kind = "遠隔・通常攻撃型" if tags[:1] == ["Marksman"] else "遠隔・スキル型"
         else:
@@ -1089,8 +1299,16 @@ def mayhem_peer_diff_kind(m: pd.DataFrame, parts: pd.DataFrame, dmap: dict[int, 
     return pd.Series(out, dtype=float)
 
 
+def check_kinds(m: pd.DataFrame) -> None:
+    """届け方の列に、KINDS に無い値（例外の名前の書き違いなど）が無いことを確かめる。黙って表から落とさないため。"""
+    bad = sorted(set(m["kind"].dropna()) - set(KINDS))
+    if bad or m["kind"].isna().any():
+        raise ValueError(f"13章: KINDS に無い届け方 {bad}、または届け方が空の試合 {int(m['kind'].isna().sum())}")
+
+
 def range_rows(m: pd.DataFrame) -> list[list]:
     """13-1・13-4 の表の行（届け方ごとに、全試合と「心の鋼・聖体の試合を除く」の2行）。"""
+    check_kinds(m)
     rows = []
     for kind in KINDS:
         for label, x in [(kind, m[m["kind"] == kind]),
@@ -1115,29 +1333,44 @@ RANGE_HEADERS = ["届け方", "試合", "勝率 [95%区間]", "ダメージ比�
 
 
 def range_tests(m: pd.DataFrame) -> list[list]:
-    """届け方どうしの「同じ試合の同クラスとの差」の比較（置換検定・試合単位）。"""
+    """届け方どうしの「同じ試合の同クラスとの差」の比較（置換検定・試合単位）。
+
+    基準は「近接・遠隔スキルなし」。最後の2行は、11/23 の比べ方（近接を1つにまとめたもの）との、つながりを見る参考。
+    """
+    check_kinds(m)
     rows = []
-    melee = m[m["kind"] == "近接"]
-    for kind in ("遠隔・スキル型", "遠隔・通常攻撃型"):
-        for label, a, b in [(f"{kind} − 近接", m[m["kind"] == kind], melee),
-                            (f"{kind} − 近接（心の鋼・聖体の試合を除く）", m[(m["kind"] == kind) & ~m["tankbuild"]],
-                             melee[~melee["tankbuild"]])]:
-            da, db = a["peer_diff"].dropna() * 100, b["peer_diff"].dropna() * 100
-            d, q = perm_test(da, db)
-            lo, hi = boot_ci_diff(da, db)
-            ref = "（参考）" if min(len(da), len(db)) < 10 else ""
-            rows.append([label, num(d, "{:+.1f}pt"), f"[{num(lo, '{:+.1f}')}, {num(hi, '{:+.1f}')}]pt", pfmt(q),
-                         f"{len(da)} / {len(db)}{ref}"])
+    base = m[m["kind"] == MELEE_BASE]
+    melee_all = m[m["kind"].str.startswith("近接")]
+    pairs = []
+    for kind in [k for k in KINDS if k != MELEE_BASE]:
+        a = m[m["kind"] == kind]
+        pairs += [(f"{kind} − {MELEE_BASE}", a, base),
+                  (f"{kind} − {MELEE_BASE}（心の鋼・聖体の試合を除く）", a[~a["tankbuild"]], base[~base["tankbuild"]])]
+    sk = m[m["kind"] == "遠隔・スキル型"]
+    pairs += [("参考: 遠隔・スキル型 − 近接（2つの合計。11/23 の比べ方）", sk, melee_all),
+              ("参考: 遠隔・スキル型 − 近接（2つの合計。心の鋼・聖体の試合を除く）", sk[~sk["tankbuild"]],
+               melee_all[~melee_all["tankbuild"]])]
+    for label, a, b in pairs:
+        da, db = a["peer_diff"].dropna() * 100, b["peer_diff"].dropna() * 100
+        d, q = perm_test(da, db)
+        lo, hi = boot_ci_diff(da, db)
+        ref = "（参考）" if min(len(da), len(db)) < 10 else ""
+        rows.append([label, num(d, "{:+.1f}pt"), f"[{num(lo, '{:+.1f}')}, {num(hi, '{:+.1f}')}]pt", pfmt(q),
+                     f"{len(da)} / {len(db)}{ref}"])
     return rows
 
 
 def section_range(g: pd.DataFrame, parts: pd.DataFrame) -> None:
     h(2, "13. ダメージの届け方（近接・遠隔）")
-    p("- 届け方は、Data Dragon の値で機械的に分けた。**近接** = 通常攻撃の射程が300未満（is_ranged と同じ線）。"
-      "**遠隔・スキル型** = 遠隔で info.magic ≥ info.attack（同点はスキル型）。**遠隔・通常攻撃型** = 遠隔で info.attack > info.magic。"
+    p("- 届け方は4つ。Data Dragon の値で機械的に分けた。**遠隔・スキル型** = 遠隔（通常攻撃の射程が300以上。is_ranged と同じ線）で"
+      " info.magic ≥ info.attack（同点はスキル型）。**遠隔・通常攻撃型** = 遠隔で info.attack > info.magic。"
       "info が両方0の体は、最初のタグが Marksman なら通常攻撃型、それ以外はスキル型。")
+    p("- 近接は2つに分けた（11/24 から）。**近接・遠隔スキル持ち** = Q・W・E のどれかが、敵にダメージ・射程600以上・"
+      "クールダウン10秒以下（どちらも最大ランク）・本人が相手のほうへ移動しない、をすべて満たす。**近接・遠隔スキルなし** = それ以外の近接。"
+      f"DD 16.23.1 のチャンプ別 JSON で判定し、通った技を目で確かめたもの（近接90体のうち {len(MELEE_RANGED_SKILL)}体。"
+      "判定表はメタメモ meta_notes_ranged_26.23.md の第23波）。")
     p("- 既存の dmg_type 列（AP/AD）は「>」で判定しているため、TF（attack 6・magic 6）が AD になる。この章では使わない。"
-      "名前で決める例外（シンジド、メイヘムの AP 型ミス・フォーチュン）は、シートの選び方だけで使い、この章には入れない。")
+      "名前で決める例外（シンジド、メイヘムの AP 型ミス・フォーチュンなど）は、シートの選び方と 13-4 の2つ目の表だけで使い、ほかの表には入れない。")
     p("- 「同じ試合の同クラスとの差」は 9・11・12章と同じ（自分のダメージ比率 − 同じ試合の同クラスの平均。同クラスがいない試合は除く）。"
       "「同じ届け方との差」は、同じ試合の同じ届け方の他プレイヤー（敵味方とも）の平均との差。"
       "「心の鋼・聖体の試合」は、終了時に心の鋼を持っていた試合か、聖体を選んだ試合（タンク型のビルドが混ざるのを除くため）。")
@@ -1148,6 +1381,7 @@ def section_range(g: pd.DataFrame, parts: pd.DataFrame) -> None:
         p("データなし")
         return
     m["kind"] = m["champion_id"].map(dmap)
+    check_kinds(m)
     m["peer_diff"] = m["match_id"].map(mayhem_peer_diff(m, parts))
     m["peer_diff_kind"] = m["match_id"].map(mayhem_peer_diff_kind(m, parts, dmap))
     ids = m["item_ids_final"].fillna("").astype(str).str.split()
@@ -1178,7 +1412,7 @@ def section_range(g: pd.DataFrame, parts: pd.DataFrame) -> None:
     rows = []
     for champ, x in sorted(m.groupby("champion"), key=lambda kv: (KINDS.index(kv[1]["kind"].iloc[0]), -len(kv[1]))):
         kind = x["kind"].iloc[0]
-        if kind == "近接" and len(x) < 3:
+        if kind.startswith("近接") and len(x) < 3:
             continue
         d = x["peer_diff"].dropna()
         k = int(x["win"].sum())
@@ -1217,11 +1451,13 @@ def section_range(g: pd.DataFrame, parts: pd.DataFrame) -> None:
 
     base = pd.Timestamp(RANGE_BASELINE)
     h(3, f"13-4. 追跡：{base:%m/%d %H:%M} より後のメイヘム")
-    p("遠隔の見直しシート（cheatsheet_ranged_26.23.md）を書き終えた後の試合だけ。選び方を変えた効果を見るための表。"
-      "目安: 同クラスがいた「遠隔・スキル型」の試合が約30になったら、**同じ期間の近接**と比べる（昔の値とは比べない）。"
-      "差が8ポイント以上小さければ、選び方の効果とみる（30試合ずつで見分けられる大きさ。12章の「必要な試合数の目安」）。")
+    p("遠隔の見直しシート（cheatsheet_ranged_26.23.md）で、メイヘムの並べ方を今の決まり（案C: 遠隔・スキル型 → 遠隔・通常攻撃型 → "
+      "近接・遠隔スキル持ち → 近接・遠隔スキルなし）にした後の試合だけ。選び方を変えた効果を見るための表。"
+      "目安: 同クラスがいた「遠隔・スキル型」の試合が約30になったら、**同じ期間の「近接・遠隔スキルなし」**と比べる（昔の値とは比べない）。"
+      "差が8ポイント以上小さければ、選び方の効果とみる（30試合ずつで見分けられる大きさ。12章の「必要な試合数の目安」）。"
+      "遠隔・通常攻撃型と近接・遠隔スキル持ちも、30試合たまったら同じように比べる（参考）。")
     p("表は2つ。1つ目はこの章の機械的な分け方。2つ目は、シートの並べ方と同じ分け方（名前の例外を入れたもの: "
-      "シンジドとミス・フォーチュンは遠隔・スキル型、スウェインは近接）。**選び方の効果の判定には、2つ目を使う**（シートの6章）。")
+      "シンジドとミス・フォーチュンは遠隔・スキル型、スウェインは近接・遠隔スキル持ち）。**選び方の効果の判定には、2つ目を使う**（シートの6章）。")
     after = m[naive(m["start_ts"]) > base]
     if after.empty:
         p("まだありません。")
@@ -1241,11 +1477,12 @@ def section_range(g: pd.DataFrame, parts: pd.DataFrame) -> None:
 def delivery_map_sheet(dmap: dict[int, str]) -> dict[int, str]:
     """シート（cheatsheet_ranged_26.23.md）の並べ方と同じ分け方。機械的な分け方に、名前の例外を入れる。
 
-    シンジド（Q の毒の軌跡）とミス・フォーチュン（メイヘムの AP 型）は遠隔・スキル型、
-    スウェイン（メイヘムの型が心の鋼から。R は近くの敵から吸い取る）は近接と同じ扱い。
+    シンジド（Q の毒の軌跡）とミス・フォーチュン（メイヘムの AP 型）は遠隔・スキル型。
+    スウェイン（11/23 は「近接と同じ扱い」）は、11/24 の第23波で、近接の決まりを Q・W・E に当てて決め直した
+    （Q 死の手が射程750・クールダウン3で通る）ので、近接・遠隔スキル持ちと同じ扱い。
     """
     out = dict(dmap)
-    exc = {"Singed": "遠隔・スキル型", "MissFortune": "遠隔・スキル型", "Swain": "近接"}
+    exc = {"Singed": "遠隔・スキル型", "MissFortune": "遠隔・スキル型", "Swain": "近接・遠隔スキル持ち"}
     for c in load_ddragon("champion")["data"].values():
         if c["id"] in exc:
             out[int(c["key"])] = exc[c["id"]]

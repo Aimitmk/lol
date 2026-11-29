@@ -29,6 +29,7 @@
 | **ティーモ**（TOP・SUP） | [ランク/ドラフト](../ranked_draft/cheatsheet_teemo_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_teemo_swift_26.23.md)・[メイヘム](../mayhem/cheatsheet_teemo_mayhem_26.23.md) | TOP 51.08%<br>SUP 50.17% | TOP 上（+3.4） / 並み（+0.4）<br>SUP 上（+4.9） / 並み（−0.9） | S+ #4（攻略シート: 取る） | SR 3試合 0-3 0% [0–56]（参考）・メイヘム 0試合 | SUP は SUP シートの控え |
 | **ドクター・ムンド**（TOP・JG） | [ランク/ドラフト](../ranked_draft/cheatsheet_drmundo_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_drmundo_swift_26.23.md)・[メイヘム](../mayhem/cheatsheet_drmundo_mayhem_26.23.md) | TOP 51.47%<br>JG 52.79% | TOP 並み（+1.6） / 上（+0.7）<br>JG 並み（+2.6） / 並み（+1.0） | S #20（攻略シート: 取る） | SR 0試合・メイヘム 2試合 | JG はサブロールシートの3番手 |
 | **ボリベア**（TOP・JG） | [ランク/ドラフト](../ranked_draft/cheatsheet_volibear_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_volibear_swift_26.23.md)・[メイヘム](../mayhem/cheatsheet_volibear_mayhem_26.23.md) | TOP 50.33%<br>JG 50.62% | TOP 並み（−0.7） / 下（−1.0）<br>JG 並み（+1.8） / 上（+1.4） | A #38（攻略シート: 取る（5章・未所持）） | SR 0試合・メイヘム 2試合 | 11/21 の取得では未所持・無料ローテ。JG はサブロールシートの「試す」 |
+| **モルデカイザー**（11/29 追加） | [ランク/ドラフト](../ranked_draft/cheatsheet_mordekaiser_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_mordekaiser_swift_26.23.md)・[メイヘム](../mayhem/cheatsheet_mordekaiser_mayhem_26.23.md) | 51.31% | 上（+1.3） / 上（+0.8） | C #124（データ日 11/27。遠隔シート: 交換を探す） | SR 0試合・メイヘム 6試合 | プールの外。所持。[似たチャンプのシート](cheatsheet_similar_26.23.md)（第27波）の TOP の1位。値はモルデカイザーのシートから（[メタメモ（似たチャンプ）](../meta_notes/meta_notes_similar_26.23.md)の第28波） |
 
 ## JG
 | チャンプ | シート | op.gg | Iron / E+ | メイヘム | あなた | メモ |
@@ -36,6 +37,8 @@
 | **シン・ジャオ** | [ランク/ドラフト](../ranked_draft/cheatsheet_xinzhao_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_xinzhao_swift_26.23.md)・[メイヘム](../mayhem/cheatsheet_xinzhao_mayhem_26.23.md) | 50.63% | 上（+2.4） / 並み（+0.4） | S+ #6（攻略シート: 取る） | SR 0試合・メイヘム 0試合 | JG の控え |
 | **マスター・イー** | [ランク/ドラフト](../ranked_draft/cheatsheet_masteryi_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_masteryi_swift_26.23.md)・[メイヘム](../mayhem/cheatsheet_masteryi_mayhem_26.23.md) | 49.75% | 並み（−0.3） / 並み（+0.1） | S+ #7（攻略シート: 取る） | SR 1試合 0-1 0% [0–79]（参考）・メイヘム 2試合 | JG の1番手 |
 | **シャコ** | [ランク/ドラフト](../ranked_draft/cheatsheet_shaco_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_shaco_swift_26.23.md)・[メイヘム](../mayhem/cheatsheet_shaco_mayhem_26.23.md) | 49.07% | 並み（−0.5） / 並み（+0.3） | C #76（攻略シート: 交換） | SR 0試合・メイヘム 1試合 | プールの外。別の作業（[メタメモ（シャコ）](../meta_notes/meta_notes_shaco_26.23.md)の第16波）で作成。値はシャコのシートから |
+| **イブリン**（11/28 追加） | [ランク/ドラフト](../ranked_draft/cheatsheet_evelynn_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_evelynn_swift_26.23.md)・[メイヘム](../mayhem/cheatsheet_evelynn_mayhem_26.23.md) | 49.87% | 下（−1.9） / 上（+0.6） | C #170（データ日 11/24。遠隔シート: 交換を探す。アサシン・難易度10なので「交換（好みに合わない）」にも当たる） | SR 0試合・メイヘム 0試合 | プールの外。11/27 に購入（所持）。難易度は 10（DD の最大）。値はイブリンのシートから（[メタメモ（イブリン）](../meta_notes/meta_notes_evelynn_26.23.md)の第26波） |
+| **ノクターン**（11/29 追加） | [ランク/ドラフト](../ranked_draft/cheatsheet_nocturne_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_nocturne_swift_26.23.md)・[メイヘム](../mayhem/cheatsheet_nocturne_mayhem_26.23.md) | 49.59% | 並み（+0.3） / 下（−0.6） | C #117（データ日 11/27。遠隔シート: 交換を探す） | SR 0試合・メイヘム 0試合 | プールの外。未所持（1575 BE）。[似たチャンプのシート](cheatsheet_similar_26.23.md)（第27波）の4つの特徴をすべて満たす体。値はノクターンのシートから（[メタメモ（似たチャンプ）](../meta_notes/meta_notes_similar_26.23.md)の第28波） |
 
 ## MID
 | チャンプ | シート | op.gg | Iron / E+ | メイヘム | あなた | メモ |
@@ -44,12 +47,14 @@
 | **ベイガー** | [ランク/ドラフト](../ranked_draft/cheatsheet_veigar_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_veigar_swift_26.23.md)・[メイヘム](../mayhem/cheatsheet_veigar_mayhem_26.23.md) | 51.63% | 上（+3.2） / 上（+0.9） | B #62（攻略シート: 取ってよい） | SR 0試合・メイヘム 0試合 | MID の2つ目の輪 |
 | **マルザハール** | [ランク/ドラフト](../ranked_draft/cheatsheet_malzahar_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_malzahar_swift_26.23.md)・[メイヘム](../mayhem/cheatsheet_malzahar_mayhem_26.23.md) | 51.58% | 上（+3.6） / 並み（+0.2） | A #50（攻略シート: 取ってよい） | SR 0試合・メイヘム 1試合 | MID のランク用1番手 |
 | **アーリ**（11/24 追加） | [ランク/ドラフト](../ranked_draft/cheatsheet_ahri_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_ahri_swift_26.23.md)・[メイヘム](../mayhem/cheatsheet_ahri_mayhem_26.23.md) | 50.96% | 並み（+0.3） / 上（+1.3） | A #41（データ日 11/22。遠隔シート: 取ってよい） | SR 0試合・メイヘム 2試合 | MID のランク用の控え。遠隔・スキル型 |
+| **ガリオ**（11/25 追加） | [ランク/ドラフト](../ranked_draft/cheatsheet_galio_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_galio_swift_26.23.md)・[メイヘム](../mayhem/cheatsheet_galio_mayhem_26.23.md) | 50.61% | 上（+2.6） / 上（+0.5） | A #35（データ日 11/23。遠隔シート: 取ってよい） | SR 0試合・メイヘム 0試合 | 未所持（今週の無料ローテ）。MID で試してから買うかを決める（[遠隔シート](cheatsheet_ranged_26.23.md) 4-3）。近接・遠隔スキル持ち |
 
 ## ADC
 | チャンプ | シート | op.gg | Iron / E+ | メイヘム | あなた | メモ |
 |---|---|---|---|---|---|---|
 | **ミス・フォーチュン** | [ランク/ドラフト](../ranked_draft/cheatsheet_missfortune_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_missfortune_swift_26.23.md)・[メイヘム](../mayhem/cheatsheet_missfortune_mayhem_26.23.md) | 51.72% | 上（+3.3） / 上（+1.9） | S #14（攻略シート: 取る） | SR 2試合 1-1 50% [9–91]（参考）・メイヘム 0試合 | ADC の1番手 |
-| **ケイトリン** | [ランク/ドラフト](../ranked_draft/cheatsheet_caitlyn_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_caitlyn_swift_26.23.md)・[メイヘム](../mayhem/cheatsheet_caitlyn_mayhem_26.23.md) | 48.92% | 並み（−0.7） / 下（−1.2） | S #18（攻略シート: 取る） | SR 0試合・メイヘム 0試合 | ADC の控え |
+| **ケイトリン** | [ランク/ドラフト](../ranked_draft/cheatsheet_caitlyn_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_caitlyn_swift_26.23.md)・[メイヘム](../mayhem/cheatsheet_caitlyn_mayhem_26.23.md) | 48.92% | 並み（−0.7） / 下（−1.2） | S #18（攻略シート: 取る） | SR 0試合・メイヘム 0試合 | ADC の控え（11/25 から、スモルダーを買うまで） |
+| **スモルダー**（11/25 追加） | [ランク/ドラフト](../ranked_draft/cheatsheet_smolder_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_smolder_swift_26.23.md)・[メイヘム](../mayhem/cheatsheet_smolder_mayhem_26.23.md) | 52.43% | 上（+1.8） / 上（+1.5） | A #28（データ日 11/23。買った後は取ってよい） | SR 0試合・メイヘム 0試合 | 未所持（買う予定）。ADC の控え（[遠隔シート](cheatsheet_ranged_26.23.md) 4-4）。遠隔・通常攻撃型 |
 
 ## SUP
 | チャンプ | シート | op.gg | Iron / E+ | メイヘム | あなた | メモ |
@@ -65,7 +70,9 @@
 ## メイヘム用だけ（未所持の購入候補）
 | チャンプ | シート | op.gg | Iron / E+ | メイヘム | あなた | メモ |
 |---|---|---|---|---|---|---|
-| **ライズ**（11/24 追加） | [メイヘム](../mayhem/cheatsheet_ryze_mayhem_26.23.md)（SR 用は、買うと決めたときに作る） | — | — | S #10（データ日 11/22。遠隔シート 5章: 購入候補） | 0試合 | 未所持。遠隔シートのふるいで通った唯一の購入候補。難易度は DD 7・wiki 3（高） |
+| **ライズ**（11/24 追加） | [メイヘム](../mayhem/cheatsheet_ryze_mayhem_26.23.md)（SR 用は、買うと決めたときに作る） | — | — | S #10（データ日 11/22。遠隔シート 5章: 購入候補） | 0試合 | 未所持。11/23 の遠隔シートのふるいで通った唯一の購入候補（11/25 の見直しでは、メイヘムだけの購入候補の3位）。難易度は DD 7・wiki 3（高） |
+| **グレイブス**（11/25 追加） | [メイヘム](../mayhem/cheatsheet_graves_mayhem_26.23.md)（SR 用は、買うと決めたときに作る） | — | — | S #9（データ日 11/23。遠隔シート 5章: メイヘムだけの購入候補の2位） | 0試合 | 未所持。遠隔・通常攻撃型。JG は E+ で平均より下（[JG シート](cheatsheet_jg_26.23.md)では見送り） |
+| **ルシアン**（11/25 追加） | [メイヘム](../mayhem/cheatsheet_lucian_mayhem_26.23.md)（SR 用は作らない） | — | — | S #8（データ日 11/23。遠隔シート 3-1: 取る（今週の無料ローテ）。5章: メイヘムだけの購入候補の1位） | 0試合 | 未所持。遠隔・通常攻撃型。SR の ADC は Iron でも E+ でも平均より下 |
 
 ## メモ
 - **2つ目のロール**: ティーモ（SUP）、ドクター・ムンド（JG）、ボリベア（JG）は、ランク/ドラフト用とスイフト用の8章にあります（ビルド・帯別・対面の早見まで。対面カードは主ロールだけ）。
@@ -77,3 +84,8 @@
 - **JG・ADC の決め方**: 11/22 に、サブロールシートが [JG シート](cheatsheet_jg_26.23.md) と [ADC シート](cheatsheet_adc_26.23.md) に分かれました。チャンプ別シートの本文は、もとのサブロールシートの章（JG の5か条は4章、ADC の5か条は5章）を指しています（中身は同じです）。
 - **11/23 追記**: 遠隔チャンプの見直し（シンジドの癖に合う「離れていても当たる」チャンプ）は → [遠隔シート](cheatsheet_ranged_26.23.md)。メイヘムの選択画面の早見表（26.23）は、そのシートの3章です。
 - **11/24 追記**: 遠隔シートで決めた5体のシートを足しました（モルガナ・セラフィーン・ブランドは SUP、アーリは MID、ライズはメイヘム用だけ）。値は 11/24 の取得です（op.gg・lolalytics は 26.23、arammayhem はデータ日 11/22）。出典は[メタメモ（遠隔の見直し）](../meta_notes/meta_notes_ranged_26.23.md)の第22波です。冒頭の「22体」は、この5体を足す前の数です。
+- **11/25 追記**: 遠隔の見直し・2回目（[遠隔シート](cheatsheet_ranged_26.23.md)。遠隔・通常攻撃型と「近接・遠隔スキル持ち」も候補に入れた）で決めた4体のシートを足しました（ガリオは MID、スモルダーは ADC で1体3枚。グレイブスとルシアンはメイヘム用だけ）。値は 11/25 の取得です（op.gg・lolalytics は 26.23、arammayhem はデータ日 11/23）。出典は[メタメモ（遠隔の見直し）](../meta_notes/meta_notes_ranged_26.23.md)の第24波です。
+- **11/28 追記**: イブリン（JG。プールの外）のシートを、1体3枚で足しました（11/28 の依頼と、あなたの回答による。イブリンは 11/27 に購入）。値は 11/28 の取得です（op.gg・lolalytics は 26.23、arammayhem はデータ日 11/24）。出典は[メタメモ（イブリン）](../meta_notes/meta_notes_evelynn_26.23.md)の第26波です。JG のピックの判断は [JG シート](cheatsheet_jg_26.23.md) 0章のままで、プールは変えていません。
+- **11/29 追記**: シンジドとモルガナに似たチャンプの一覧を作りました → [似たチャンプのシート](cheatsheet_similar_26.23.md)（11/28 の依頼と、あなたの回答による。出典は[メタメモ（似たチャンプ）](../meta_notes/meta_notes_similar_26.23.md)の第27波）。この目次の表とプールは変えていません。
+- **11/29 追記（第28波）**: モルデカイザー（TOP）とノクターン（JG）のシートを、1体3枚で足しました（11/29 の依頼と、あなたの回答による。どちらも[似たチャンプのシート](cheatsheet_similar_26.23.md)の一覧から選んだ体です）。値は 11/29 13時台の取得です（op.gg・lolalytics は 26.23、arammayhem はデータ日 11/27）。出典は[メタメモ（似たチャンプ）](../meta_notes/meta_notes_similar_26.23.md)の第28波です。ガリオは 11/25 の MID 用3枚のままです（SUP の分は作っていません）。ピックの判断とプールは変えていません。
+  - モルガナの行の「SR 0試合」は、11/24 時点の数です。その後、スイフトの SUP で4試合あります（11/25〜11/27。LoL クライアントの記録だけで、集計表にはまだ入っていません）。
