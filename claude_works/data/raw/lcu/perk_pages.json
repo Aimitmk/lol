@@ -4,12 +4,12 @@
   "current": true,
   "id": 1825400196,
   "isActive": false,
-  "isDeletable": true,
+  "isDeletable": false,
   "isEditable": true,
   "isRecommendationOverride": false,
   "isTemporary": false,
   "isValid": true,
-  "lastModified": 1795932102982,
+  "lastModified": 1796034579219,
   "name": "シンジド",
   "order": 0,
   "pageKeystone": {
@@ -22,7 +22,10 @@
   "primaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/sorcery_icon_16.svg",
   "primaryStyleId": 8200,
   "primaryStyleName": "魔道",
-  "quickPlayChampionIds": [],
+  "quickPlayChampionIds": [
+   27,
+   27
+  ],
   "recommendationChampionId": 0,
   "recommendationIndex": -1,
   "runeRecommendationId": "",
@@ -112,7 +115,7 @@
   "current": false,
   "id": 1150019362,
   "isActive": false,
-  "isDeletable": false,
+  "isDeletable": true,
   "isEditable": true,
   "isRecommendationOverride": false,
   "isTemporary": false,
@@ -130,9 +133,7 @@
   "primaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Precision/precision_icon_16.svg",
   "primaryStyleId": 8000,
   "primaryStyleName": "栄華",
-  "quickPlayChampionIds": [
-   21
-  ],
+  "quickPlayChampionIds": [],
   "recommendationChampionId": 0,
   "recommendationIndex": -1,
   "runeRecommendationId": "",
@@ -438,7 +439,7 @@
   "current": false,
   "id": 1236469459,
   "isActive": false,
-  "isDeletable": false,
+  "isDeletable": true,
   "isEditable": true,
   "isRecommendationOverride": false,
   "isTemporary": false,
@@ -456,9 +457,7 @@
   "primaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/sorcery_icon_16.svg",
   "primaryStyleId": 8200,
   "primaryStyleName": "魔道",
-  "quickPlayChampionIds": [
-   25
-  ],
+  "quickPlayChampionIds": [],
   "recommendationChampionId": 0,
   "recommendationIndex": -1,
   "runeRecommendationId": "",

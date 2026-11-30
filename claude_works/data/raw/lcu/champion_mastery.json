@@ -2,14 +2,16 @@
  {
   "championId": 27,
   "championLevel": 12,
-  "championPoints": 102977,
-  "championPointsSinceLastLevel": 5377,
-  "championPointsUntilNextLevel": 5623,
+  "championPoints": 103475,
+  "championPointsSinceLastLevel": 5875,
+  "championPointsUntilNextLevel": 5125,
   "championSeasonMilestone": 26,
   "highestGrade": "S+",
-  "lastPlayTime": 1795966282000,
+  "lastPlayTime": 1796019609000,
   "markRequiredForNextLevel": 2,
-  "milestoneGrades": [],
+  "milestoneGrades": [
+   "A"
+  ],
   "nextSeasonMilestone": {
    "bonus": true,
    "requireGradeCounts": {
