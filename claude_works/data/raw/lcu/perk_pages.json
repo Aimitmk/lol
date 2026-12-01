@@ -1,7 +1,7 @@
 [
  {
   "autoModifiedSelections": [],
-  "current": true,
+  "current": false,
   "id": 1825400196,
   "isActive": false,
   "isDeletable": false,
@@ -23,7 +23,6 @@
   "primaryStyleId": 8200,
   "primaryStyleName": "魔道",
   "quickPlayChampionIds": [
-   27,
    27
   ],
   "recommendationChampionId": 0,
@@ -112,7 +111,7 @@
  },
  {
   "autoModifiedSelections": [],
-  "current": false,
+  "current": true,
   "id": 1150019362,
   "isActive": false,
   "isDeletable": true,
@@ -120,7 +119,7 @@
   "isRecommendationOverride": false,
   "isTemporary": false,
   "isValid": true,
-  "lastModified": 1795521503333,
+  "lastModified": 1796061310130,
   "name": "ミス・フォーチュン",
   "order": 4,
   "pageKeystone": {
@@ -763,12 +762,12 @@
   "current": false,
   "id": 1011791937,
   "isActive": false,
-  "isDeletable": true,
+  "isDeletable": false,
   "isEditable": true,
   "isRecommendationOverride": false,
   "isTemporary": false,
   "isValid": true,
-  "lastModified": 1795948476920,
+  "lastModified": 1796050320159,
   "name": "ノクターン",
   "order": 7,
   "pageKeystone": {
@@ -781,7 +780,9 @@
   "primaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Domination/domination_icon_16.svg",
   "primaryStyleId": 8100,
   "primaryStyleName": "覇道",
-  "quickPlayChampionIds": [],
+  "quickPlayChampionIds": [
+   56
+  ],
   "recommendationChampionId": 0,
   "recommendationIndex": -1,
   "runeRecommendationId": "",
