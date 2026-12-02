@@ -174,13 +174,17 @@ REPORT_BASELINE = "2026-11-20"
 REPORT_PERIODS = [("〜11/19", None, "2026-11-20"),
                   ("11/20〜11/22夕", "2026-11-20", "2026-11-22 17:04"),
                   ("11/22夕〜", "2026-11-22 17:04", None)]
-# 11章の「11/24 のレポートの後」（11/30 追加）: 11/24 のレポートは 11/24 21:41:19 開始の試合まで（games.csv で確認。次の試合は
-# 11/25 00:31 開始）。REPORT_PERIODS の「11/22夕〜」は、11/24 のレポートの判定の目安（11/22 夕方からの期間も目標以下）に
-# 使うので、まとめたまま残す。分けた4期間は、新しい小節（section_since_last_report）だけで使う
-LAST_REPORT_CUT = "2026-11-24 21:42"
-SPLIT_PERIODS = REPORT_PERIODS[:-1] + [("11/22夕〜11/24夜", REPORT_PERIODS[-1][1], LAST_REPORT_CUT),
-                                       ("11/24夜〜", LAST_REPORT_CUT, None)]
-# 追跡している組み合わせ（チャンプ, ポジション, キュー）。11/24 の後はモルガナ（SUP）の方が多いので、
+# 11章の「11/24・11/30 のレポートの後」（11/30 追加、12/2 に 11/30 の区切りを足した）:
+# 11/24 のレポートは 11/24 21:41:19 開始の試合まで（games.csv で確認。次の試合は 11/25 00:31 開始）。
+# 11/30 のレポートは 11/30 01:01:52 開始の試合まで（games.csv で確認。次の試合は 11/30 15:02 開始）。
+# REPORT_PERIODS の「11/22夕〜」は、11/24・11/30 のレポートの判定の目安（11/22 夕方からの期間も目標以下）に
+# 使うので、まとめたまま残す。分けた5期間は、新しい小節（section_since_last_report）だけで使う
+PREV_REPORT_CUT = "2026-11-24 21:42"
+LAST_REPORT_CUT = "2026-11-30 01:02"
+SPLIT_PERIODS = REPORT_PERIODS[:-1] + [("11/22夕〜11/24夜", REPORT_PERIODS[-1][1], PREV_REPORT_CUT),
+                                       ("11/24夜〜11/30未明", PREV_REPORT_CUT, LAST_REPORT_CUT),
+                                       ("11/30午後〜", LAST_REPORT_CUT, None)]
+# 追跡している組み合わせ（チャンプ, ポジション, キュー）。11/24 の後はモルガナ（SUP）の方が多かったので、
 # 「最新の期間で一番多い組み合わせ」を自動で選ぶと、この表が消える。そのため固定する
 TRACKED_COMBO = ("シンジド", "TOP", "スイフト")
 # 期間別・キュー別の連戦で、区間と p 値を出すのに要る連戦（セッション）の数。少ないと、その日の調子の違いと区別できない
@@ -1160,16 +1164,19 @@ def section_report_periods(g: pd.DataFrame, parts: pd.DataFrame) -> None:
 
 
 def section_since_last_report(g: pd.DataFrame, parts: pd.DataFrame) -> None:
-    """11章の追加（11/30）: 11/24 のレポートの後（LAST_REPORT_CUT 以降）の内訳。記述が主。
+    """11章の追加（11/30。12/2 に 11/30 の区切りを足した）: 11/24・11/30 のレポートの後の内訳。記述が主。
 
-    前の小節（レポートごとの期間別）は、11/24 のレポートの判定の目安に使うので変えない。ここでは「11/22夕〜」を2つに分ける。
+    前の小節（レポートごとの期間別）は、11/24・11/30 のレポートの判定の目安に使うので変えない。
+    ここでは「11/22夕〜」を、PREV_REPORT_CUT（11/24）と LAST_REPORT_CUT（11/30）で3つに分ける。
     """
     labels = [x[0] for x in SPLIT_PERIODS]
     last, prev = labels[-1], labels[-2]
-    h(3, f"11/24 のレポートの後（{pd.Timestamp(LAST_REPORT_CUT):%m/%d %H:%M}〜）")
-    p(f"- 11/24 のレポートには、11/24 21:41 開始の試合までが入っている。上の「レポートごとの期間別」の「11/22夕〜」を、"
-      f"ここでは「{prev}」と「{last}」に分ける。上の表は、11/24 のレポートの判定の目安（11/22 夕方からの期間も目標以下）に"
-      "使うので、まとめたまま残してある。")
+    since22 = labels[2:]  # 11/22 夕方からの3期間（上の小節の「11/22夕〜」を分けたもの）
+    h(3, f"11/24・11/30 のレポートの後（{pd.Timestamp(PREV_REPORT_CUT):%m/%d %H:%M}〜 と "
+         f"{pd.Timestamp(LAST_REPORT_CUT):%m/%d %H:%M}〜）")
+    p(f"- 11/24 のレポートには 11/24 21:41 開始の試合まで、11/30 のレポートには 11/30 01:01 開始の試合までが入っている。"
+      f"上の「レポートごとの期間別」の「11/22夕〜」を、ここでは「{'」「'.join(since22)}」の3つに分ける。上の表は、"
+      "11/24・11/30 のレポートの判定の目安（11/22 夕方からの期間も目標以下）に使うので、まとめたまま残してある。")
     p(f"- 最新の期間は短いので、記述として読む。差の区間と p 値は、比べる2つの期間の連戦（セッション）がどちらも"
       f"{MIN_SESSIONS_FOR_TEST}以上のときだけ出す。補正なしの検定なので、p<0.05 でも「△ まで」とする。")
     lcu_path = RAW_LCU / "match_history.json"
@@ -1230,16 +1237,23 @@ def section_since_last_report(g: pd.DataFrame, parts: pd.DataFrame) -> None:
             k = int(x["win"].sum())
             rows.append([c, pos, grp, len(x), f"{k}-{len(x) - k}", *metrics(x)])
         md_table(["チャンプ", "ポジション", "キュー", "試合", "勝-敗", *mh], rows)
-        h(4, f"{last}の SR：ポジション別")
-        p("「同じ試合の同ポジション」との比べは3章（全期間）。")
+        h(4, f"{prev}と{last}の SR：ポジション別")
+        p(f"- 11/30 のレポートの後（{last}）と、その前の期間（{prev}）を並べる（12/2 から。11/30 の版は「11/24夜〜」の1期間だけ）。"
+          "ポジションは、最新の期間で試合が多い順。「同じ試合の同ポジション」との比べは3章（全期間）。")
         rows = []
         for bucket, groups in SR_BUCKETS:
-            b = lat[lat["queue_group"].isin(groups)]
-            for pos, x in sorted(b.groupby("pos_ja"), key=lambda kv: -len(kv[1])):
-                k = int(x["win"].sum())
-                champs = ", ".join(f"{c}({n})" for c, n in x["champion"].value_counts().items())
-                rows.append([bucket, pos, f"{len(x)}（{x['session_id'].nunique()}）", wr_cell(k, len(x)), *metrics(x), champs])
-        md_table(["キュー", "ポジション", "試合（連戦）", "勝率 [95%区間]", *mh, "チャンプ"], rows)
+            b = sr[sr["queue_group"].isin(groups) & sr["period"].isin([prev, last])]
+            order = b[b["period"] == last]["pos_ja"].value_counts()
+            for pos in list(order.index) + [x for x in b["pos_ja"].dropna().unique() if x not in order.index]:
+                for lab in [prev, last]:
+                    x = b[(b["pos_ja"] == pos) & (b["period"] == lab)]
+                    if x.empty:
+                        continue
+                    k = int(x["win"].sum())
+                    champs = ", ".join(f"{c}({n})" for c, n in x["champion"].value_counts().items())
+                    rows.append([bucket, pos, lab, f"{len(x)}（{x['session_id'].nunique()}）", wr_cell(k, len(x)),
+                                 *metrics(x), champs])
+        md_table(["キュー", "ポジション", "期間", "試合（連戦）", "勝率 [95%区間]", *mh, "チャンプ"], rows)
 
     def combo_table(champ: str, pos: str, grp: str) -> None:
         same = sr[(sr["champion"] == champ) & (sr["pos_ja"] == pos) & (sr["queue_group"] == grp)]
@@ -1266,14 +1280,14 @@ def section_since_last_report(g: pd.DataFrame, parts: pd.DataFrame) -> None:
         md_table(["指標", *labels, f"差（{last} − {prev}）", "95%区間（連戦単位）", "p値（置換検定・試合単位）"], rows)
 
     champ, pos, grp = TRACKED_COMBO
-    h(4, f"{grp}の{champ}（{pos}）：11/24 夜で分けた期間（追跡中の組み合わせ）")
+    h(4, f"{grp}の{champ}（{pos}）：レポートの区切りで分けた期間（追跡中の組み合わせ）")
     combo_table(champ, pos, grp)
     if not lat.empty:
         (c0, pos0, grp0), x0 = sorted(lat.groupby(["champion", "pos_ja", "queue_group"]), key=lambda kv: -len(kv[1]))[0]
         if (c0, pos0, grp0) != TRACKED_COMBO:
             earlier = sr[(sr["champion"] == c0) & (sr["pos_ja"] == pos0) & (sr["queue_group"] == grp0) & (sr["period"] != last)]
             if len(earlier):
-                h(4, f"{grp0}の{c0}（{pos0}）：11/24 夜で分けた期間（{last}で一番多い組み合わせ）")
+                h(4, f"{grp0}の{c0}（{pos0}）：レポートの区切りで分けた期間（{last}で一番多い組み合わせ）")
                 combo_table(c0, pos0, grp0)
             else:
                 p(f"- {last}で一番多い組み合わせは、{grp0}の{c0}（{pos0}。{len(x0)}試合）。{last}より前の試合が無いので、"
@@ -1287,10 +1301,10 @@ def section_since_last_report(g: pd.DataFrame, parts: pd.DataFrame) -> None:
         ids = m["item_ids_final"].fillna("").astype(str).str.split()
         m["hs_wm"] = ids.apply(lambda xs: str(HEARTSTEEL) in xs and str(WARMOG) in xs)
         m["holy"] = m["augments"].fillna("").astype(str).str.contains("聖体")
-        h(4, "メイヘム：11/24 夜で分けた期間")
+        h(4, "メイヘム：レポートの区切りで分けた期間（11/22 夕方から）")
         p("列の意味は、上の「メイヘム：期間別」と同じ。")
         rows = []
-        for lab in [prev, last]:
+        for lab in since22:
             x = m[m["period"] == lab]
             if x.empty:
                 rows.append([lab, 0, "—", "—", "—", 0, "—", "—", "—"])
@@ -1306,15 +1320,15 @@ def section_since_last_report(g: pd.DataFrame, parts: pd.DataFrame) -> None:
                   "タンク系の試合のダメージ比率", "聖体を選んだ試合", "主クラスがタンク以外で心の鋼＋ワーモグ"], rows)
 
     dr = v[v["queue_group"].isin(["ドラフト", "ランク"]) & (v["pos_ja"] == "TOP")]
-    n_since = int(dr["period"].isin([prev, last]).sum())
+    n_since = int(dr["period"].isin(since22).sum())  # 11/22 夕方から（[prev, last] だと 11/22夕〜11/24夜 の分が落ちる）
     if not (dr["period"] == last).any():
         p(f"- {last}のドラフト＋ランクの TOP: 0試合。11/22 夕方からは{n_since}試合"
           "（11/22 のレポートの「次の10試合で14分前のデスを確かめる」の進み具合）。")
     else:
-        h(4, "ドラフト＋ランク（TOP）：11/24 夜で分けた期間")
+        h(4, "ドラフト＋ランク（TOP）：レポートの区切りで分けた期間（11/22 夕方から）")
         p(f"11/22 夕方からは{n_since}試合（11/22 のレポートの「次の10試合で14分前のデスを確かめる」の進み具合）。")
         rows = []
-        for lab in [prev, last]:
+        for lab in since22:
             x = dr[dr["period"] == lab]
             k = int(x["win"].sum())
             champs = ", ".join(f"{c}({n})" for c, n in x["champion"].value_counts().items())

@@ -4,12 +4,12 @@
   "current": false,
   "id": 1825400196,
   "isActive": false,
-  "isDeletable": false,
+  "isDeletable": true,
   "isEditable": true,
   "isRecommendationOverride": false,
   "isTemporary": false,
   "isValid": true,
-  "lastModified": 1796034579219,
+  "lastModified": 1796105161981,
   "name": "シンジド",
   "order": 0,
   "pageKeystone": {
@@ -22,9 +22,7 @@
   "primaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/sorcery_icon_16.svg",
   "primaryStyleId": 8200,
   "primaryStyleName": "魔道",
-  "quickPlayChampionIds": [
-   27
-  ],
+  "quickPlayChampionIds": [],
   "recommendationChampionId": 0,
   "recommendationIndex": -1,
   "runeRecommendationId": "",
@@ -111,7 +109,7 @@
  },
  {
   "autoModifiedSelections": [],
-  "current": true,
+  "current": false,
   "id": 1150019362,
   "isActive": false,
   "isDeletable": true,
@@ -119,7 +117,7 @@
   "isRecommendationOverride": false,
   "isTemporary": false,
   "isValid": true,
-  "lastModified": 1796061310130,
+  "lastModified": 1796103662666,
   "name": "ミス・フォーチュン",
   "order": 4,
   "pageKeystone": {
@@ -659,7 +657,7 @@
   "isRecommendationOverride": false,
   "isTemporary": false,
   "isValid": true,
-  "lastModified": 1795880013597,
+  "lastModified": 1796119412435,
   "name": "マルザハール",
   "order": 7,
   "pageKeystone": {
@@ -759,15 +757,15 @@
  },
  {
   "autoModifiedSelections": [],
-  "current": false,
+  "current": true,
   "id": 1011791937,
   "isActive": false,
-  "isDeletable": false,
+  "isDeletable": true,
   "isEditable": true,
   "isRecommendationOverride": false,
   "isTemporary": false,
   "isValid": true,
-  "lastModified": 1796050320159,
+  "lastModified": 1796180220219,
   "name": "ノクターン",
   "order": 7,
   "pageKeystone": {
@@ -780,9 +778,7 @@
   "primaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Domination/domination_icon_16.svg",
   "primaryStyleId": 8100,
   "primaryStyleName": "覇道",
-  "quickPlayChampionIds": [
-   56
-  ],
+  "quickPlayChampionIds": [],
   "recommendationChampionId": 0,
   "recommendationIndex": -1,
   "runeRecommendationId": "",
