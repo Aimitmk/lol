@@ -3,16 +3,17 @@
   "puuid": "3yhseFgE18w5UF5bOHdEgfp2liZLH_A0KKKqdvVeY17XBO-IWa3OPDTEUaCo1XJ2MD7HY8sNkbkuxw",
   "championId": 27,
   "championLevel": 15,
-  "championPoints": 137306,
-  "lastPlayTime": 1796441848000,
-  "championPointsSinceLastLevel": 6706,
-  "championPointsUntilNextLevel": 4294,
+  "championPoints": 137843,
+  "lastPlayTime": 1796445652000,
+  "championPointsSinceLastLevel": 7243,
+  "championPointsUntilNextLevel": 3757,
   "markRequiredForNextLevel": 2,
   "tokensEarned": 20,
   "championSeasonMilestone": 35,
   "milestoneGrades": [
    "C+",
-   "A+"
+   "A+",
+   "B+"
   ],
   "nextSeasonMilestone": {
    "requireGradeCounts": {
@@ -148,6 +149,32 @@
  },
  {
   "puuid": "3yhseFgE18w5UF5bOHdEgfp2liZLH_A0KKKqdvVeY17XBO-IWa3OPDTEUaCo1XJ2MD7HY8sNkbkuxw",
+  "championId": 54,
+  "championLevel": 3,
+  "championPoints": 6479,
+  "lastPlayTime": 1796448647000,
+  "championPointsSinceLastLevel": 479,
+  "championPointsUntilNextLevel": 6121,
+  "markRequiredForNextLevel": 0,
+  "tokensEarned": 2,
+  "championSeasonMilestone": 2,
+  "milestoneGrades": [
+   "C+",
+   "A",
+   "B",
+   "D"
+  ],
+  "nextSeasonMilestone": {
+   "requireGradeCounts": {
+    "S-": 1
+   },
+   "rewardMarks": 2,
+   "bonus": false,
+   "totalGamesRequires": 1
+  }
+ },
+ {
+  "puuid": "3yhseFgE18w5UF5bOHdEgfp2liZLH_A0KKKqdvVeY17XBO-IWa3OPDTEUaCo1XJ2MD7HY8sNkbkuxw",
   "championId": 875,
   "championLevel": 2,
   "championPoints": 5762,
@@ -194,31 +221,6 @@
     "A-": 1
    },
    "rewardMarks": 1,
-   "bonus": false,
-   "totalGamesRequires": 1
-  }
- },
- {
-  "puuid": "3yhseFgE18w5UF5bOHdEgfp2liZLH_A0KKKqdvVeY17XBO-IWa3OPDTEUaCo1XJ2MD7HY8sNkbkuxw",
-  "championId": 54,
-  "championLevel": 2,
-  "championPoints": 4851,
-  "lastPlayTime": 1796033369000,
-  "championPointsSinceLastLevel": 3051,
-  "championPointsUntilNextLevel": 1149,
-  "markRequiredForNextLevel": 0,
-  "tokensEarned": 2,
-  "championSeasonMilestone": 2,
-  "milestoneGrades": [
-   "C+",
-   "A",
-   "B"
-  ],
-  "nextSeasonMilestone": {
-   "requireGradeCounts": {
-    "S-": 1
-   },
-   "rewardMarks": 2,
    "bonus": false,
    "totalGamesRequires": 1
   }
