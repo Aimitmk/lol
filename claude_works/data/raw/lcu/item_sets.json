@@ -79,6 +79,14 @@
       {
        "count": 1,
        "id": "6665"
+      },
+      {
+       "count": 1,
+       "id": "3742"
+      },
+      {
+       "count": 1,
+       "id": "4401"
       }
      ],
      "showIfSummonerSpell": "",
@@ -1429,6 +1437,88 @@
    "title": "ノクターン",
    "type": "custom",
    "uid": "22501420-ebd9-11f1-8f48-33247c33ffe2"
+  },
+  {
+   "associatedChampions": [
+    51
+   ],
+   "associatedMaps": [
+    11,
+    12
+   ],
+   "blocks": [
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "1086"
+      },
+      {
+       "count": 1,
+       "id": "2003"
+      },
+      {
+       "count": 1,
+       "id": "2003"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    },
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "6676"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    },
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "3006"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    },
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "3031"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    },
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "3036"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    }
+   ],
+   "map": "any",
+   "mode": "any",
+   "preferredItemSlots": [],
+   "sortrank": 0,
+   "startedFrom": "blank",
+   "title": "ケイトリン",
+   "type": "custom",
+   "uid": "b3a76710-ee46-11f1-9a41-f7f1debca79c"
   }
  ],
  "timestamp": 0

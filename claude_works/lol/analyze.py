@@ -174,21 +174,33 @@ REPORT_BASELINE = "2026-11-20"
 REPORT_PERIODS = [("〜11/19", None, "2026-11-20"),
                   ("11/20〜11/22夕", "2026-11-20", "2026-11-22 17:04"),
                   ("11/22夕〜", "2026-11-22 17:04", None)]
-# 11章の「11/24・11/30 のレポートの後」（11/30 追加、12/2 に 11/30 の区切りを足した）:
+# 11章の「11/24・11/30・12/2 のレポートの後」（11/30 追加。12/2 に 11/30、12/5 に 12/2 の区切りを足した）:
 # 11/24 のレポートは 11/24 21:41:19 開始の試合まで（games.csv で確認。次の試合は 11/25 00:31 開始）。
 # 11/30 のレポートは 11/30 01:01:52 開始の試合まで（games.csv で確認。次の試合は 11/30 15:02 開始）。
-# REPORT_PERIODS の「11/22夕〜」は、11/24・11/30 のレポートの判定の目安（11/22 夕方からの期間も目標以下）に
-# 使うので、まとめたまま残す。分けた5期間は、新しい小節（section_since_last_report）だけで使う
-PREV_REPORT_CUT = "2026-11-24 21:42"
-LAST_REPORT_CUT = "2026-11-30 01:02"
-SPLIT_PERIODS = REPORT_PERIODS[:-1] + [("11/22夕〜11/24夜", REPORT_PERIODS[-1][1], PREV_REPORT_CUT),
-                                       ("11/24夜〜11/30未明", PREV_REPORT_CUT, LAST_REPORT_CUT),
-                                       ("11/30午後〜", LAST_REPORT_CUT, None)]
+# 12/2 のレポートは 12/2 11:57:06 開始の練習まで（games.csv で確認。集計に入る最後の試合は 12/2 00:47 開始のメイヘム。
+# 次の試合は 12/2 17:57 開始）。
+# REPORT_PERIODS の「11/22夕〜」は、11/24 以降のレポートの判定の目安（11/22 夕方からの期間も目標以下）に
+# 使うので、まとめたまま残す。分けた6期間は、新しい小節（section_since_last_report）だけで使う。
+# 区切りの名前は日付にした（12/2 の版までは PREV_REPORT_CUT＝11/24、LAST_REPORT_CUT＝11/30 だった）
+REPORT_CUT_1124 = "2026-11-24 21:42"
+REPORT_CUT_1130 = "2026-11-30 01:02"
+REPORT_CUT_1202 = "2026-12-02 11:58"
+# (レポートの日付, 区切り, そのレポートに入っている最後の試合)。小節の見出しと説明の文は、ここから作る
+REPORT_CUTS = [("11/24", REPORT_CUT_1124, "11/24 21:41 開始の試合"),
+               ("11/30", REPORT_CUT_1130, "11/30 01:01 開始の試合"),
+               ("12/2", REPORT_CUT_1202, "12/2 11:57 開始の試合（練習）")]
+SPLIT_PERIODS = REPORT_PERIODS[:-1] + [("11/22夕〜11/24夜", REPORT_PERIODS[-1][1], REPORT_CUT_1124),
+                                       ("11/24夜〜11/30未明", REPORT_CUT_1124, REPORT_CUT_1130),
+                                       ("11/30午後〜12/2昼", REPORT_CUT_1130, REPORT_CUT_1202),
+                                       ("12/2夕〜", REPORT_CUT_1202, None)]
 # 追跡している組み合わせ（チャンプ, ポジション, キュー）。11/24 の後はモルガナ（SUP）の方が多かったので、
 # 「最新の期間で一番多い組み合わせ」を自動で選ぶと、この表が消える。そのため固定する
 TRACKED_COMBO = ("シンジド", "TOP", "スイフト")
 # 期間別・キュー別の連戦で、区間と p 値を出すのに要る連戦（セッション）の数。少ないと、その日の調子の違いと区別できない
 MIN_SESSIONS_FOR_TEST = 5
+# 11章「前と後」のメイヘム: 11/22 のレポート 4-1 で決めた、判定に使う試合数（後の、同クラスがいた試合で数える。
+# 「同じ試合の同クラスとの差」の 8pt の変化を見分ける目安）。これ以上になったら差の検定を出す（12/5 に足した）
+MAYHEM_JUDGE_N = 30
 # 13章の「追跡」: 遠隔の見直しシート（cheatsheet_ranged_26.23.md）で、メイヘムの並べ方を今の決まり（案C）にした時刻（JST）。
 # これより後のメイヘムだけを数える。11/23 版の起点は 2026-11-24 03:38 だった（近接を2つに分けて並べ方が変わったので、やり直した）
 RANGE_BASELINE = "2026-11-25 19:40"
@@ -1044,6 +1056,25 @@ def section_baseline(g: pd.DataFrame, parts: pd.DataFrame) -> None:
         h(4, "メイヘム")
         md_table(["", "試合", "勝率 [95%区間]", "ダメージ比率", "同じ試合の同クラスとの差", "聖体を選んだ試合",
                   "タンク系以外で心の鋼＋ワーモグ"], rows)
+        pre_d = m.loc[~m["after"], "peer_diff"].dropna() * 100
+        post_d = m.loc[m["after"], "peer_diff"].dropna() * 100
+        if len(post_d) < MAYHEM_JUDGE_N:
+            p(f"- 同じ試合の同クラスとの差の判定（11/22 のレポート 4-1）: 後の、同クラスがいた試合は{len(post_d)}。"
+              f"{MAYHEM_JUDGE_N}以上になったら、差の検定を出す。")
+        else:
+            d, q = perm_test(post_d, pre_d)
+            lo, hi = boot_ci_diff(post_d, pre_d)
+            s_pre, s_post = m.loc[pre_d.index, "session_id"], m.loc[post_d.index, "session_id"]
+            clo, chi = cluster_boot_ci_diff(post_d, s_post, pre_d, s_pre)
+            p(f"同じ試合の同クラスとの差の検定（11/22 のレポート 4-1 の約束。後の、同クラスがいた試合が{MAYHEM_JUDGE_N}以上に"
+              "なったので出す。同クラスがいない試合は除く）:")
+            md_table(["指標", "前（同クラスがいた試合）", "後（同）", "差（後 − 前）", "95%区間（試合単位）", "95%区間（連戦単位）",
+                      "p値（置換検定・試合単位）"],
+                     [["同じ試合の同クラスとの差",
+                       f"{num(pre_d.mean(), '{:+.1f}')}pt（{len(pre_d)}試合・{s_pre.nunique()}連戦）",
+                       f"{num(post_d.mean(), '{:+.1f}')}pt（{len(post_d)}試合・{s_post.nunique()}連戦）",
+                       num(d, "{:+.1f}pt"), f"[{num(lo, '{:+.1f}')}, {num(hi, '{:+.1f}')}]pt",
+                       f"[{num(clo, '{:+.1f}')}, {num(chi, '{:+.1f}')}]pt", pfmt(q)]])
 
 
 def report_period(ts: pd.Series, periods: list | None = None) -> pd.Series:
@@ -1164,19 +1195,19 @@ def section_report_periods(g: pd.DataFrame, parts: pd.DataFrame) -> None:
 
 
 def section_since_last_report(g: pd.DataFrame, parts: pd.DataFrame) -> None:
-    """11章の追加（11/30。12/2 に 11/30 の区切りを足した）: 11/24・11/30 のレポートの後の内訳。記述が主。
+    """11章の追加（11/30。12/2 に 11/30、12/5 に 12/2 の区切りを足した）: 11/24 以降のレポートの後の内訳。記述が主。
 
-    前の小節（レポートごとの期間別）は、11/24・11/30 のレポートの判定の目安に使うので変えない。
-    ここでは「11/22夕〜」を、PREV_REPORT_CUT（11/24）と LAST_REPORT_CUT（11/30）で3つに分ける。
+    前の小節（レポートごとの期間別）は、11/24 以降のレポートの判定の目安に使うので変えない。
+    ここでは「11/22夕〜」を、REPORT_CUTS（11/24・11/30・12/2）の区切りで4つに分ける。
     """
     labels = [x[0] for x in SPLIT_PERIODS]
     last, prev = labels[-1], labels[-2]
-    since22 = labels[2:]  # 11/22 夕方からの3期間（上の小節の「11/22夕〜」を分けたもの）
-    h(3, f"11/24・11/30 のレポートの後（{pd.Timestamp(PREV_REPORT_CUT):%m/%d %H:%M}〜 と "
-         f"{pd.Timestamp(LAST_REPORT_CUT):%m/%d %H:%M}〜）")
-    p(f"- 11/24 のレポートには 11/24 21:41 開始の試合まで、11/30 のレポートには 11/30 01:01 開始の試合までが入っている。"
-      f"上の「レポートごとの期間別」の「11/22夕〜」を、ここでは「{'」「'.join(since22)}」の3つに分ける。上の表は、"
-      "11/24・11/30 のレポートの判定の目安（11/22 夕方からの期間も目標以下）に使うので、まとめたまま残してある。")
+    since22 = labels[2:]  # 11/22 夕方からの期間（上の小節の「11/22夕〜」を分けたもの）
+    h(3, f"{'・'.join(d for d, _, _ in REPORT_CUTS)} のレポートの後（"
+         + "・".join(f"{pd.Timestamp(c):%m/%d %H:%M}〜" for _, c, _ in REPORT_CUTS) + "）")
+    p("- " + "、".join(f"{d} のレポートには {g0}まで" for d, _, g0 in REPORT_CUTS) + "が入っている。"
+      f"上の「レポートごとの期間別」の「11/22夕〜」を、ここでは「{'」「'.join(since22)}」の{len(since22)}つに分ける。"
+      "上の表は、11/24 以降のレポートの判定の目安（11/22 夕方からの期間も目標以下）に使うので、まとめたまま残してある。")
     p(f"- 最新の期間は短いので、記述として読む。差の区間と p 値は、比べる2つの期間の連戦（セッション）がどちらも"
       f"{MIN_SESSIONS_FOR_TEST}以上のときだけ出す。補正なしの検定なので、p<0.05 でも「△ まで」とする。")
     lcu_path = RAW_LCU / "match_history.json"
@@ -1238,7 +1269,7 @@ def section_since_last_report(g: pd.DataFrame, parts: pd.DataFrame) -> None:
             rows.append([c, pos, grp, len(x), f"{k}-{len(x) - k}", *metrics(x)])
         md_table(["チャンプ", "ポジション", "キュー", "試合", "勝-敗", *mh], rows)
         h(4, f"{prev}と{last}の SR：ポジション別")
-        p(f"- 11/30 のレポートの後（{last}）と、その前の期間（{prev}）を並べる（12/2 から。11/30 の版は「11/24夜〜」の1期間だけ）。"
+        p(f"- 最新のレポートの後（{last}）と、その1つ前の期間（{prev}）を並べる（12/2 の版から。11/30 の版は「11/24夜〜」の1期間だけ）。"
           "ポジションは、最新の期間で試合が多い順。「同じ試合の同ポジション」との比べは3章（全期間）。")
         rows = []
         for bucket, groups in SR_BUCKETS:

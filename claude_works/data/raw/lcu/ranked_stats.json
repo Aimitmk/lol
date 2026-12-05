@@ -6,12 +6,12 @@
  "highestPreviousSeasonEndTier": "",
  "highestRankedEntry": {
   "climbingIndicatorActive": false,
-  "currentSeasonWinsForRewards": 3,
+  "currentSeasonWinsForRewards": 4,
   "division": "I",
   "highestDivision": "I",
   "highestTier": "IRON",
   "isProvisional": false,
-  "leaguePoints": 8,
+  "leaguePoints": 28,
   "losses": 7,
   "miniSeriesProgress": "",
   "previousSeasonEndDivision": "NA",
@@ -26,16 +26,16 @@
   "ratedTier": "NONE",
   "tier": "IRON",
   "warnings": null,
-  "wins": 3
+  "wins": 4
  },
  "highestRankedEntrySR": {
   "climbingIndicatorActive": false,
-  "currentSeasonWinsForRewards": 3,
+  "currentSeasonWinsForRewards": 4,
   "division": "I",
   "highestDivision": "I",
   "highestTier": "IRON",
   "isProvisional": false,
-  "leaguePoints": 8,
+  "leaguePoints": 28,
   "losses": 7,
   "miniSeriesProgress": "",
   "previousSeasonEndDivision": "NA",
@@ -50,7 +50,7 @@
   "ratedTier": "NONE",
   "tier": "IRON",
   "warnings": null,
-  "wins": 3
+  "wins": 4
  },
  "previousSeasonSplitPoints": 0,
  "queueMap": {
@@ -86,7 +86,7 @@
    "highestTier": "IRON",
    "isProvisional": true,
    "leaguePoints": 56,
-   "losses": 1,
+   "losses": 2,
    "miniSeriesProgress": "",
    "previousSeasonEndDivision": "NA",
    "previousSeasonEndTier": "",
@@ -94,7 +94,7 @@
    "previousSeasonHighestTier": "",
    "previousSeasonWinsForRewards": 0,
    "provisionalGameThreshold": 5,
-   "provisionalGamesRemaining": 3,
+   "provisionalGamesRemaining": 2,
    "queueType": "RANKED_FLEX_SR",
    "ratedRating": 0,
    "ratedTier": "NONE",
@@ -128,12 +128,12 @@
   },
   "RANKED_SOLO_5x5": {
    "climbingIndicatorActive": false,
-   "currentSeasonWinsForRewards": 3,
+   "currentSeasonWinsForRewards": 4,
    "division": "I",
    "highestDivision": "I",
    "highestTier": "IRON",
    "isProvisional": false,
-   "leaguePoints": 8,
+   "leaguePoints": 28,
    "losses": 7,
    "miniSeriesProgress": "",
    "previousSeasonEndDivision": "NA",
@@ -148,7 +148,7 @@
    "ratedTier": "NONE",
    "tier": "IRON",
    "warnings": null,
-   "wins": 3
+   "wins": 4
   },
   "RANKED_TFT": {
    "climbingIndicatorActive": false,
@@ -202,12 +202,12 @@
  "queues": [
   {
    "climbingIndicatorActive": false,
-   "currentSeasonWinsForRewards": 3,
+   "currentSeasonWinsForRewards": 4,
    "division": "I",
    "highestDivision": "I",
    "highestTier": "IRON",
    "isProvisional": false,
-   "leaguePoints": 8,
+   "leaguePoints": 28,
    "losses": 7,
    "miniSeriesProgress": "",
    "previousSeasonEndDivision": "NA",
@@ -222,7 +222,7 @@
    "ratedTier": "NONE",
    "tier": "IRON",
    "warnings": null,
-   "wins": 3
+   "wins": 4
   },
   {
    "climbingIndicatorActive": false,
@@ -232,7 +232,7 @@
    "highestTier": "IRON",
    "isProvisional": true,
    "leaguePoints": 56,
-   "losses": 1,
+   "losses": 2,
    "miniSeriesProgress": "",
    "previousSeasonEndDivision": "NA",
    "previousSeasonEndTier": "",
@@ -240,7 +240,7 @@
    "previousSeasonHighestTier": "",
    "previousSeasonWinsForRewards": 0,
    "provisionalGameThreshold": 5,
-   "provisionalGamesRemaining": 3,
+   "provisionalGamesRemaining": 2,
    "queueType": "RANKED_FLEX_SR",
    "ratedRating": 0,
    "ratedTier": "NONE",
