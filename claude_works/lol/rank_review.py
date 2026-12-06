@@ -3,7 +3,7 @@
 
 入力: data/raw/riot/matches・timelines（match-v5）、data/static（Data Dragon）、
       data/processed（普段の値と自己テスト）
-出力: reports/rank/rank_game_tables.md（上書き。手で編集しない）
+出力: reports/rank_feedback/rank_game_tables.md（上書き。手で編集しない）
 
 使い方:
   uv run python claude_works/lol/rank_review.py                         # 表を作り直す
@@ -29,7 +29,7 @@ from analyze import MAP_MAX_X, MAP_MIN, POS_JA, wilson, wr_cell
 from build_dataset import EARLY_DEATH_MIN, JST, Static, process_game, resolve_purchases
 from common import PROCESSED, RAW_RIOT, REPORTS, load_json, setup_console
 
-OUT_DIR = REPORTS / "rank"
+OUT_DIR = REPORTS / "rank_feedback"
 OUT_PATH = OUT_DIR / "rank_game_tables.md"
 MINUS = "−"
 QUEUE_JA = {420: "ソロ/デュオ", 440: "フレックス"}

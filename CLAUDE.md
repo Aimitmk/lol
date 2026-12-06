@@ -26,7 +26,8 @@ uv の仮想プロジェクト（`package = false`、Python 3.12、`.venv/`）�
 | `gate_check.py` | 3つの fetch が済んでいる | 取得後の確認（Riot ID の一致、キュー分類、件数、LCU からの変換の検証、ランク件数の突き合わせ）。表示だけ |
 | `build_dataset.py` | fetch_static と fetch_riot が済んでいる（LCU は任意）。オフラインで動く | 生 JSON → `data/processed/*.csv` |
 | `analyze.py` | build_dataset が済んでいる。オフラインで動く | CSV → `reports/analysis_tables.md` と `reports/figures/*.png`（上書きする） |
-| `rank_review.py [--match ID ...]` | fetch_static と fetch_riot が済んでいる（processed は自己テストと普段の値に使う）。オフラインで動く | ランク戦の1試合ごとの表 → `reports/rank/rank_game_tables.md`（上書きする）。`--match` は表示だけで、書き込まない |
+| `rank_review.py [--match ID ...]` | fetch_static と fetch_riot が済んでいる（processed は自己テストと普段の値に使う）。オフラインで動く | ランク戦の1試合ごとの表 → `reports/rank_feedback/rank_game_tables.md`（上書きする）。`--match` は表示だけで、書き込まない |
+| `mayhem_review.py [--match ID ...] [--since YYYY-MM-DD] [--skeleton DIR]` | fetch_static と fetch_lcu が済んでいる（連戦を数えるのに raw/riot も読む。processed は自己テストに使う）。オフラインで動く | メイヘムの1試合ごとの表 → `reports/mayhem_feedback/mayhem_game_tables.md`（上書きする。章は `--since` 以降、既定 2026-11-20）。`--match` は表示だけ。`--skeleton` は、手書きの md の下書き（決まった表入り）を DIR に出す |
 
 - 通常の順番は fetch_static → fetch_lcu → fetch_riot → gate_check → build_dataset → analyze。
 - fetch 系は保存済みのファイルを飛ばす。再実行すると、差分だけを取得する。
@@ -90,7 +91,8 @@ uv の仮想プロジェクト（`package = false`、Python 3.12、`.venv/`）�
   - チャンプ別シート: `reports/ranked_draft/`・`reports/swift/`・`reports/mayhem/` の `cheatsheet_<チャンプ>_<キュー>_<パッチ>.md`
   - メイヘム攻略シート: `reports/mayhem/cheatsheet_mayhem_hack_*.md`
   - キューをまたぐシート（定石、ロール別、チャンプ別シートの目次、遠隔、設定）: `reports/common/cheatsheet_*.md`
-  - ランク戦の1試合ごとの振り返り: `reports/rank/<YYYYMMDD_HHMM>_<チャンプ>_vs_<相手>_rank.md`（目次は `reports/rank/00_index_rank.md`）。数字は `reports/rank/rank_game_tables.md`（自動生成。手で編集しない）から引く
+  - ランク戦の1試合ごとの振り返り: `reports/rank_feedback/<YYYYMMDD_HHMM>_<チャンプ>_vs_<相手>_rank.md`（目次は `reports/rank_feedback/00_index_rank.md`）。数字は `reports/rank_feedback/rank_game_tables.md`（自動生成。手で編集しない）から引く
+  - メイヘムの1試合ごとの振り返り: `reports/mayhem_feedback/<YYYYMMDD_HHMM>_<チャンプ>_mayhem.md`（目次は `reports/mayhem_feedback/00_index_mayhem.md`）。数字は `reports/mayhem_feedback/mayhem_game_tables.md`（自動生成。手で編集しない）から引く。表（決まった部分）は `mayhem_review.py --skeleton` の下書きのまま入れ、文だけを手で書く
   - 外部統計のメモ: `reports/meta_notes/meta_notes_*.md`
   - フォルダに入れても、ファイル名のキュー名は残す。エディタのタブで見分けるため。
   - md どうしのリンクは、そのファイルからの相対パスで書く（例: `swift/` のシートから定石シートへは `../common/cheatsheet_26.23.md`）。

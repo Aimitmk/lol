@@ -3249,7 +3249,7 @@ op.gg（2回目）の表示順ではなく、op.gg の勝率の低い順に並�
   - 1試合の振り返りなので、日時・デスごとの記録・最後の持ち物も書く。commit・push はしていません（公開するかは、あとで決めます）。
 - 対象の試合: 12/5 13:51 のソロ/デュオ（あなたはマルファイト TOP で勝ち。使い手はハイマーディンガー SUP で 1/6/13）。
 - ファイル:
-  - フィードバック → [rank/20261205_1351_ally_heimerdinger_feedback_rank.md](../rank/20261205_1351_ally_heimerdinger_feedback_rank.md)
+  - フィードバック → [rank_feedback/20261205_1351_ally_heimerdinger_feedback_rank.md](../rank_feedback/20261205_1351_ally_heimerdinger_feedback_rank.md)（12/6 にフォルダ名が `rank/` から `rank_feedback/` に変わったので、リンクを直しました）
   - 調査 → [メタメモ（ハイマーディンガー SUP）](meta_notes_heimerdinger_26.23.md)
 - 中身: op.gg（16.23・All tiers）と lolalytics（16.23・全体・Iron・エメラルド以上、秘儀の彗星に絞ったページ、レオナ相手のページ）の13ページ、Data Dragon 16.23.1 のスキルの説明。
 - 分かったこと:
