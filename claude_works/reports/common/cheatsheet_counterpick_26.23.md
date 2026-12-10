@@ -605,7 +605,7 @@ TOP と同じふるいです（2-2 の表の「JG」）。通ったのは、テ�
   - JG は、ラムス・ウーコン・アムム・ワーウィック・セジュアニ・エリス・ブライアー・ヴィエゴ・ヴァイなどは JG が主で、読みやすい相手です。サイオン・ジャックス・トリンダメア・ボリベア・ドクター・ムンドは、TOP に来ることの方が多い体です（3-1）。
 - **BAN**: Iron の BAN 率は、ティーモ 29.89%、マスター・イー 29.8%、マルファイト 10.84%、セト 6.9%、タム・ケンチ 6.75%、ドクター・ムンド 4.42%、トランドル 1.42%、シン・ジャオ 0.8% です（lolalytics の Iron・30日）。
 - **練習**: 新しい体は、勝率ではなく、14分前のデスと CS で見ます（[11/22 のレポート](../20261122_lol_report.md)の決まり）。ランクで使うのは、スイフトかドラフトで5試合使ってからです。
-- チャンプ別シート（ビルド・スキル・対面カード）: セト（[ランク/ドラフト](../ranked_draft/cheatsheet_sett_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_sett_swift_26.23.md)）、ドクター・ムンド（[ランク/ドラフト](../ranked_draft/cheatsheet_drmundo_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_drmundo_swift_26.23.md)。JG は8章）、タム・ケンチ（[ランク/ドラフト](../ranked_draft/cheatsheet_tahmkench_ranked_draft_26.23.md)）、ティーモ（[ランク/ドラフト](../ranked_draft/cheatsheet_teemo_ranked_draft_26.23.md)）。どれも 11/22 の値です。トランドルのシートはありません。
+- チャンプ別シート（ビルド・スキル・対面カード）: セト（[ランク/ドラフト](../ranked_draft/cheatsheet_sett_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_sett_swift_26.23.md)）、ドクター・ムンド（[ランク/ドラフト](../ranked_draft/cheatsheet_drmundo_ranked_draft_26.23.md)・[スイフト](../swift/cheatsheet_drmundo_swift_26.23.md)。JG は[スイフト用](../swift/cheatsheet_drmundo_jg_swift_26.23.md)・[ランク/ドラフト用](../ranked_draft/cheatsheet_drmundo_jg_ranked_draft_26.23.md)。どれも第42波で書き直し）、タム・ケンチ（[ランク/ドラフト](../ranked_draft/cheatsheet_tahmkench_ranked_draft_26.23.md)）、ティーモ（[ランク/ドラフト](../ranked_draft/cheatsheet_teemo_ranked_draft_26.23.md)）。どれも 11/22 の値です。トランドルのシートはありません。
 
 ---
 
