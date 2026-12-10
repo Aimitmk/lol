@@ -7,6 +7,7 @@
 | ねらい | スイフトの JG シンジドで、14分までのデスを減らし、ガンクの回数を増やす |
 | 使う場面 | スイフト。ロビーでロールとスペルを決めるときと、ロード画面で見ます。相手は見えません |
 | 位置づけ | 12/4 のあなたの回答で、JG シンジドを**ランク・ドラフトでも使う**ことにしました。JG の1番手（マスター・イー）と控え（シン・ジャオ）の順番、「イーを約20試合 → シン・ジャオ」の決まりは、[JG シート](../common/cheatsheet_jg_26.23.md)のままです |
+| 12/10 追記 | **JG の先出しは、シンジド JG になりました**。スイフトの JG も、シンジド JG です（12/10 のあなたの回答。ドクター・ムンドの練習の5試合を除く）。上の「JG の1番手（マスター・イー）」の順番は、この回答で変わりました。0章の「JG の1番手はマスター・イーのまま」は、前の決まりです → [後出しの候補](../common/cheatsheet_counterpick_26.23.md) 0章の「12/10 に決めたこと」 |
 | ほかのシート | JG: [ランク/ドラフト用](../ranked_draft/cheatsheet_singed_jg_ranked_draft_26.23.md)。TOP: [スイフト用](cheatsheet_singed_swift_26.23.md)・[ランク/ドラフト用](../ranked_draft/cheatsheet_singed_ranked_draft_26.23.md)。メイヘムには JG がありません（[メイヘム用](../mayhem/cheatsheet_singed_mayhem_26.23.md)は 11/21 の版）。[全チャンプの目次](../common/cheatsheet_champions_26.23.md) |
 | YouTube など | [シンジド JG の YouTube などのまとめ](../meta_notes/meta_notes_singed_jg_youtube_26.23.md)（12/10。このシートの勧めと決まりは変えていません。違いは、まとめの10章） |
 | 値の取得 | op.gg・lolalytics・wiki（12/4 10:41〜11:02 に保存）と Data Dragon 16.23.1。**ランクの集計で、スイフトの統計ではありません**。出典は[メタメモ（シンジド JG）](../meta_notes/meta_notes_singed_jg_26.23.md)の第37波です |
