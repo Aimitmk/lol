@@ -8,6 +8,7 @@
 | 使う場面 | ランク（ソロ/デュオ・フレックス）とドラフト。チャンピオン選択とロード画面で見ます。相手のピックが見えます |
 | 位置づけ | 12/4 のあなたの回答で、JG シンジドを**ランク・ドラフトでも使う**ことにしました。JG の1番手（マスター・イー）と控え（シン・ジャオ）の順番、「イーを約20試合 → シン・ジャオ」の決まりは、[JG シート](../common/cheatsheet_jg_26.23.md)のままです |
 | ほかのシート | JG: [スイフト用](../swift/cheatsheet_singed_jg_swift_26.23.md)。TOP: [スイフト用](../swift/cheatsheet_singed_swift_26.23.md)・[ランク/ドラフト用](cheatsheet_singed_ranked_draft_26.23.md)。メイヘムには JG がありません（[メイヘム用](../mayhem/cheatsheet_singed_mayhem_26.23.md)は 11/21 の版）。[全チャンプの目次](../common/cheatsheet_champions_26.23.md) |
+| YouTube など | [シンジド JG の YouTube などのまとめ](../meta_notes/meta_notes_singed_jg_youtube_26.23.md)（12/10。このシートの勧めと決まりは変えていません。違いは、まとめの10章） |
 | 値の取得 | op.gg・lolalytics・wiki（12/4 10:41〜11:02 に保存）と Data Dragon 16.23.1。出典は[メタメモ（シンジド JG）](../meta_notes/meta_notes_singed_jg_26.23.md)の第37波です |
 
 **読み方**（くわしくは7章）
