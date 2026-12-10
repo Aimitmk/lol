@@ -4,12 +4,12 @@
   "current": true,
   "id": 1825400196,
   "isActive": false,
-  "isDeletable": true,
+  "isDeletable": false,
   "isEditable": true,
   "isRecommendationOverride": false,
   "isTemporary": false,
   "isValid": true,
-  "lastModified": 1796444211872,
+  "lastModified": 1796828081982,
   "name": "シンジド",
   "order": 0,
   "pageKeystone": {
@@ -22,7 +22,10 @@
   "primaryStyleIconPath": "/lol-game-data/assets/v1/perk-images/Styles/Sorcery/sorcery_icon_16.svg",
   "primaryStyleId": 8200,
   "primaryStyleName": "魔道",
-  "quickPlayChampionIds": [],
+  "quickPlayChampionIds": [
+   27,
+   27
+  ],
   "recommendationChampionId": 0,
   "recommendationIndex": -1,
   "runeRecommendationId": "",

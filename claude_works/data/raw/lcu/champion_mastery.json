@@ -1,16 +1,18 @@
 [
  {
   "championId": 27,
-  "championLevel": 15,
-  "championPoints": 140318,
-  "championPointsSinceLastLevel": 9718,
-  "championPointsUntilNextLevel": 1282,
-  "championSeasonMilestone": 36,
+  "championLevel": 17,
+  "championPoints": 153627,
+  "championPointsSinceLastLevel": 1027,
+  "championPointsUntilNextLevel": 9973,
+  "championSeasonMilestone": 39,
   "highestGrade": "S+",
-  "lastPlayTime": 1796474817000,
+  "lastPlayTime": 1796833168000,
   "markRequiredForNextLevel": 2,
   "milestoneGrades": [
-   "A+"
+   "A+",
+   "B",
+   "S"
   ],
   "nextSeasonMilestone": {
    "bonus": true,
@@ -24,7 +26,7 @@
    "rewardMarks": 1
   },
   "puuid": "07def0e1-c80a-5338-9e41-a3f6f3272232",
-  "tokensEarned": 21
+  "tokensEarned": 20
  },
  {
   "championId": 86,

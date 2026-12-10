@@ -38,12 +38,12 @@
  "match_history": {
   "path": "/lol-match-history/v1/products/lol/current-summoner/matches",
   "status": 200,
-  "games": 427,
-  "new": 12
+  "games": 444,
+  "new": 17
  },
  "game_details": {
-  "new_details": 12,
-  "new_mayhem_timelines": 4,
+  "new_details": 17,
+  "new_mayhem_timelines": 0,
   "failed": 0
  }
 }
