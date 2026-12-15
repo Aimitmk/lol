@@ -396,7 +396,7 @@ class Game:
                 out.append(f"{mmss(t)} {self.building_name(e)}")
             elif typ == "TURRET_PLATE_DESTROYED" and e.get("teamId") == self.team:
                 plates[LANE_JA.get(str(e.get("laneType")), "?")] += 1
-            elif typ == "ELITE_MONSTER_KILL" and e.get("killerTeamId") != self.team:
+            elif typ == "ELITE_MONSTER_KILL" and e.get("killerTeamId") in (100, 200) and e.get("killerTeamId") != self.team:
                 out.append(f"{mmss(t)} {self.monster_name(e)}")
             elif typ == "CHAMPION_KILL" and self.team_of(e.get("victimId")) == self.team and e.get("victimId") != self.me:
                 allies += 1
@@ -610,7 +610,7 @@ def section_game(n: int, gm: Game, base: dict, lines: list[str]) -> dict:
     mins = gm.dur_s / 60
     vis_pm = (me_p.get("visionScore") or 0) / mins if mins else None
     if b:
-        L.append(f"普段の値: {b['label']}（n = {b['n']}。この試合を除く。processed の値）の中央値です。")
+        L.append(f"普段の値: この試合より前の、{b['label']}（n = {b['n']}。processed の値）の中央値です。")
         L.append("")
         rows = [
             ["14分前のデス", fnum(len(early)), fnum(b.get("deaths_before_14"), dec=1)],
@@ -756,7 +756,9 @@ def section_game(n: int, gm: Game, base: dict, lines: list[str]) -> dict:
             continue
         ts = e["timestamp"]
         if typ == "ELITE_MONSTER_KILL":
-            what, team = gm.monster_name(e), ("味方" if e.get("killerTeamId") == gm.team else "敵")
+            kt = e.get("killerTeamId")
+            # killerTeamId 300 は、どちらのチームでもない（ヘラルドが取られずに消えたとき。12/15 に見つけた）
+            what, team = gm.monster_name(e), ("味方" if kt == gm.team else ("敵" if kt in (100, 200) else "なし（消えた）"))
         else:
             what = gm.building_name(e)
             team = "敵" if e.get("teamId") == gm.team else "味方"
@@ -950,15 +952,18 @@ def baselines(games: list[Game]) -> dict[str, dict]:
     g = g.merge(tf, on="match_id", how="left")
     g = g[g["queue_group"].isin(["ドラフト", "ランク"]) & (~g["remake"].astype(bool))].copy()
     g["vision_per_min"] = g["vision"] / g["duration_min"]
+    g["start_dt"] = pd.to_datetime(g["start_ts"], utc=True)
     solo = de[(de["time_min"] < EARLY_DEATH_MIN) & (de["killed_by_lane_opp"] == True) & (de["n_assist"] == 0)]  # noqa: E712
     g["solo14"] = g["match_id"].map(solo.groupby("match_id").size()).fillna(0)
     out = {}
     for gm in games:
         champ, pos = gm.champ(gm.me), gm.pos
-        pool = g[(g["champion"] == champ) & (g["position"] == pos) & (g["match_id"] != gm.mid)]
+        # この試合より前に始まった試合だけ（試合を足しても、前の章の値が変わらないように。12/15 のユーザーの回答）
+        before = g[(g["start_dt"] < gm.start) & (g["match_id"] != gm.mid)]
+        pool = before[(before["champion"] == champ) & (before["position"] == pos)]
         label = f"ドラフト＋ランクの{champ}（{POS_JA.get(pos, pos)}）"
         if len(pool) < 5:
-            pool = g[(g["position"] == pos) & (g["match_id"] != gm.mid)]
+            pool = before[before["position"] == pos]
             label = f"ドラフト＋ランクの {POS_JA.get(pos, pos)}（チャンプを問わない）"
         if not len(pool):
             continue
@@ -1169,12 +1174,14 @@ def section_overview(rets: list[dict], lines: list[str]) -> None:
     L.append("- 受けたダメージは `victimDamageReceived` です。名前の欄は誤ることがあるので、participantId でチャンプを決めています。"
              "スキルの名前は、記録に名前があるものだけ書きます。Q〜R はスロットの番号から出しているので、名前と合わないことがあります（例: malphitecleave が Q）。"
              "味方の participantId で記録された分は、記録の誤りとみて、チャンプ別から外しています。")
+    L.append("- 「取ったチーム」の「なし（消えた）」は、記録の killerTeamId が 300（どちらのチームでもない）のものです。"
+             "試合の記録（両チームの objectives）でも、どちらも取っていないので、取られずに消えたとみられます（推測。ヘラルドで出る）。")
     L.append("- 「プレートの記録」は TURRET_PLATE_DESTROYED の件数です。1つの外側タワーで5件を超えることがあり、14:00 より後にも出ます。プレートの枚数と同じかは、確かめていません。")
     L.append("- デスの「レベル」は、デスの時刻より前の LEVEL_UP から出したレベルです。キルと同じ時刻のレベルアップ（そのキルの経験値で上がった分）は入れていません。戦っていたときのレベルに近い値です。")
     L.append("- 「直前の分の記録」は、1分ごとの記録のうち、デスより前で一番近いものです。何秒前かを添えています。")
     L.append(f"- 帰還は、{BUY_GAP_MS // 1000}秒以上空いた買い物を別の帰還として数えます。「デスの後」は、前の帰還の後にデスがあったものです（目安）。")
     L.append(f"- 集団戦は、{FIGHT_GAP_MS // 1000}秒以内に、まとまりの中心から {FIGHT_RADIUS:,} 以内の場所で続いたキル（どちらのチームでも）が{FIGHT_MIN_KILLS}つ以上のものです。")
-    L.append("- 「普段の値」は、processed の、ドラフト＋ランクの同じチャンプ・同じ位置の試合（この試合を除く）の中央値です。5試合未満なら、同じ位置のすべてのチャンプで出します。")
+    L.append("- 「普段の値」は、processed の、ドラフト＋ランクの同じチャンプ・同じ位置の試合のうち、この試合より前に始まった試合の中央値です。5試合未満なら、この試合より前の、同じ位置のすべてのチャンプで出します。後から試合を足しても、前の章の普段の値は変わりません（processed を同じ定義で作り直す限り）。")
     L.append("")
 
 
