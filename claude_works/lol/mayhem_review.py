@@ -11,9 +11,14 @@
   uv run python claude_works/lol/mayhem_review.py --match JP1_616230009    # その試合の節を表示するだけ（書き込まない）
   uv run python claude_works/lol/mayhem_review.py --skeleton DIR           # 1試合の md の下書きを DIR に出す（表は書き込まない）
   uv run python claude_works/lol/mayhem_review.py --since 2026-11-20       # 章を作る範囲の始まり（既定 2026-11-20）
+  uv run python claude_works/lol/mayhem_review.py --rebuild-written        # 手書きの振り返りがある章も作り直す
 
 数字の定義は build_dataset.py・analyze.py と同じにする（process_game() をメモリ上で動かす。processed は書き換えない）。
 普段の値は「この試合より前のメイヘム（リメイクを除く）」の中央値。後から試合を足しても、前の試合の値は変わらない。
+ただし、シートが後から増えたときや、連戦の最初の試合が後から公式 API に入ったときは、作り直すと前の章の一部
+（シートの行、「開始から」）が変わる（12/10・12/15 に見つけた）。手書きの md はその章の値を引いているので、
+手書きの振り返りがある試合の章は、作り直さずに今の表から写して残す（written_chapters()）。
+--rebuild-written で全部作り直したときは、手書きの md の決まった表も直す。
 下書きの「決まった表」（fixed_blocks()）は、手書きの md にそのまま入れる。点検では、md の中の表がこの関数の出力と同じかを見る。
 自己テスト: タイムラインの K/D/A と試合の記録、processed にある試合は games.csv・timeline_features.csv・deaths.csv・
 participants.csv（同クラスとの差）と照らす。合わなければ書き込まずに止まる。
@@ -1195,6 +1200,29 @@ def self_test(games: list[MayhemGame]) -> tuple[int, list[str]]:
     return checked, errors
 
 
+# ---------------- 前の表から写す章 ----------------
+CHAPTER_SPLIT = re.compile(r"(?m)^(?=## \d+\. )")
+WRITTEN_LINK = re.compile(r"(?m)^試合: (\S+?)。振り返り: \[([^\]]+_mayhem\.md)\]\(\2\)$")
+
+
+def written_chapters() -> dict[str, tuple[int, list[str]]]:
+    """今の表で、手書きの振り返りへのリンクがあり、そのファイルが今もある章。{試合 ID: (章番号, 章の行)}。
+
+    行は章の見出しから最後の行まで（後ろの空行は含めない）。main() は、作り直さずにこの行を写す。
+    """
+    if not OUT_PATH.exists():
+        return {}
+    out: dict[str, tuple[int, list[str]]] = {}
+    for part in CHAPTER_SPLIT.split(OUT_PATH.read_text(encoding="utf-8")):
+        m = re.match(r"## (\d+)\. ", part)
+        if not m or m.group(1) == "0":
+            continue
+        link = WRITTEN_LINK.search(part)
+        if link and (OUT_DIR / link.group(2)).exists():
+            out[link.group(1)] = (int(m.group(1)), part.rstrip("\n").split("\n"))
+    return out
+
+
 # ---------------- まとめて作る ----------------
 def mayhem_ids() -> list[tuple[str, int]]:
     out = []
@@ -1229,6 +1257,8 @@ def main() -> None:
     ap.add_argument("--match", nargs="*", help="この試合の節を表示するだけ（ファイルは書かない）")
     ap.add_argument("--since", default=DEFAULT_SINCE, help="章を作る範囲の始まり（YYYY-MM-DD。既定 2026-11-20）")
     ap.add_argument("--skeleton", metavar="DIR", help="1試合の md の下書きを DIR に出す（表は書き込まない）")
+    ap.add_argument("--rebuild-written", action="store_true",
+                    help="手書きの振り返りがある試合の章も作り直す（既定は、今の表から写して残す）")
     args = ap.parse_args()
 
     _, games, scope, mets, base = build_all(args.since)
@@ -1256,10 +1286,30 @@ def main() -> None:
         print(f"下書き: {out}（{k}ファイル）")
         return
 
+    if args.rebuild_written:
+        frozen: dict[str, tuple[int, list[str]]] = {}
+    elif args.since != DEFAULT_SINCE:
+        frozen = {}
+        print(f"--since が既定（{DEFAULT_SINCE}）と違い、章番号が今の表と合わないので、前の表から写しません。")
+    else:
+        frozen = written_chapters()
+        lost = sorted(set(frozen) - {g.mid for g in scope})
+        if lost:
+            print(f"前の表で振り返りがあるのに、今は作らない試合: {', '.join(lost)}（タイムラインが無いなど）")
     body: list[str] = []
+    kept = 0
     for n, gm in enumerate(scope, 1):
         sec: list[str] = []
-        section_game(n, gm, base, mets, sec)
+        if gm.mid in frozen:
+            old_n, old_lines = frozen[gm.mid]
+            if old_n != n:
+                print(f"{gm.mid}: 前の表では{old_n}章、今は{n}章です（前に試合が足された）。書き込みません。"
+                      "--rebuild-written で作り直し、手書きの md の「数字の出どころ」の章番号と決まった表を直してください。")
+                sys.exit(1)
+            sec = old_lines + [""]
+            kept += 1
+        else:
+            section_game(n, gm, base, mets, sec)
         if args.match is None or gm.mid in args.match:
             body += sec
     if args.match is not None:
@@ -1278,6 +1328,10 @@ def main() -> None:
         "このファイルは上書きされます。手で編集しないでください。1試合ごとの振り返り（手書き）は、同じフォルダの "
         "`<日時>_<チャンプ>_mayhem.md` で、目次は [00_index_mayhem.md](00_index_mayhem.md) です。",
         "",
+        (f"手書きの振り返りがある試合の章（{kept}章）は、前の表から写して残しています。作り直すと、シートが後から増えたときや、"
+         "連戦の最初の試合が後から公式 API に入ったときに、前の章の一部（シートの行、「開始から」）が変わるためです。"
+         if kept else "すべての章を、今の記録とシートで作りました。"),
+        "",
         "ほかのプレイヤーの名前は出しません（チャンプ名だけ）。オーグメントの勝率は出しません。",
         "",
     ]
@@ -1286,7 +1340,7 @@ def main() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     with open(OUT_PATH, "w", encoding="utf-8", newline="\n") as fp:
         fp.write("\n".join(head + over + body).rstrip("\n") + "\n")
-    print(f"書き込み: {OUT_PATH}（{len(head + over + body)}行）")
+    print(f"書き込み: {OUT_PATH}（{len(head + over + body)}行。前の表から写した章 {kept}）")
 
 
 if __name__ == "__main__":

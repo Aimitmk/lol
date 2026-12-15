@@ -27,7 +27,7 @@ uv の仮想プロジェクト（`package = false`、Python 3.12、`.venv/`）�
 | `build_dataset.py` | fetch_static と fetch_riot が済んでいる（LCU は任意）。オフラインで動く | 生 JSON → `data/processed/*.csv` |
 | `analyze.py` | build_dataset が済んでいる。オフラインで動く | CSV → `reports/analysis_tables.md` と `reports/figures/*.png`（上書きする） |
 | `rank_review.py [--match ID ...]` | fetch_static と fetch_riot が済んでいる（processed は自己テストと普段の値に使う）。オフラインで動く | ランク戦の1試合ごとの表 → `reports/rank_feedback/rank_game_tables.md`（上書きする）。`--match` は表示だけで、書き込まない |
-| `mayhem_review.py [--match ID ...] [--since YYYY-MM-DD] [--skeleton DIR]` | fetch_static と fetch_lcu が済んでいる（連戦を数えるのに raw/riot も読む。processed は自己テストに使う）。オフラインで動く | メイヘムの1試合ごとの表 → `reports/mayhem_feedback/mayhem_game_tables.md`（上書きする。章は `--since` 以降、既定 2026-11-20）。`--match` は表示だけ。`--skeleton` は、手書きの md の下書き（決まった表入り）を DIR に出す |
+| `mayhem_review.py [--match ID ...] [--since YYYY-MM-DD] [--skeleton DIR] [--rebuild-written]` | fetch_static と fetch_lcu が済んでいる（連戦を数えるのに raw/riot も読む。processed は自己テストに使う）。オフラインで動く | メイヘムの1試合ごとの表 → `reports/mayhem_feedback/mayhem_game_tables.md`（上書きする。章は `--since` 以降、既定 2026-11-20）。手書きの振り返りがある試合の章は、作り直さずに今の表から写す（`--rebuild-written` で全部作り直す。そのときは手書きの md の決まった表も直す）。`--match` は表示だけ。`--skeleton` は、手書きの md の下書き（決まった表入り）を DIR に出す |
 
 - 通常の順番は fetch_static → fetch_lcu → fetch_riot → gate_check → build_dataset → analyze。
 - fetch 系は保存済みのファイルを飛ばす。再実行すると、差分だけを取得する。
