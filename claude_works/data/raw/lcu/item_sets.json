@@ -1519,6 +1519,119 @@
    "title": "ケイトリン",
    "type": "custom",
    "uid": "b3a76710-ee46-11f1-9a41-f7f1debca79c"
+  },
+  {
+   "associatedChampions": [
+    36
+   ],
+   "associatedMaps": [
+    11,
+    12
+   ],
+   "blocks": [
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "1102"
+      },
+      {
+       "count": 1,
+       "id": "2003"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    },
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "3084"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    },
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "3009"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    },
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "3742"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    },
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "3065"
+      },
+      {
+       "count": 1,
+       "id": "3075"
+      },
+      {
+       "count": 1,
+       "id": "3748"
+      },
+      {
+       "count": 1,
+       "id": "3083"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    },
+    {
+     "hideIfSummonerSpell": "",
+     "items": [
+      {
+       "count": 1,
+       "id": "3143"
+      },
+      {
+       "count": 1,
+       "id": "4401"
+      },
+      {
+       "count": 1,
+       "id": "2501"
+      },
+      {
+       "count": 1,
+       "id": "2502"
+      }
+     ],
+     "showIfSummonerSpell": "",
+     "type": "新しいブロック"
+    }
+   ],
+   "map": "any",
+   "mode": "any",
+   "preferredItemSlots": [],
+   "sortrank": 0,
+   "startedFrom": "blank",
+   "title": "ドクター・ムンド",
+   "type": "custom",
+   "uid": "1aae7820-f880-11f1-b2ad-c1d70ac750b4"
   }
  ],
  "timestamp": 0
