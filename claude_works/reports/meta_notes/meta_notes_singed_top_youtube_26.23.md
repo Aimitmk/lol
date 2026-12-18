@@ -10,6 +10,7 @@
 | 位置づけ | **今のシートの勧めと決まりは、変えていません**。ピックの決まり（12/10 の後出しの決定）も、そのままです。違うところは8章の表にまとめました。どれを取り入れるかは、あなたが決めます |
 | 関連 | シート: [スイフト用](../swift/cheatsheet_singed_swift_26.23.md)・[ランク/ドラフト用](../ranked_draft/cheatsheet_singed_ranked_draft_26.23.md)。外部の統計: [メタメモ](meta_notes_26.23.md)（第8・9波）・[対面のメモ](meta_notes_singed_vs_26.23.md)。JG: [JG のまとめ](meta_notes_singed_jg_youtube_26.23.md) |
 | 取得 | 2026-12-10。動画は、YouTube の「文字起こしを表示」（自動字幕）を Chrome で開いて読みました。アイテムとルーンの名前は、Data Dragon 16.23.1 で照らしました。韓国語の名前は、Data Dragon 16.23.1 の韓国語版で照らしました（第43波） |
+| 12/18 の続き | [シンジド専に学ぶ、ランクで勝つための1枚](../ranked_draft/cheatsheet_singed_otp_ranked_draft_26.24.md)と、その[出典メモ](meta_notes_singed_otp_26.24.md)（第50波。動画40本（1本は、ここの K6 と同じ動画の別の章）と、上位のシンジド使い12人の180試合。このまとめの中身は変えていません） |
 
 **読み方**
 - **出典の印**
